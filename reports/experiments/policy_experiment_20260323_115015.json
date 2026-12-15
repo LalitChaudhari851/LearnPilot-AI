@@ -1,0 +1,68 @@
+{
+  "summary": {
+    "n_students": 5,
+    "n_episodes": 2,
+    "improvements": {
+      "baseline": 2.38,
+      "rule_based": 1.3,
+      "dqn_rl": 1.55
+    },
+    "final_high_risk": {
+      "baseline": 3,
+      "rule_based": 3,
+      "dqn_rl": 3
+    },
+    "score_curves": {
+      "baseline": [
+        45.7,
+        48.08
+      ],
+      "rule_based": [
+        44.82,
+        46.12
+      ],
+      "dqn_rl": [
+        45.22,
+        46.77
+      ]
+    }
+  },
+  "detailed": {
+    "baseline": {
+      "avg_improvement": 2.38,
+      "final_high_risk": 3,
+      "episode_scores": [
+        45.7,
+        48.08
+      ],
+      "risk_trends": [
+        3,
+        3
+      ]
+    },
+    "rule_based": {
+      "avg_improvement": 1.3,
+      "final_high_risk": 3,
+      "episode_scores": [
+        44.82,
+        46.12
+      ],
+      "risk_trends": [
+        3,
+        3
+      ]
+    },
+    "dqn_rl": {
+      "avg_improvement": 1.55,
+      "final_high_risk": 3,
+      "episode_scores": [
+        45.22,
+        46.77
+      ],
+      "risk_trends": [
+        3,
+        3
+      ]
+    }
+  }
+}

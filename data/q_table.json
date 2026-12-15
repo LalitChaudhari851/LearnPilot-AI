@@ -1,0 +1,227 @@
+{
+  "below_avg|high|moderate": {
+    "focus_weak_subjects": 16.333799,
+    "balanced_review": 12.426003,
+    "practice_tests": 7.827898,
+    "spaced_repetition": 4.905631,
+    "intensive_tutoring": 6.238413,
+    "peer_study_groups": 5.684906,
+    "concept_mapping": 5.890155
+  },
+  "average|medium|moderate": {
+    "focus_weak_subjects": 12.532253,
+    "balanced_review": 8.081731,
+    "practice_tests": 8.53376,
+    "spaced_repetition": 9.723832,
+    "intensive_tutoring": 9.296417,
+    "peer_study_groups": 9.623362,
+    "concept_mapping": 6.682163
+  },
+  "failing|critical|low": {
+    "focus_weak_subjects": 19.598994,
+    "balanced_review": 1.194771,
+    "practice_tests": 1.476467,
+    "spaced_repetition": 3.013558,
+    "intensive_tutoring": 2.194328,
+    "peer_study_groups": 0.131968,
+    "concept_mapping": 2.695998
+  },
+  "below_avg|high|low": {
+    "focus_weak_subjects": 17.724452,
+    "balanced_review": 8.201033,
+    "practice_tests": 7.202885,
+    "spaced_repetition": 9.491765,
+    "intensive_tutoring": 4.264538,
+    "peer_study_groups": 6.556673,
+    "concept_mapping": 4.849213
+  },
+  "average|medium|high": {
+    "focus_weak_subjects": 13.199919,
+    "balanced_review": 6.483536,
+    "practice_tests": 5.469726,
+    "spaced_repetition": 8.633947,
+    "intensive_tutoring": 6.339362,
+    "peer_study_groups": 7.27215,
+    "concept_mapping": 9.938125
+  },
+  "failing|critical|moderate": {
+    "focus_weak_subjects": 12.274249,
+    "balanced_review": 0.0,
+    "practice_tests": 1.739,
+    "spaced_repetition": 0.0,
+    "intensive_tutoring": 1.29741,
+    "peer_study_groups": 1.755358,
+    "concept_mapping": 0.0
+  },
+  "below_avg|high|high": {
+    "focus_weak_subjects": 11.133091,
+    "balanced_review": 13.786878,
+    "practice_tests": 7.637033,
+    "spaced_repetition": 10.099917,
+    "intensive_tutoring": 9.420242,
+    "peer_study_groups": 8.905763,
+    "concept_mapping": 9.163309
+  },
+  "failing|critical|high": {
+    "focus_weak_subjects": 8.828907,
+    "balanced_review": 15.849685,
+    "practice_tests": 1.15587,
+    "spaced_repetition": 2.310428,
+    "intensive_tutoring": 7.872419,
+    "peer_study_groups": 4.585917,
+    "concept_mapping": 4.65786
+  },
+  "average|medium|low": {
+    "focus_weak_subjects": 14.781037,
+    "balanced_review": 10.616272,
+    "practice_tests": 6.035873,
+    "spaced_repetition": 9.244279,
+    "intensive_tutoring": 7.052066,
+    "peer_study_groups": 11.212218,
+    "concept_mapping": 8.302385
+  },
+  "average|low|high": {
+    "focus_weak_subjects": 10.884596,
+    "balanced_review": 4.495979,
+    "practice_tests": 8.329962,
+    "spaced_repetition": 3.369121,
+    "intensive_tutoring": 4.032393,
+    "peer_study_groups": 3.695417,
+    "concept_mapping": 2.825992
+  },
+  "average|low|low": {
+    "focus_weak_subjects": 10.9435,
+    "balanced_review": 2.699456,
+    "practice_tests": 7.487326,
+    "spaced_repetition": 2.243917,
+    "intensive_tutoring": 0.547339,
+    "peer_study_groups": 0.0,
+    "concept_mapping": 2.354721
+  },
+  "average|medium|very_low": {
+    "focus_weak_subjects": 0.22216,
+    "balanced_review": 0.0,
+    "practice_tests": 0.0,
+    "spaced_repetition": 0.0,
+    "intensive_tutoring": 0.0,
+    "peer_study_groups": 0.0,
+    "concept_mapping": 0.0
+  },
+  "above_avg|low|high": {
+    "focus_weak_subjects": 8.157636,
+    "balanced_review": 6.934429,
+    "practice_tests": 6.195198,
+    "spaced_repetition": 4.122257,
+    "intensive_tutoring": 6.01803,
+    "peer_study_groups": 6.251274,
+    "concept_mapping": 5.593451
+  },
+  "average|low|moderate": {
+    "focus_weak_subjects": 10.235223,
+    "balanced_review": 7.144279,
+    "practice_tests": 9.653435,
+    "spaced_repetition": 6.486094,
+    "intensive_tutoring": 4.243541,
+    "peer_study_groups": 6.396453,
+    "concept_mapping": 5.776925
+  },
+  "above_avg|low|moderate": {
+    "focus_weak_subjects": 8.948446,
+    "balanced_review": 6.453176,
+    "practice_tests": 7.010926,
+    "spaced_repetition": 6.285873,
+    "intensive_tutoring": 8.160128,
+    "peer_study_groups": 6.71539,
+    "concept_mapping": 7.492714
+  },
+  "above_avg|low|low": {
+    "focus_weak_subjects": 9.942885,
+    "balanced_review": 3.131408,
+    "practice_tests": 4.56313,
+    "spaced_repetition": 3.775404,
+    "intensive_tutoring": 3.609322,
+    "peer_study_groups": 3.560174,
+    "concept_mapping": 3.956063
+  },
+  "failing|critical|very_high": {
+    "focus_weak_subjects": 4.307369,
+    "balanced_review": 0.405105,
+    "practice_tests": 0.0,
+    "spaced_repetition": 0.334807,
+    "intensive_tutoring": 0.0,
+    "peer_study_groups": 0.0,
+    "concept_mapping": 0.0
+  },
+  "below_avg|high|very_high": {
+    "focus_weak_subjects": 1.295789,
+    "balanced_review": 4.680507,
+    "practice_tests": 1.934635,
+    "spaced_repetition": 8.859219,
+    "intensive_tutoring": 1.175195,
+    "peer_study_groups": 0.0,
+    "concept_mapping": 1.999415
+  },
+  "above_avg|low|very_high": {
+    "focus_weak_subjects": 7.93629,
+    "balanced_review": 0.654446,
+    "practice_tests": 0.0,
+    "spaced_repetition": 1.85193,
+    "intensive_tutoring": 1.386234,
+    "peer_study_groups": 1.701126,
+    "concept_mapping": 0.898808
+  },
+  "average|medium|very_high": {
+    "focus_weak_subjects": 5.687044,
+    "balanced_review": 1.520068,
+    "practice_tests": 1.605342,
+    "spaced_repetition": 10.532256,
+    "intensive_tutoring": 0.940651,
+    "peer_study_groups": 1.011089,
+    "concept_mapping": 0.884099
+  },
+  "average|low|very_high": {
+    "focus_weak_subjects": 5.991551,
+    "balanced_review": 0.0,
+    "practice_tests": 0.511746,
+    "spaced_repetition": 0.453251,
+    "intensive_tutoring": 0.0,
+    "peer_study_groups": 0.0,
+    "concept_mapping": 0.416849
+  },
+  "excellent|low|very_high": {
+    "focus_weak_subjects": 8.294222,
+    "balanced_review": 2.391795,
+    "practice_tests": 2.372015,
+    "spaced_repetition": 0.937243,
+    "intensive_tutoring": 1.346247,
+    "peer_study_groups": 0.445353,
+    "concept_mapping": 1.865977
+  },
+  "excellent|low|moderate": {
+    "focus_weak_subjects": 0.599946,
+    "balanced_review": 0.94879,
+    "practice_tests": 0.455904,
+    "spaced_repetition": 0.522482,
+    "intensive_tutoring": 0.884906,
+    "peer_study_groups": 3.257624,
+    "concept_mapping": 0.791217
+  },
+  "excellent|low|high": {
+    "focus_weak_subjects": 4.426724,
+    "balanced_review": 0.37581,
+    "practice_tests": 0.695282,
+    "spaced_repetition": 0.834096,
+    "intensive_tutoring": 0.0,
+    "peer_study_groups": 0.490922,
+    "concept_mapping": 0.467246
+  },
+  "excellent|low|low": {
+    "focus_weak_subjects": 0.436867,
+    "balanced_review": 0.0,
+    "practice_tests": 0.0,
+    "spaced_repetition": 0.0,
+    "intensive_tutoring": 0.0,
+    "peer_study_groups": 0.065709,
+    "concept_mapping": 0.0
+  }
+}

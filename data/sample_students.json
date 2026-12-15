@@ -1,0 +1,92 @@
+[
+  {
+    "student_id": "STU001",
+    "name": "Arjun Sharma",
+    "scores": [
+      {"subject": "Physics", "score": 42},
+      {"subject": "Physics", "score": 38},
+      {"subject": "Math", "score": 75},
+      {"subject": "Math", "score": 80},
+      {"subject": "Chemistry", "score": 88},
+      {"subject": "Chemistry", "score": 85},
+      {"subject": "English", "score": 65},
+      {"subject": "Biology", "score": 55}
+    ],
+    "attendance": 62,
+    "quiz_scores": 45,
+    "assignment_completion": 50,
+    "study_hours": 8
+  },
+  {
+    "student_id": "STU002",
+    "name": "Priya Patel",
+    "scores": [
+      {"subject": "Physics", "score": 92},
+      {"subject": "Physics", "score": 88},
+      {"subject": "Math", "score": 95},
+      {"subject": "Math", "score": 91},
+      {"subject": "Chemistry", "score": 78},
+      {"subject": "Chemistry", "score": 82},
+      {"subject": "English", "score": 85},
+      {"subject": "Biology", "score": 90}
+    ],
+    "attendance": 95,
+    "quiz_scores": 88,
+    "assignment_completion": 96,
+    "study_hours": 22
+  },
+  {
+    "student_id": "STU003",
+    "name": "Rahul Verma",
+    "scores": [
+      {"subject": "Physics", "score": 35},
+      {"subject": "Physics", "score": 30},
+      {"subject": "Math", "score": 28},
+      {"subject": "Math", "score": 32},
+      {"subject": "Chemistry", "score": 40},
+      {"subject": "Chemistry", "score": 38},
+      {"subject": "English", "score": 50},
+      {"subject": "Biology", "score": 42}
+    ],
+    "attendance": 48,
+    "quiz_scores": 30,
+    "assignment_completion": 35,
+    "study_hours": 4
+  },
+  {
+    "student_id": "STU004",
+    "name": "Sneha Gupta",
+    "scores": [
+      {"subject": "Physics", "score": 60},
+      {"subject": "Physics", "score": 58},
+      {"subject": "Math", "score": 65},
+      {"subject": "Math", "score": 62},
+      {"subject": "Chemistry", "score": 70},
+      {"subject": "Chemistry", "score": 68},
+      {"subject": "English", "score": 72},
+      {"subject": "Biology", "score": 66}
+    ],
+    "attendance": 78,
+    "quiz_scores": 62,
+    "assignment_completion": 70,
+    "study_hours": 14
+  },
+  {
+    "student_id": "STU005",
+    "name": "Karan Singh",
+    "scores": [
+      {"subject": "Physics", "score": 50},
+      {"subject": "Physics", "score": 55},
+      {"subject": "Math", "score": 48},
+      {"subject": "Math", "score": 52},
+      {"subject": "Chemistry", "score": 58},
+      {"subject": "Chemistry", "score": 54},
+      {"subject": "English", "score": 62},
+      {"subject": "Biology", "score": 45}
+    ],
+    "attendance": 65,
+    "quiz_scores": 50,
+    "assignment_completion": 55,
+    "study_hours": 10
+  }
+]

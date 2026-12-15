@@ -1,0 +1,2001 @@
+student_id,name,gender,grade,school,attendance,study_hours,engagement,assignment_completion,avg_score,risk_level,dropped_out
+STU0001,Ishaan Gupta,F,11th,Global Tech Institute,76.4,34.7,66.9,43.7,46.8,high,False
+STU0002,Aarav Reddy,M,12th,Modern High School,59.7,19.8,32.0,45.0,40.8,high,False
+STU0003,Gaurav Joshi,M,10th,Modern High School,62.5,29.3,55.1,64.6,53.6,high,False
+STU0004,Arjun Singh,M,12th,Delhi Public School,58.2,19.1,37.9,49.8,42.2,high,False
+STU0005,Karan Kumar,F,11th,Sunrise International,50.9,21.2,43.7,66.0,37.6,high,False
+STU0006,Akash Reddy,F,9th,Global Tech Institute,30.0,2.0,21.4,35.6,29.9,critical,False
+STU0007,Ananya Joshi,F,10th,St. Xavier's Academy,30.0,11.6,47.9,32.3,36.4,critical,False
+STU0008,Varun Chauhan,M,10th,Sunrise International,48.6,26.1,55.2,50.8,60.7,high,False
+STU0009,Manish Gupta,F,9th,Modern High School,30.8,2.3,20.1,54.4,30.8,critical,False
+STU0010,Shreya Gupta,M,9th,Delhi Public School,63.3,30.0,64.0,60.0,58.5,high,False
+STU0011,Simran Desai,F,12th,Global Tech Institute,48.7,7.4,24.6,31.3,36.8,critical,False
+STU0012,Nikhil Verma,M,10th,Modern High School,64.3,18.3,45.3,52.2,59.2,high,False
+STU0013,Gaurav Patel,M,10th,Delhi Public School,84.6,26.1,63.8,61.3,51.4,medium,False
+STU0014,Varun Kumar,F,9th,Modern High School,39.5,24.6,35.2,38.4,50.2,critical,False
+STU0015,Diya Kapoor,F,9th,Modern High School,57.2,14.1,32.1,54.3,27.8,critical,False
+STU0016,Riya Patel,M,10th,St. Xavier's Academy,57.0,22.7,61.9,58.3,59.8,high,False
+STU0017,Amit Nair,F,11th,Delhi Public School,45.8,14.0,30.8,44.7,40.9,critical,False
+STU0018,Rajesh Bhat,F,10th,Sunrise International,51.2,9.7,41.8,46.6,48.5,high,False
+STU0019,Ananya Kumar,F,11th,Modern High School,45.2,6.9,21.2,44.7,34.8,critical,False
+STU0020,Nikhil Joshi,M,11th,Global Tech Institute,75.2,19.4,26.6,45.1,43.4,high,False
+STU0021,Nisha Chauhan,F,11th,Sunrise International,49.5,18.5,38.8,44.2,47.3,critical,False
+STU0022,Varun Mishra,F,11th,Global Tech Institute,53.8,27.0,38.8,49.5,48.5,high,False
+STU0023,Siddharth Mishra,M,10th,St. Xavier's Academy,59.2,21.8,43.0,44.5,61.9,high,False
+STU0024,Sneha Reddy,M,11th,Sunrise International,38.3,13.9,36.3,24.5,31.1,critical,False
+STU0025,Gaurav Kapoor,M,10th,St. Xavier's Academy,58.0,18.7,50.8,48.7,61.1,high,False
+STU0026,Amit Kumar,M,10th,St. Xavier's Academy,64.3,19.1,49.6,57.4,40.1,high,False
+STU0027,Pooja Rao,F,11th,Delhi Public School,53.7,16.5,31.7,64.2,26.2,high,False
+STU0028,Rahul Kapoor,M,12th,Global Tech Institute,38.6,6.4,15.8,27.2,18.6,critical,False
+STU0029,Akash Sharma,F,9th,Sunrise International,71.6,24.4,55.2,73.7,52.6,medium,False
+STU0030,Neha Reddy,F,9th,St. Xavier's Academy,54.7,26.8,50.9,37.4,49.3,critical,False
+STU0031,Varun Bhat,M,10th,St. Xavier's Academy,62.5,21.9,50.4,49.9,49.0,high,False
+STU0032,Sneha Sharma,M,10th,St. Xavier's Academy,37.2,24.7,46.3,45.4,48.1,critical,False
+STU0033,Ishaan Gupta,M,12th,St. Xavier's Academy,57.0,20.5,38.2,36.7,50.8,critical,False
+STU0034,Rahul Verma,F,12th,Delhi Public School,45.6,21.0,40.7,58.2,50.8,critical,False
+STU0035,Rohan Verma,F,11th,Sunrise International,32.4,7.3,37.6,36.2,40.3,critical,False
+STU0036,Shreya Mishra,F,9th,Delhi Public School,62.6,23.5,45.5,58.4,47.8,high,False
+STU0037,Rahul Sharma,F,10th,Delhi Public School,77.9,19.9,40.6,86.2,51.3,medium,False
+STU0038,Pooja Mishra,F,9th,Modern High School,51.0,17.7,34.6,28.0,48.9,critical,False
+STU0039,Deepika Verma,M,10th,Delhi Public School,30.0,12.0,29.3,33.5,32.1,critical,False
+STU0040,Ananya Chauhan,M,10th,Sunrise International,38.6,13.0,16.8,47.8,49.5,critical,False
+STU0041,Meera Kumar,F,10th,St. Xavier's Academy,30.0,17.5,20.9,24.8,24.8,critical,False
+STU0042,Aditya Chauhan,F,10th,Sunrise International,38.6,18.0,33.0,25.7,38.9,critical,False
+STU0043,Diya Gupta,M,9th,Global Tech Institute,47.2,15.4,41.9,50.3,38.5,critical,False
+STU0044,Ishaan Chauhan,M,12th,Global Tech Institute,44.1,19.4,42.1,55.2,39.8,critical,False
+STU0045,Vikram Kapoor,F,10th,Modern High School,42.6,11.6,28.6,35.0,26.0,critical,False
+STU0046,Arjun Kapoor,M,11th,Delhi Public School,34.8,18.0,30.2,26.3,35.6,critical,False
+STU0047,Varun Verma,M,11th,Global Tech Institute,40.0,15.2,41.7,21.6,46.8,critical,False
+STU0048,Nisha Gupta,M,10th,Modern High School,46.9,15.9,20.4,64.2,37.0,critical,False
+STU0049,Neha Desai,F,10th,Global Tech Institute,46.4,15.8,40.7,31.6,58.3,critical,False
+STU0050,Ananya Verma,M,9th,Global Tech Institute,37.0,9.6,31.5,36.0,40.6,critical,False
+STU0051,Manish Chauhan,M,11th,Delhi Public School,54.4,15.5,36.1,45.4,32.6,critical,False
+STU0052,Rohan Sharma,F,11th,St. Xavier's Academy,57.8,14.3,29.8,61.9,55.7,medium,False
+STU0053,Neha Singh,F,9th,Sunrise International,41.7,26.5,38.7,63.8,40.0,high,False
+STU0054,Priya Kumar,F,11th,Sunrise International,36.3,12.1,11.7,38.6,26.9,critical,False
+STU0055,Simran Patel,M,11th,Global Tech Institute,43.3,14.9,23.2,41.2,30.3,critical,False
+STU0056,Simran Joshi,M,10th,Modern High School,68.0,26.5,61.5,63.2,56.7,medium,False
+STU0057,Ishaan Singh,M,11th,Delhi Public School,40.8,13.5,24.4,46.8,32.0,critical,False
+STU0058,Nisha Patel,M,10th,St. Xavier's Academy,47.8,15.7,39.4,57.0,43.6,critical,False
+STU0059,Aarav Rao,M,9th,Delhi Public School,30.0,8.6,18.4,24.0,41.4,critical,False
+STU0060,Akash Kapoor,M,9th,Global Tech Institute,63.2,12.2,40.7,57.4,47.8,high,False
+STU0061,Deepika Verma,M,11th,Sunrise International,42.2,13.6,18.7,46.6,41.5,critical,False
+STU0062,Aditya Sharma,F,9th,Sunrise International,59.8,21.7,30.7,37.0,29.1,critical,False
+STU0063,Vikram Gupta,M,11th,Modern High School,68.9,30.1,40.7,48.9,40.2,high,False
+STU0064,Gaurav Kapoor,F,11th,Global Tech Institute,47.4,13.2,34.9,27.6,40.5,critical,False
+STU0065,Priya Desai,F,11th,Delhi Public School,54.2,21.3,34.9,31.1,18.2,critical,False
+STU0066,Deepika Rao,M,12th,Delhi Public School,45.7,16.9,32.5,32.8,60.3,critical,False
+STU0067,Aditya Singh,M,12th,Sunrise International,64.2,30.8,66.4,49.6,63.4,high,False
+STU0068,Nikhil Desai,M,10th,Modern High School,41.9,8.2,11.2,44.1,25.8,critical,False
+STU0069,Shreya Verma,F,10th,Modern High School,53.7,16.9,32.2,49.8,21.1,critical,True
+STU0070,Siddharth Reddy,M,9th,Modern High School,68.8,22.2,50.9,67.1,35.8,high,False
+STU0071,Meera Joshi,M,11th,St. Xavier's Academy,43.6,22.3,55.2,52.7,50.9,critical,False
+STU0072,Sneha Mishra,F,10th,Sunrise International,47.2,16.5,44.6,36.4,42.7,critical,False
+STU0073,Aarav Singh,F,12th,St. Xavier's Academy,62.7,12.5,32.8,51.1,54.6,high,False
+STU0074,Tanvi Kapoor,M,10th,Modern High School,30.0,12.0,27.9,26.2,29.3,critical,False
+STU0075,Nisha Gupta,M,10th,St. Xavier's Academy,38.9,20.4,56.7,49.7,51.3,critical,False
+STU0076,Karan Bhat,M,11th,Global Tech Institute,66.8,23.7,45.0,38.4,50.7,critical,False
+STU0077,Simran Patel,M,9th,Global Tech Institute,30.0,2.0,34.6,42.8,31.9,critical,False
+STU0078,Diya Nair,F,11th,Global Tech Institute,50.4,13.6,52.4,62.1,55.7,medium,False
+STU0079,Priya Singh,F,12th,Global Tech Institute,60.5,22.6,40.2,58.6,44.6,high,False
+STU0080,Ananya Singh,F,11th,Delhi Public School,41.6,18.7,60.9,50.7,54.1,critical,False
+STU0081,Riya Gupta,M,10th,Modern High School,30.0,8.5,33.4,25.9,57.7,critical,False
+STU0082,Meera Bhat,M,9th,Sunrise International,74.9,29.5,59.2,71.2,66.3,low,False
+STU0083,Kavya Patel,F,12th,Delhi Public School,70.4,22.8,53.4,53.7,39.6,high,False
+STU0084,Gaurav Mishra,F,9th,Modern High School,30.5,14.4,35.7,33.8,26.1,critical,False
+STU0085,Rohan Reddy,F,12th,St. Xavier's Academy,47.5,5.7,32.5,41.4,42.3,critical,False
+STU0086,Arjun Gupta,M,10th,Sunrise International,58.5,10.6,37.0,49.0,48.0,high,False
+STU0087,Simran Sharma,M,12th,Sunrise International,30.0,10.8,16.3,26.2,23.9,critical,True
+STU0088,Vikram Chauhan,F,10th,St. Xavier's Academy,44.7,17.7,25.7,27.5,36.5,critical,False
+STU0089,Pooja Singh,M,10th,Global Tech Institute,63.7,16.5,62.9,48.4,65.9,medium,False
+STU0090,Varun Sharma,F,9th,Global Tech Institute,66.5,25.9,52.6,53.2,51.6,high,False
+STU0091,Simran Verma,F,9th,Delhi Public School,57.0,27.2,42.1,77.8,43.2,high,False
+STU0092,Pooja Reddy,F,10th,Delhi Public School,66.3,21.4,48.0,61.2,49.9,high,False
+STU0093,Vikram Patel,M,9th,Global Tech Institute,82.5,28.1,69.4,57.5,66.9,low,False
+STU0094,Akash Kumar,F,10th,Modern High School,51.0,20.0,31.2,43.9,48.2,high,False
+STU0095,Rohan Reddy,M,9th,St. Xavier's Academy,55.6,23.5,57.9,58.9,48.5,high,False
+STU0096,Manish Verma,M,11th,Modern High School,66.4,19.3,28.6,64.2,42.2,high,False
+STU0097,Rajesh Sharma,M,11th,Modern High School,47.2,22.2,61.0,52.6,55.3,high,False
+STU0098,Neha Rao,M,11th,Modern High School,70.0,25.9,51.9,64.0,58.6,medium,False
+STU0099,Ishaan Rao,F,11th,Sunrise International,45.2,7.6,31.8,51.3,44.9,critical,False
+STU0100,Simran Verma,F,11th,Delhi Public School,56.7,10.3,29.1,42.0,45.6,high,False
+STU0101,Neha Reddy,F,10th,Delhi Public School,52.1,17.4,51.0,61.5,50.9,high,False
+STU0102,Gaurav Singh,F,11th,St. Xavier's Academy,56.8,27.4,53.2,53.7,61.1,high,False
+STU0103,Riya Kumar,M,9th,Delhi Public School,64.6,29.7,51.8,62.3,64.4,medium,False
+STU0104,Neha Singh,M,11th,Sunrise International,55.1,18.4,33.7,57.4,41.5,high,False
+STU0105,Meera Joshi,F,12th,Delhi Public School,70.1,21.2,69.1,55.9,74.9,low,False
+STU0106,Rahul Reddy,F,11th,Global Tech Institute,48.1,19.4,45.9,57.1,53.5,critical,False
+STU0107,Karan Reddy,M,11th,Delhi Public School,64.7,23.6,39.2,64.6,36.3,high,False
+STU0108,Gaurav Kumar,M,10th,St. Xavier's Academy,56.1,13.0,27.7,39.6,35.0,critical,False
+STU0109,Akash Desai,M,9th,St. Xavier's Academy,69.5,33.9,51.9,56.5,65.9,medium,False
+STU0110,Deepika Patel,F,12th,Sunrise International,45.6,13.0,44.4,41.0,57.6,high,False
+STU0111,Aditya Kapoor,F,11th,Modern High School,43.0,11.7,27.8,30.1,41.0,critical,False
+STU0112,Deepika Rao,M,12th,Modern High School,42.9,15.3,46.9,26.7,59.8,critical,False
+STU0113,Rohan Bhat,F,9th,Modern High School,46.3,8.6,36.8,40.8,49.8,critical,False
+STU0114,Nikhil Rao,F,12th,Sunrise International,83.9,15.9,52.7,51.6,43.4,high,False
+STU0115,Ishaan Mishra,M,10th,Modern High School,38.4,12.1,37.3,49.4,38.8,critical,False
+STU0116,Sneha Chauhan,M,12th,Global Tech Institute,36.7,15.7,17.2,29.4,29.5,critical,False
+STU0117,Gaurav Kapoor,M,12th,Modern High School,59.7,22.5,33.8,44.4,38.9,critical,False
+STU0118,Manish Sharma,M,10th,Delhi Public School,80.7,19.3,45.2,55.2,38.8,high,False
+STU0119,Meera Kapoor,M,10th,Sunrise International,67.2,19.5,56.2,54.1,44.8,high,False
+STU0120,Deepika Reddy,M,10th,Sunrise International,44.9,22.2,27.5,53.0,30.6,critical,False
+STU0121,Nisha Kapoor,M,10th,Modern High School,51.5,13.1,19.5,30.3,33.0,critical,False
+STU0122,Gaurav Singh,M,12th,Modern High School,44.4,24.6,52.6,38.6,49.9,critical,False
+STU0123,Akash Desai,M,12th,St. Xavier's Academy,74.1,17.2,27.4,64.9,62.7,low,False
+STU0124,Aarav Desai,M,10th,Sunrise International,38.8,16.5,24.1,64.0,39.5,critical,False
+STU0125,Nikhil Nair,F,9th,Sunrise International,61.1,14.4,59.5,54.2,51.7,high,False
+STU0126,Rajesh Rao,M,10th,St. Xavier's Academy,30.0,14.2,34.8,29.3,35.0,critical,False
+STU0127,Rahul Bhat,F,10th,Sunrise International,51.4,18.2,38.8,37.7,45.8,critical,False
+STU0128,Arjun Gupta,M,12th,St. Xavier's Academy,43.0,12.0,22.8,36.5,30.2,critical,False
+STU0129,Deepika Sharma,F,9th,Global Tech Institute,68.5,21.7,61.2,50.9,75.3,medium,False
+STU0130,Deepika Verma,M,10th,Global Tech Institute,70.0,24.9,45.8,73.1,59.9,low,False
+STU0131,Simran Gupta,M,10th,Delhi Public School,62.9,12.8,29.5,23.6,24.0,critical,True
+STU0132,Pooja Mishra,F,12th,Delhi Public School,55.6,17.5,39.9,60.6,57.3,medium,False
+STU0133,Neha Mishra,M,11th,Delhi Public School,54.2,17.6,52.0,58.7,52.5,high,False
+STU0134,Diya Nair,F,12th,St. Xavier's Academy,30.0,11.7,22.5,26.3,29.9,critical,False
+STU0135,Rajesh Kumar,F,11th,Global Tech Institute,48.5,20.6,35.7,50.0,52.7,critical,False
+STU0136,Nisha Bhat,F,9th,St. Xavier's Academy,35.1,9.7,30.8,33.1,22.8,critical,False
+STU0137,Diya Patel,F,10th,Delhi Public School,46.4,19.1,34.7,43.7,29.1,critical,False
+STU0138,Amit Patel,F,12th,Global Tech Institute,66.5,16.4,60.6,43.1,41.2,high,False
+STU0139,Ishaan Chauhan,M,11th,Global Tech Institute,38.3,10.4,21.7,36.1,42.3,critical,False
+STU0140,Simran Gupta,F,11th,St. Xavier's Academy,70.7,14.5,42.5,31.5,60.2,high,False
+STU0141,Riya Kumar,M,11th,Global Tech Institute,30.0,15.8,28.6,32.6,28.1,critical,False
+STU0142,Rahul Desai,M,10th,St. Xavier's Academy,70.5,17.7,49.0,46.1,49.2,high,False
+STU0143,Nikhil Sharma,F,10th,Sunrise International,33.8,12.1,17.6,43.8,26.0,critical,False
+STU0144,Shreya Nair,M,9th,Modern High School,57.2,21.0,46.0,72.7,53.0,high,False
+STU0145,Diya Gupta,M,11th,Modern High School,32.9,12.3,54.9,43.0,54.4,critical,False
+STU0146,Simran Patel,M,10th,Delhi Public School,35.5,5.6,30.1,20.0,24.6,critical,True
+STU0147,Diya Kumar,M,11th,Delhi Public School,72.4,33.3,36.2,80.9,60.1,low,False
+STU0148,Rahul Kumar,M,10th,Sunrise International,44.6,16.3,57.7,48.9,53.9,critical,False
+STU0149,Siddharth Nair,F,12th,Modern High School,34.6,14.9,33.7,65.8,45.0,high,False
+STU0150,Aditya Rao,F,10th,Delhi Public School,64.9,23.5,65.1,83.0,68.4,low,False
+STU0151,Amit Reddy,M,12th,Global Tech Institute,60.1,26.4,57.2,44.8,54.7,high,False
+STU0152,Vikram Chauhan,F,10th,Sunrise International,58.1,20.8,32.7,51.0,46.7,high,False
+STU0153,Amit Bhat,M,10th,Global Tech Institute,56.3,11.4,26.7,48.5,39.5,critical,False
+STU0154,Priya Joshi,F,10th,Modern High School,42.4,15.8,45.3,40.0,38.8,critical,False
+STU0155,Varun Kumar,F,9th,St. Xavier's Academy,88.0,26.1,38.7,73.0,51.1,medium,False
+STU0156,Nikhil Joshi,F,12th,Modern High School,44.6,17.8,39.4,36.7,25.2,critical,False
+STU0157,Varun Kumar,F,12th,Modern High School,54.2,16.2,38.7,74.1,64.8,medium,False
+STU0158,Akash Desai,M,11th,Modern High School,57.4,25.1,33.1,62.2,42.7,high,False
+STU0159,Pooja Kumar,M,9th,St. Xavier's Academy,62.4,23.3,39.5,24.1,64.6,high,False
+STU0160,Varun Mishra,M,11th,Sunrise International,37.4,17.5,27.1,55.2,37.9,critical,False
+STU0161,Karan Verma,F,10th,Modern High School,41.0,24.2,30.1,32.8,27.8,critical,False
+STU0162,Aditya Sharma,M,9th,Delhi Public School,53.4,18.4,53.1,43.0,56.2,high,False
+STU0163,Neha Rao,F,11th,Delhi Public School,30.0,7.9,43.1,32.3,33.5,critical,False
+STU0164,Riya Kapoor,M,10th,Modern High School,31.1,12.5,27.7,41.4,30.3,critical,False
+STU0165,Ananya Reddy,F,11th,St. Xavier's Academy,69.7,29.4,60.7,63.8,70.8,low,False
+STU0166,Gaurav Mishra,M,10th,Delhi Public School,70.9,23.7,53.7,79.8,58.2,low,False
+STU0167,Tanvi Chauhan,F,11th,Global Tech Institute,42.1,11.9,38.7,35.4,53.4,critical,False
+STU0168,Akash Gupta,F,12th,Modern High School,31.7,23.4,27.7,29.7,45.2,critical,False
+STU0169,Siddharth Chauhan,M,12th,Delhi Public School,35.7,15.1,32.1,27.0,26.0,critical,False
+STU0170,Ishaan Bhat,F,9th,Delhi Public School,40.1,9.8,25.8,42.8,18.3,critical,False
+STU0171,Sneha Kapoor,M,9th,Modern High School,54.2,16.8,28.7,51.1,37.8,critical,False
+STU0172,Gaurav Verma,M,10th,Global Tech Institute,30.0,20.2,24.8,49.3,40.5,critical,False
+STU0173,Diya Nair,M,10th,Sunrise International,38.6,15.4,32.5,26.3,54.8,critical,False
+STU0174,Aditya Sharma,F,10th,Global Tech Institute,35.0,13.4,26.7,33.3,47.3,critical,False
+STU0175,Neha Singh,M,9th,Modern High School,30.0,6.8,27.2,41.6,42.7,critical,False
+STU0176,Diya Nair,M,11th,Modern High School,69.5,21.1,50.9,46.2,50.7,high,False
+STU0177,Tanvi Nair,F,10th,Delhi Public School,41.7,19.4,43.5,49.9,46.2,critical,False
+STU0178,Gaurav Kumar,M,10th,Sunrise International,53.0,18.2,43.9,51.6,37.0,critical,False
+STU0179,Riya Kapoor,F,10th,Modern High School,45.6,23.0,57.6,48.2,51.6,critical,False
+STU0180,Siddharth Singh,F,11th,Sunrise International,57.8,29.4,42.0,50.4,37.2,critical,False
+STU0181,Aditya Nair,F,11th,Global Tech Institute,95.7,23.4,49.7,80.9,61.6,low,False
+STU0182,Simran Patel,M,11th,Delhi Public School,58.4,18.8,51.7,59.6,51.8,high,False
+STU0183,Aditya Reddy,M,12th,Sunrise International,45.9,10.9,28.3,49.9,42.9,critical,False
+STU0184,Sneha Mishra,M,9th,St. Xavier's Academy,42.1,16.3,36.1,38.4,39.1,critical,False
+STU0185,Karan Nair,F,9th,Modern High School,33.2,4.2,38.5,22.9,39.5,critical,False
+STU0186,Nikhil Mishra,F,9th,St. Xavier's Academy,50.5,20.6,43.7,44.3,48.5,high,False
+STU0187,Ananya Joshi,M,10th,Modern High School,47.6,19.2,29.2,47.4,38.4,critical,False
+STU0188,Karan Bhat,F,10th,Sunrise International,46.9,6.8,41.0,34.6,46.4,critical,False
+STU0189,Rahul Joshi,M,10th,Modern High School,52.2,15.3,46.8,53.6,53.5,high,False
+STU0190,Priya Rao,M,10th,Sunrise International,63.3,22.8,44.5,40.3,45.1,high,False
+STU0191,Neha Joshi,F,12th,Modern High School,50.7,13.3,15.1,46.0,37.7,critical,False
+STU0192,Simran Sharma,M,10th,Delhi Public School,44.9,12.2,39.1,41.8,57.0,high,False
+STU0193,Nikhil Kapoor,F,12th,Delhi Public School,35.9,8.4,42.3,28.0,42.3,critical,False
+STU0194,Vikram Gupta,F,9th,St. Xavier's Academy,33.8,10.6,23.9,50.3,26.0,critical,False
+STU0195,Aditya Gupta,F,9th,Delhi Public School,42.1,19.4,48.7,48.8,51.3,critical,False
+STU0196,Riya Kapoor,F,11th,Delhi Public School,47.9,22.0,30.1,68.7,49.7,high,False
+STU0197,Rahul Reddy,M,11th,Delhi Public School,45.4,20.9,47.4,42.8,41.5,critical,False
+STU0198,Nisha Reddy,F,9th,St. Xavier's Academy,42.1,17.1,35.2,47.8,37.7,critical,False
+STU0199,Nikhil Reddy,F,12th,Modern High School,69.0,20.7,37.4,59.2,39.9,critical,False
+STU0200,Tanvi Joshi,M,12th,Sunrise International,30.9,9.6,34.6,29.6,59.1,critical,False
+STU0201,Akash Nair,F,11th,Sunrise International,30.0,15.1,24.1,20.0,43.5,critical,False
+STU0202,Nikhil Rao,F,9th,St. Xavier's Academy,69.0,14.9,39.9,66.8,53.7,high,False
+STU0203,Kavya Gupta,F,12th,Global Tech Institute,30.0,8.5,27.5,20.0,38.2,critical,False
+STU0204,Ananya Singh,M,9th,St. Xavier's Academy,61.4,26.3,50.5,52.3,46.6,high,False
+STU0205,Simran Reddy,M,9th,Modern High School,40.2,2.2,41.4,47.6,45.3,critical,False
+STU0206,Ananya Desai,M,11th,Modern High School,50.0,17.8,38.7,47.9,38.5,critical,False
+STU0207,Varun Nair,M,9th,Global Tech Institute,57.3,16.8,47.2,38.1,20.1,critical,True
+STU0208,Gaurav Kumar,M,11th,Global Tech Institute,62.8,16.7,46.4,52.9,50.7,high,False
+STU0209,Diya Gupta,M,9th,St. Xavier's Academy,53.6,28.6,44.5,34.0,48.2,critical,False
+STU0210,Shreya Nair,M,11th,St. Xavier's Academy,65.5,21.1,44.4,65.6,36.4,high,False
+STU0211,Meera Mishra,M,9th,Global Tech Institute,53.2,20.3,46.9,54.1,60.5,high,False
+STU0212,Nikhil Singh,F,10th,Modern High School,40.0,18.1,30.4,24.6,42.5,critical,False
+STU0213,Ananya Nair,M,10th,Global Tech Institute,32.7,8.7,16.5,20.0,19.0,critical,True
+STU0214,Rohan Joshi,M,12th,St. Xavier's Academy,83.1,19.7,48.4,51.7,61.0,medium,False
+STU0215,Neha Gupta,M,10th,Global Tech Institute,44.1,19.2,74.8,46.5,67.1,high,False
+STU0216,Deepika Gupta,M,10th,Sunrise International,61.7,18.4,35.6,46.0,33.6,critical,False
+STU0217,Ananya Desai,M,12th,Sunrise International,42.6,10.9,35.2,53.3,47.3,critical,False
+STU0218,Nisha Verma,F,12th,St. Xavier's Academy,40.6,17.7,40.5,62.6,53.9,high,False
+STU0219,Gaurav Chauhan,F,12th,St. Xavier's Academy,41.6,15.7,47.1,52.5,34.9,critical,False
+STU0220,Karan Singh,F,9th,Sunrise International,32.9,5.5,16.3,20.0,31.7,critical,False
+STU0221,Nikhil Joshi,M,9th,Global Tech Institute,54.8,17.0,30.1,48.8,43.9,high,False
+STU0222,Diya Reddy,F,10th,Global Tech Institute,34.0,22.8,11.4,30.9,52.9,critical,False
+STU0223,Siddharth Singh,F,11th,Delhi Public School,60.3,19.3,44.7,52.2,44.3,high,False
+STU0224,Amit Mishra,M,9th,Global Tech Institute,39.4,15.7,39.7,42.3,43.8,critical,False
+STU0225,Shreya Gupta,M,11th,St. Xavier's Academy,40.7,15.7,50.6,32.9,32.6,critical,False
+STU0226,Tanvi Joshi,M,10th,Modern High School,63.7,23.2,33.4,44.4,48.0,high,False
+STU0227,Diya Verma,M,9th,St. Xavier's Academy,46.5,20.8,48.1,36.9,48.8,critical,False
+STU0228,Siddharth Chauhan,M,11th,Sunrise International,66.3,22.4,45.3,60.5,48.0,high,False
+STU0229,Neha Reddy,F,11th,St. Xavier's Academy,66.0,18.1,36.3,61.8,36.1,high,False
+STU0230,Ananya Verma,M,12th,Delhi Public School,69.4,30.5,50.2,59.9,49.6,high,False
+STU0231,Tanvi Gupta,F,10th,Delhi Public School,33.6,15.8,39.0,55.0,34.9,critical,False
+STU0232,Gaurav Bhat,M,11th,Modern High School,34.3,18.6,39.6,48.0,62.1,high,False
+STU0233,Nikhil Gupta,F,9th,Sunrise International,54.7,25.7,37.7,59.8,45.8,high,False
+STU0234,Gaurav Desai,F,9th,Modern High School,32.8,29.4,49.4,54.7,48.5,critical,False
+STU0235,Neha Desai,F,10th,Sunrise International,53.2,24.7,28.5,56.2,34.4,critical,False
+STU0236,Karan Desai,F,10th,St. Xavier's Academy,50.9,15.5,40.4,42.4,44.2,high,False
+STU0237,Riya Chauhan,F,9th,Delhi Public School,39.4,12.7,28.3,44.6,54.0,critical,False
+STU0238,Amit Desai,F,10th,Modern High School,54.7,16.5,44.2,37.0,44.3,critical,False
+STU0239,Manish Joshi,F,9th,Modern High School,51.4,15.0,30.8,48.9,41.0,high,False
+STU0240,Gaurav Chauhan,M,9th,Delhi Public School,59.2,18.5,45.2,53.7,59.4,high,False
+STU0241,Kavya Verma,F,10th,St. Xavier's Academy,53.0,16.2,21.7,47.6,27.7,critical,False
+STU0242,Neha Reddy,M,12th,Global Tech Institute,58.2,17.2,38.1,69.6,37.2,high,False
+STU0243,Aarav Kapoor,F,11th,Modern High School,52.1,22.5,41.2,52.8,41.7,high,False
+STU0244,Varun Bhat,M,10th,Delhi Public School,73.3,24.2,49.6,53.8,42.0,high,False
+STU0245,Deepika Nair,F,11th,Global Tech Institute,36.0,5.2,38.9,38.4,43.0,critical,False
+STU0246,Karan Desai,M,9th,Modern High School,52.1,20.6,45.2,48.1,56.9,high,False
+STU0247,Aditya Patel,M,10th,Global Tech Institute,45.9,12.4,43.4,38.0,42.5,critical,False
+STU0248,Diya Rao,M,10th,Global Tech Institute,52.7,10.2,38.5,54.0,21.8,critical,True
+STU0249,Shreya Sharma,M,12th,St. Xavier's Academy,48.9,23.1,39.9,51.0,63.3,high,False
+STU0250,Aditya Singh,M,12th,Delhi Public School,67.7,20.7,42.5,47.0,38.7,critical,False
+STU0251,Akash Kapoor,F,9th,Sunrise International,57.2,24.3,53.3,64.5,63.3,medium,False
+STU0252,Nikhil Rao,M,10th,Delhi Public School,50.6,19.5,42.5,47.9,30.1,critical,False
+STU0253,Varun Nair,M,10th,Global Tech Institute,40.0,16.9,35.8,27.4,55.1,critical,False
+STU0254,Akash Patel,M,9th,Global Tech Institute,60.6,21.7,35.5,56.6,55.0,high,False
+STU0255,Varun Chauhan,F,11th,Delhi Public School,34.9,10.8,42.6,27.4,37.8,critical,False
+STU0256,Diya Reddy,F,10th,Modern High School,40.6,15.6,28.7,41.9,39.9,critical,False
+STU0257,Vikram Patel,F,11th,Delhi Public School,61.6,27.8,29.9,32.5,43.7,critical,False
+STU0258,Nikhil Sharma,F,11th,Modern High School,60.4,12.7,50.2,47.8,60.9,high,False
+STU0259,Riya Kapoor,M,9th,Global Tech Institute,53.5,13.6,32.4,50.5,41.6,high,False
+STU0260,Arjun Nair,F,12th,Sunrise International,54.9,8.6,39.4,37.8,51.1,critical,False
+STU0261,Gaurav Rao,M,9th,Delhi Public School,30.0,5.0,18.6,39.3,34.6,critical,False
+STU0262,Rajesh Kumar,F,10th,Delhi Public School,37.2,13.3,24.2,23.3,22.8,critical,True
+STU0263,Kavya Joshi,M,10th,Sunrise International,30.0,20.0,43.4,29.6,48.9,critical,False
+STU0264,Gaurav Sharma,F,10th,Sunrise International,55.4,18.4,46.1,58.9,63.6,high,False
+STU0265,Meera Kumar,M,10th,Modern High School,57.8,22.3,56.2,62.1,49.5,high,False
+STU0266,Aditya Verma,M,10th,Global Tech Institute,45.5,13.7,28.9,52.4,42.3,critical,False
+STU0267,Priya Kumar,F,10th,Global Tech Institute,74.7,25.2,49.2,65.9,59.2,low,False
+STU0268,Varun Verma,F,9th,Modern High School,61.5,20.9,27.1,50.3,42.8,high,False
+STU0269,Priya Verma,M,12th,Modern High School,32.9,12.7,30.9,38.0,40.0,critical,False
+STU0270,Rohan Chauhan,F,11th,Modern High School,80.8,23.4,59.6,59.1,60.2,medium,False
+STU0271,Vikram Bhat,M,12th,Global Tech Institute,53.2,23.2,46.5,45.6,46.5,high,False
+STU0272,Siddharth Kumar,M,11th,St. Xavier's Academy,66.9,21.4,49.3,56.4,61.8,high,False
+STU0273,Manish Rao,M,9th,Sunrise International,45.8,12.8,49.6,64.3,50.6,high,False
+STU0274,Sneha Singh,M,10th,St. Xavier's Academy,56.1,10.9,38.8,35.4,60.5,high,False
+STU0275,Gaurav Joshi,M,10th,Sunrise International,36.3,11.4,26.5,20.0,56.4,critical,False
+STU0276,Rohan Mishra,F,11th,Delhi Public School,59.1,17.8,43.0,55.4,41.1,high,False
+STU0277,Aarav Verma,M,10th,Modern High School,50.8,8.6,40.2,41.2,53.1,high,False
+STU0278,Siddharth Reddy,M,11th,Modern High School,77.4,28.0,44.7,65.5,59.9,low,False
+STU0279,Rahul Kumar,F,10th,Global Tech Institute,43.0,9.5,24.1,41.4,24.1,critical,True
+STU0280,Neha Kumar,M,10th,Delhi Public School,42.9,13.5,51.7,32.1,53.5,critical,False
+STU0281,Nikhil Joshi,M,10th,Delhi Public School,41.5,14.4,33.4,26.5,55.6,critical,False
+STU0282,Amit Sharma,M,9th,Global Tech Institute,69.9,25.2,56.3,68.0,59.0,medium,False
+STU0283,Priya Kapoor,M,12th,St. Xavier's Academy,47.0,13.1,29.4,41.4,44.8,critical,False
+STU0284,Ananya Mishra,M,9th,Global Tech Institute,50.6,16.7,40.5,48.4,40.6,high,False
+STU0285,Aarav Kumar,F,11th,Delhi Public School,32.3,16.0,18.4,48.0,50.3,critical,False
+STU0286,Ananya Desai,M,10th,Delhi Public School,51.6,15.3,25.5,49.7,38.0,critical,False
+STU0287,Riya Nair,M,10th,St. Xavier's Academy,73.9,33.5,64.8,71.3,62.1,low,False
+STU0288,Meera Rao,M,11th,Sunrise International,30.0,18.6,32.6,45.9,36.5,critical,False
+STU0289,Pooja Bhat,M,10th,St. Xavier's Academy,47.6,12.2,50.6,42.5,35.4,critical,False
+STU0290,Arjun Nair,M,12th,St. Xavier's Academy,61.1,34.7,63.2,61.6,68.0,low,False
+STU0291,Amit Mishra,F,12th,Delhi Public School,51.2,15.4,38.8,57.1,49.1,high,False
+STU0292,Gaurav Joshi,M,9th,Delhi Public School,70.5,29.4,47.1,59.8,56.4,medium,False
+STU0293,Karan Sharma,M,11th,Global Tech Institute,51.1,17.3,32.4,24.6,29.7,critical,False
+STU0294,Sneha Mishra,F,10th,Modern High School,43.3,5.5,26.5,28.8,40.9,critical,False
+STU0295,Manish Nair,M,10th,St. Xavier's Academy,54.8,18.2,54.0,58.5,44.9,high,False
+STU0296,Nikhil Mishra,M,10th,Modern High School,54.2,11.3,25.3,42.7,58.1,high,False
+STU0297,Karan Patel,M,11th,Modern High School,52.9,13.6,40.0,38.8,35.5,critical,False
+STU0298,Tanvi Singh,M,10th,Modern High School,86.2,15.1,43.6,72.2,46.5,medium,False
+STU0299,Sneha Gupta,M,9th,Modern High School,45.2,20.8,43.4,58.1,58.7,high,False
+STU0300,Deepika Desai,M,10th,St. Xavier's Academy,63.4,25.2,43.8,52.2,48.8,high,False
+STU0301,Rajesh Desai,F,9th,Delhi Public School,49.1,12.5,44.5,26.7,51.9,critical,False
+STU0302,Shreya Desai,F,10th,Delhi Public School,55.5,21.2,34.6,35.3,41.9,critical,False
+STU0303,Nikhil Singh,F,9th,Sunrise International,66.3,20.9,41.4,67.4,61.0,medium,False
+STU0304,Tanvi Bhat,F,12th,Delhi Public School,42.0,19.7,33.0,54.2,49.2,critical,False
+STU0305,Aarav Patel,F,12th,Delhi Public School,38.8,7.5,26.0,36.2,33.3,critical,False
+STU0306,Simran Verma,F,10th,Delhi Public School,48.7,14.8,28.4,59.6,37.0,critical,False
+STU0307,Aarav Nair,M,10th,Sunrise International,47.0,17.5,48.2,53.3,49.8,critical,False
+STU0308,Siddharth Singh,M,12th,Delhi Public School,80.4,28.4,68.2,85.6,58.6,low,False
+STU0309,Ananya Patel,F,10th,Modern High School,64.4,22.5,38.4,57.8,36.2,critical,False
+STU0310,Pooja Rao,F,11th,Modern High School,51.3,13.6,30.5,48.8,39.5,critical,False
+STU0311,Tanvi Kumar,F,12th,Sunrise International,30.0,12.7,24.8,27.8,48.7,critical,False
+STU0312,Ananya Nair,F,11th,Sunrise International,41.3,13.3,36.1,39.1,44.4,critical,False
+STU0313,Varun Gupta,F,12th,St. Xavier's Academy,65.1,27.4,42.3,62.6,52.3,high,False
+STU0314,Tanvi Reddy,M,9th,Delhi Public School,54.8,18.3,54.0,55.2,45.4,high,False
+STU0315,Ananya Sharma,F,9th,St. Xavier's Academy,54.4,21.6,30.3,58.5,57.7,high,False
+STU0316,Tanvi Bhat,F,11th,St. Xavier's Academy,60.6,27.0,60.2,85.1,68.3,low,False
+STU0317,Simran Desai,F,10th,St. Xavier's Academy,30.0,11.4,21.7,22.8,39.6,critical,False
+STU0318,Nisha Gupta,M,9th,Modern High School,51.0,25.8,48.0,30.2,41.2,critical,False
+STU0319,Amit Desai,F,10th,Global Tech Institute,53.7,28.7,58.5,53.1,51.5,high,False
+STU0320,Siddharth Mishra,F,9th,Modern High School,51.0,18.3,44.8,35.1,49.0,critical,False
+STU0321,Riya Joshi,F,9th,Global Tech Institute,56.6,17.0,44.5,48.8,30.1,critical,False
+STU0322,Kavya Kumar,M,9th,St. Xavier's Academy,46.8,20.6,47.5,56.5,64.1,high,False
+STU0323,Ishaan Chauhan,F,10th,Modern High School,49.4,19.9,43.2,60.9,38.2,critical,False
+STU0324,Nisha Gupta,M,9th,Global Tech Institute,36.2,11.0,23.2,28.9,27.8,critical,False
+STU0325,Sneha Bhat,M,12th,Global Tech Institute,55.2,24.5,57.3,49.7,57.0,high,False
+STU0326,Shreya Joshi,M,12th,Modern High School,54.7,22.7,37.0,51.6,54.4,high,False
+STU0327,Arjun Patel,F,10th,St. Xavier's Academy,82.5,30.4,59.7,75.3,58.6,low,False
+STU0328,Ananya Patel,M,12th,Sunrise International,46.8,11.6,26.2,40.7,21.4,critical,True
+STU0329,Riya Sharma,F,11th,St. Xavier's Academy,30.0,14.5,27.6,37.7,48.4,critical,False
+STU0330,Neha Kapoor,M,12th,Modern High School,89.4,27.3,51.0,59.2,58.0,medium,False
+STU0331,Arjun Sharma,M,10th,Sunrise International,30.0,13.0,38.9,42.9,31.1,critical,False
+STU0332,Gaurav Bhat,M,9th,Delhi Public School,30.0,11.6,35.8,44.4,42.5,critical,False
+STU0333,Aditya Reddy,M,10th,Delhi Public School,30.0,6.6,25.0,39.1,39.2,critical,False
+STU0334,Shreya Mishra,M,10th,Delhi Public School,65.2,20.9,45.6,53.7,47.2,high,False
+STU0335,Karan Rao,M,10th,St. Xavier's Academy,74.7,27.9,61.5,83.4,81.5,low,False
+STU0336,Ananya Patel,M,11th,Sunrise International,57.3,22.3,57.0,45.9,33.8,critical,False
+STU0337,Akash Kumar,F,10th,Modern High School,43.9,8.8,26.9,51.1,27.4,critical,False
+STU0338,Priya Singh,M,9th,Sunrise International,42.5,11.0,32.0,40.0,48.6,critical,False
+STU0339,Diya Sharma,F,11th,St. Xavier's Academy,58.1,25.6,54.0,70.8,68.8,low,False
+STU0340,Meera Mishra,M,11th,St. Xavier's Academy,30.0,12.5,10.0,24.0,25.3,critical,False
+STU0341,Diya Singh,F,9th,Sunrise International,53.1,18.5,45.9,53.5,48.6,high,False
+STU0342,Vikram Nair,F,12th,Modern High School,45.9,14.1,30.7,42.8,27.0,critical,False
+STU0343,Aditya Kumar,F,10th,Global Tech Institute,48.2,10.7,34.6,54.0,50.0,critical,False
+STU0344,Pooja Verma,M,9th,Delhi Public School,55.3,19.5,24.8,31.5,32.8,critical,False
+STU0345,Deepika Reddy,M,12th,Global Tech Institute,60.2,15.8,28.7,43.6,40.3,high,False
+STU0346,Riya Kumar,M,9th,Modern High School,79.8,20.4,55.1,65.7,59.0,low,False
+STU0347,Karan Sharma,F,9th,Delhi Public School,30.3,20.2,27.7,27.0,31.5,critical,False
+STU0348,Sneha Reddy,M,10th,Global Tech Institute,42.3,14.9,35.2,38.2,45.6,critical,False
+STU0349,Tanvi Singh,M,10th,Sunrise International,74.0,23.7,39.1,52.5,58.5,medium,False
+STU0350,Sneha Gupta,F,10th,Modern High School,99.3,38.9,62.0,81.3,89.4,low,False
+STU0351,Gaurav Singh,M,10th,Modern High School,35.4,14.7,37.5,42.5,44.5,critical,False
+STU0352,Pooja Joshi,M,11th,Sunrise International,66.4,14.6,33.6,45.2,35.2,critical,False
+STU0353,Nisha Rao,F,9th,Sunrise International,70.5,15.8,54.1,50.8,54.5,high,False
+STU0354,Ishaan Nair,M,12th,Global Tech Institute,62.9,28.4,49.8,62.9,43.3,high,False
+STU0355,Tanvi Chauhan,M,9th,Global Tech Institute,37.2,10.4,10.7,32.9,34.9,critical,False
+STU0356,Ananya Sharma,M,10th,Modern High School,49.8,19.7,41.4,45.5,49.6,critical,False
+STU0357,Gaurav Joshi,F,12th,Global Tech Institute,32.7,15.6,35.9,42.1,27.3,critical,False
+STU0358,Priya Chauhan,F,10th,Modern High School,56.7,10.9,41.1,45.3,43.2,high,False
+STU0359,Varun Desai,F,12th,Global Tech Institute,75.2,28.2,45.0,70.4,54.6,medium,False
+STU0360,Rahul Verma,F,12th,Global Tech Institute,40.8,20.4,26.4,48.9,47.8,critical,False
+STU0361,Varun Gupta,M,9th,Delhi Public School,59.7,20.2,39.7,60.5,40.2,high,False
+STU0362,Amit Kapoor,M,11th,Modern High School,56.5,26.6,40.8,30.1,51.4,critical,False
+STU0363,Pooja Sharma,F,9th,Delhi Public School,42.0,14.6,27.7,38.3,41.2,critical,False
+STU0364,Shreya Reddy,M,9th,St. Xavier's Academy,41.0,17.4,28.1,46.6,25.4,critical,False
+STU0365,Nikhil Kumar,F,9th,St. Xavier's Academy,41.3,17.8,44.1,50.5,46.7,critical,False
+STU0366,Aarav Rao,F,11th,Modern High School,55.6,15.9,25.8,53.5,29.1,critical,False
+STU0367,Nikhil Rao,M,10th,Global Tech Institute,67.6,17.5,40.3,62.9,33.4,high,False
+STU0368,Deepika Rao,F,11th,Modern High School,52.0,12.9,34.3,60.7,34.2,high,False
+STU0369,Meera Mishra,M,9th,Delhi Public School,41.3,16.4,37.5,52.6,47.7,critical,False
+STU0370,Rohan Rao,M,9th,Delhi Public School,49.2,20.4,45.3,35.9,60.7,critical,False
+STU0371,Neha Sharma,F,12th,St. Xavier's Academy,41.3,18.0,42.4,43.1,51.0,critical,False
+STU0372,Varun Verma,M,10th,Modern High School,67.3,15.0,35.4,55.3,45.3,high,False
+STU0373,Akash Singh,F,9th,St. Xavier's Academy,60.5,12.2,30.2,45.3,49.1,high,False
+STU0374,Arjun Singh,F,9th,St. Xavier's Academy,67.4,24.0,34.8,52.8,50.7,high,False
+STU0375,Rohan Chauhan,F,9th,Global Tech Institute,57.8,20.6,47.0,56.8,45.8,high,False
+STU0376,Riya Reddy,M,10th,Global Tech Institute,57.4,25.8,36.2,43.2,53.7,high,False
+STU0377,Priya Chauhan,F,10th,St. Xavier's Academy,45.4,25.7,43.5,64.9,40.8,high,False
+STU0378,Karan Nair,M,10th,Modern High School,44.3,13.2,38.5,24.2,44.1,critical,False
+STU0379,Gaurav Kapoor,M,9th,Modern High School,54.4,17.7,48.2,60.0,47.7,high,False
+STU0380,Ananya Verma,M,11th,Global Tech Institute,46.8,15.4,44.8,62.8,65.6,medium,False
+STU0381,Priya Gupta,M,12th,St. Xavier's Academy,51.3,18.7,27.0,51.9,30.0,critical,False
+STU0382,Nisha Desai,F,11th,Delhi Public School,64.4,19.3,40.3,56.0,37.1,critical,False
+STU0383,Pooja Verma,F,10th,Delhi Public School,49.9,19.9,44.9,57.3,61.6,high,False
+STU0384,Rohan Chauhan,F,11th,Global Tech Institute,45.5,12.4,50.8,41.8,57.0,high,False
+STU0385,Aarav Mishra,M,12th,St. Xavier's Academy,62.9,17.3,41.1,54.2,41.0,high,False
+STU0386,Amit Mishra,M,10th,St. Xavier's Academy,96.7,33.2,54.3,72.7,67.6,low,False
+STU0387,Varun Verma,F,10th,Modern High School,58.7,25.3,34.4,34.2,40.4,critical,False
+STU0388,Siddharth Nair,F,9th,Modern High School,45.3,10.7,35.5,32.3,51.7,critical,False
+STU0389,Shreya Sharma,M,12th,Modern High School,70.0,26.0,67.1,64.8,69.9,low,False
+STU0390,Varun Kapoor,M,9th,Global Tech Institute,48.3,21.3,53.1,85.7,34.7,critical,False
+STU0391,Diya Verma,F,11th,Global Tech Institute,48.3,19.9,49.1,60.1,51.6,high,False
+STU0392,Deepika Kapoor,F,12th,Sunrise International,59.1,19.3,52.9,59.6,44.9,high,False
+STU0393,Simran Verma,M,11th,Global Tech Institute,74.8,24.5,58.2,53.2,57.5,medium,False
+STU0394,Shreya Kumar,M,10th,Delhi Public School,50.9,12.9,36.9,49.2,51.5,high,False
+STU0395,Akash Patel,F,11th,Modern High School,79.1,27.8,70.7,83.8,61.4,low,False
+STU0396,Aarav Sharma,F,9th,St. Xavier's Academy,83.6,37.4,56.8,63.5,48.4,medium,False
+STU0397,Rahul Bhat,M,10th,Modern High School,59.3,25.0,50.6,69.2,64.0,medium,False
+STU0398,Shreya Reddy,F,9th,Delhi Public School,30.0,12.3,26.8,28.9,36.6,critical,False
+STU0399,Riya Verma,F,10th,Global Tech Institute,65.2,17.9,56.3,62.5,63.1,medium,False
+STU0400,Priya Nair,M,11th,Delhi Public School,81.8,27.5,63.5,67.2,74.7,low,False
+STU0401,Vikram Reddy,F,9th,Delhi Public School,82.4,28.7,52.8,71.9,65.8,low,False
+STU0402,Sneha Verma,F,11th,Delhi Public School,41.0,8.7,25.8,35.8,38.9,critical,False
+STU0403,Pooja Desai,M,10th,Global Tech Institute,50.9,21.7,36.1,55.4,46.2,high,False
+STU0404,Kavya Bhat,F,10th,St. Xavier's Academy,30.0,5.4,28.7,44.7,34.4,critical,False
+STU0405,Pooja Desai,M,9th,St. Xavier's Academy,56.1,10.2,19.4,29.7,28.1,critical,False
+STU0406,Diya Joshi,M,9th,Sunrise International,41.5,15.2,46.3,30.1,37.9,critical,False
+STU0407,Akash Gupta,F,10th,St. Xavier's Academy,35.1,17.7,34.7,20.0,31.7,critical,False
+STU0408,Akash Singh,F,10th,Modern High School,63.5,28.2,43.5,46.9,55.2,high,False
+STU0409,Aarav Gupta,M,12th,Global Tech Institute,70.5,23.1,63.7,66.2,54.9,medium,False
+STU0410,Karan Joshi,F,11th,Delhi Public School,46.4,14.1,45.5,39.6,51.2,critical,False
+STU0411,Neha Desai,F,10th,Modern High School,56.2,8.5,29.3,49.0,37.0,critical,False
+STU0412,Diya Rao,M,9th,Delhi Public School,48.5,18.2,43.8,41.7,34.2,critical,False
+STU0413,Nisha Reddy,F,10th,Delhi Public School,33.8,9.4,13.2,34.1,19.7,critical,True
+STU0414,Ishaan Gupta,M,11th,St. Xavier's Academy,54.8,22.9,19.0,48.1,44.0,high,False
+STU0415,Tanvi Nair,M,11th,Delhi Public School,48.6,15.4,20.2,40.9,23.5,critical,True
+STU0416,Rohan Mishra,M,10th,St. Xavier's Academy,39.2,17.3,29.6,30.1,66.6,high,False
+STU0417,Ishaan Mishra,M,11th,Sunrise International,46.8,17.0,39.2,45.9,47.3,critical,False
+STU0418,Rohan Joshi,M,12th,Delhi Public School,51.4,11.1,29.5,45.2,46.0,high,False
+STU0419,Varun Patel,F,10th,Modern High School,36.2,12.6,29.6,52.7,52.9,critical,False
+STU0420,Manish Gupta,M,9th,Modern High School,63.1,21.0,39.2,53.9,33.6,critical,False
+STU0421,Rajesh Kumar,M,10th,Delhi Public School,38.4,8.5,28.4,24.6,30.5,critical,False
+STU0422,Deepika Kapoor,M,12th,Modern High School,63.0,10.9,43.0,62.2,54.4,high,False
+STU0423,Ishaan Joshi,F,11th,St. Xavier's Academy,30.0,9.5,34.3,39.2,23.3,critical,False
+STU0424,Karan Mishra,F,10th,Global Tech Institute,36.8,10.0,10.0,52.2,12.0,critical,True
+STU0425,Deepika Kumar,F,10th,St. Xavier's Academy,63.5,32.2,38.0,48.3,56.7,high,False
+STU0426,Nisha Chauhan,M,11th,St. Xavier's Academy,57.0,27.1,54.1,44.8,48.3,high,False
+STU0427,Priya Chauhan,F,11th,Delhi Public School,63.4,22.4,50.2,75.2,42.5,high,False
+STU0428,Varun Joshi,M,12th,Global Tech Institute,53.8,20.4,42.7,40.1,54.5,high,False
+STU0429,Shreya Desai,F,9th,Delhi Public School,37.2,11.3,43.1,40.1,35.3,critical,False
+STU0430,Arjun Singh,F,9th,Modern High School,60.5,26.7,39.9,51.8,55.3,high,False
+STU0431,Ananya Bhat,M,9th,Delhi Public School,30.0,12.2,26.2,34.6,24.4,critical,True
+STU0432,Nikhil Gupta,F,10th,St. Xavier's Academy,30.0,13.7,45.2,34.2,33.2,critical,False
+STU0433,Siddharth Singh,M,11th,Modern High School,61.6,29.9,42.5,54.9,63.0,high,False
+STU0434,Rajesh Desai,F,9th,Sunrise International,54.4,16.0,36.9,37.2,51.8,critical,False
+STU0435,Neha Nair,F,11th,St. Xavier's Academy,36.4,15.0,35.3,26.8,52.5,critical,False
+STU0436,Manish Singh,M,9th,St. Xavier's Academy,52.3,15.7,23.7,32.6,36.4,critical,False
+STU0437,Riya Sharma,M,9th,Delhi Public School,51.5,21.7,31.2,35.2,42.9,critical,False
+STU0438,Akash Gupta,F,11th,Global Tech Institute,43.8,11.3,45.9,47.7,44.9,critical,False
+STU0439,Manish Kumar,M,12th,Modern High School,39.3,19.8,36.4,45.2,32.0,critical,False
+STU0440,Priya Patel,F,11th,Sunrise International,53.5,26.9,36.3,77.1,41.3,high,False
+STU0441,Arjun Gupta,M,11th,Global Tech Institute,62.6,13.8,38.5,35.1,46.9,critical,False
+STU0442,Manish Reddy,M,9th,Global Tech Institute,45.4,18.0,32.5,37.4,50.9,critical,False
+STU0443,Rohan Patel,M,12th,Modern High School,30.0,16.2,42.4,39.5,45.7,critical,False
+STU0444,Meera Patel,M,10th,Global Tech Institute,54.2,27.1,42.7,56.4,43.0,high,False
+STU0445,Sneha Joshi,M,9th,St. Xavier's Academy,54.2,20.9,37.0,58.2,47.2,high,False
+STU0446,Deepika Nair,M,11th,Modern High School,58.5,16.4,35.8,31.6,31.9,critical,False
+STU0447,Simran Chauhan,M,12th,St. Xavier's Academy,63.6,21.7,55.1,73.8,67.8,low,False
+STU0448,Tanvi Desai,M,12th,Modern High School,55.7,25.7,26.4,70.0,48.2,high,False
+STU0449,Aarav Patel,M,11th,Sunrise International,42.4,19.5,42.8,54.0,53.7,critical,False
+STU0450,Pooja Singh,M,9th,Delhi Public School,67.4,15.1,59.8,56.0,56.5,high,False
+STU0451,Nikhil Bhat,M,12th,Global Tech Institute,60.1,26.5,55.4,55.3,51.3,high,False
+STU0452,Sneha Singh,F,10th,Global Tech Institute,45.9,13.4,34.2,52.4,32.2,critical,False
+STU0453,Akash Sharma,M,9th,St. Xavier's Academy,73.1,25.9,51.7,56.6,60.8,medium,False
+STU0454,Meera Joshi,M,12th,Sunrise International,87.1,26.9,33.0,38.9,45.6,high,False
+STU0455,Simran Desai,F,9th,Global Tech Institute,30.0,10.8,15.8,35.0,23.1,critical,True
+STU0456,Gaurav Kapoor,M,12th,Global Tech Institute,45.6,13.3,40.4,40.2,37.4,critical,False
+STU0457,Amit Singh,F,9th,Global Tech Institute,69.2,19.0,36.9,47.8,45.2,high,False
+STU0458,Rajesh Mishra,M,9th,Delhi Public School,34.6,9.1,29.6,20.0,28.8,critical,False
+STU0459,Vikram Rao,F,12th,Global Tech Institute,61.6,22.5,50.6,55.6,58.3,high,False
+STU0460,Priya Mishra,M,10th,Global Tech Institute,60.6,19.4,56.1,48.8,49.3,high,False
+STU0461,Akash Rao,F,10th,Global Tech Institute,54.0,31.5,25.7,46.2,46.8,high,False
+STU0462,Amit Sharma,F,11th,Global Tech Institute,82.5,24.0,61.0,75.5,54.3,medium,False
+STU0463,Karan Bhat,M,9th,Modern High School,47.6,12.1,26.3,46.0,34.8,critical,False
+STU0464,Shreya Bhat,F,10th,Modern High School,39.5,17.3,25.0,46.9,26.7,critical,False
+STU0465,Nikhil Patel,F,12th,Modern High School,49.0,21.0,34.2,24.9,42.9,critical,False
+STU0466,Varun Sharma,F,11th,Sunrise International,37.8,16.4,52.3,49.0,36.7,critical,False
+STU0467,Nisha Nair,M,11th,Modern High School,81.8,22.4,62.4,48.1,56.2,medium,False
+STU0468,Manish Sharma,F,12th,Delhi Public School,57.2,11.6,33.3,35.9,53.5,critical,False
+STU0469,Aarav Rao,F,11th,Global Tech Institute,59.8,19.1,40.9,33.8,49.5,critical,False
+STU0470,Rajesh Nair,F,11th,Sunrise International,54.0,12.8,45.9,52.4,56.7,high,False
+STU0471,Priya Joshi,F,11th,Sunrise International,51.9,17.5,46.8,29.9,51.8,critical,False
+STU0472,Rahul Kumar,M,10th,Delhi Public School,37.4,10.3,21.7,31.2,43.7,critical,False
+STU0473,Rohan Chauhan,F,10th,Modern High School,61.3,33.2,55.7,52.4,66.2,medium,False
+STU0474,Vikram Singh,F,10th,Modern High School,73.5,23.2,47.3,44.9,39.5,high,False
+STU0475,Meera Sharma,M,11th,Sunrise International,31.0,11.0,30.5,41.0,44.8,critical,False
+STU0476,Varun Kapoor,M,11th,Modern High School,48.6,23.0,34.7,53.0,45.7,critical,False
+STU0477,Rohan Joshi,F,10th,St. Xavier's Academy,42.8,16.0,15.8,44.2,21.1,critical,True
+STU0478,Varun Sharma,M,9th,Delhi Public School,64.8,18.7,40.1,54.9,42.5,high,False
+STU0479,Riya Gupta,F,9th,Modern High School,58.9,25.6,48.3,71.1,63.1,medium,False
+STU0480,Karan Nair,M,11th,Global Tech Institute,60.9,12.0,35.8,65.4,46.8,high,False
+STU0481,Ishaan Rao,F,10th,Delhi Public School,33.1,10.8,31.0,24.4,38.9,critical,False
+STU0482,Sneha Nair,F,10th,Modern High School,58.6,16.7,41.1,45.8,29.7,critical,False
+STU0483,Karan Chauhan,F,11th,Modern High School,50.2,18.7,24.1,54.7,39.3,critical,False
+STU0484,Karan Rao,F,11th,St. Xavier's Academy,68.3,24.7,42.3,50.8,65.5,medium,False
+STU0485,Nikhil Reddy,M,11th,St. Xavier's Academy,32.0,28.0,49.7,38.7,38.1,critical,False
+STU0486,Karan Reddy,F,11th,Global Tech Institute,76.9,23.8,43.7,53.7,35.9,high,False
+STU0487,Gaurav Mishra,M,9th,Modern High School,58.9,21.3,47.0,50.6,39.7,critical,False
+STU0488,Simran Mishra,M,10th,Delhi Public School,41.6,10.3,29.7,28.4,35.5,critical,False
+STU0489,Pooja Bhat,M,12th,Modern High School,37.3,13.6,31.8,36.2,21.5,critical,False
+STU0490,Karan Gupta,F,12th,Modern High School,61.7,16.1,56.8,41.7,56.0,high,False
+STU0491,Amit Joshi,F,10th,Sunrise International,33.8,12.2,39.3,28.1,63.9,critical,False
+STU0492,Deepika Sharma,M,10th,St. Xavier's Academy,36.4,12.9,32.8,45.4,30.9,critical,False
+STU0493,Nisha Reddy,F,12th,Global Tech Institute,63.8,17.8,51.1,47.1,34.1,critical,False
+STU0494,Arjun Gupta,M,10th,Global Tech Institute,45.4,11.6,43.8,42.4,54.0,critical,False
+STU0495,Vikram Desai,M,12th,Sunrise International,67.4,22.5,42.3,47.3,38.5,critical,False
+STU0496,Vikram Singh,F,10th,Modern High School,30.0,2.0,10.0,33.5,20.6,critical,False
+STU0497,Varun Chauhan,F,11th,Global Tech Institute,76.7,15.4,38.4,55.7,69.2,low,False
+STU0498,Karan Rao,M,10th,Delhi Public School,32.3,2.0,29.4,36.2,34.6,critical,False
+STU0499,Priya Kapoor,F,9th,Delhi Public School,46.2,11.4,27.7,45.1,48.3,critical,False
+STU0500,Rajesh Kapoor,M,10th,Global Tech Institute,39.6,14.8,48.6,37.3,48.0,critical,False
+STU0501,Kavya Gupta,F,12th,Sunrise International,47.7,15.6,41.0,49.3,54.4,critical,False
+STU0502,Siddharth Nair,F,9th,Global Tech Institute,68.5,23.9,56.4,100.0,56.3,medium,False
+STU0503,Shreya Singh,F,11th,Global Tech Institute,55.4,18.3,24.2,40.8,47.2,high,False
+STU0504,Priya Chauhan,M,11th,Sunrise International,72.2,20.6,51.5,42.9,54.7,high,False
+STU0505,Aarav Reddy,F,11th,Modern High School,75.2,33.3,39.4,85.0,47.6,medium,False
+STU0506,Rohan Chauhan,F,9th,Modern High School,64.3,22.2,45.4,56.4,50.8,high,False
+STU0507,Sneha Desai,M,10th,Sunrise International,47.0,11.8,54.8,48.3,54.0,critical,False
+STU0508,Rohan Verma,F,12th,Global Tech Institute,60.0,26.3,51.0,69.0,73.4,low,False
+STU0509,Ananya Singh,F,11th,Modern High School,40.0,18.3,28.4,59.9,47.1,critical,False
+STU0510,Neha Gupta,F,10th,St. Xavier's Academy,85.4,25.9,55.1,51.1,61.8,medium,False
+STU0511,Gaurav Bhat,M,9th,Modern High School,38.9,16.8,34.9,32.1,50.7,critical,False
+STU0512,Rahul Chauhan,M,10th,Delhi Public School,61.3,14.2,37.3,51.7,40.0,high,False
+STU0513,Nikhil Joshi,F,10th,Modern High School,63.3,22.8,48.5,67.7,62.8,medium,False
+STU0514,Priya Kumar,M,10th,Global Tech Institute,46.2,15.5,21.5,73.6,40.9,high,False
+STU0515,Aditya Desai,F,11th,Modern High School,64.5,23.9,49.6,50.4,40.6,high,False
+STU0516,Kavya Patel,F,9th,Sunrise International,89.5,23.6,54.2,83.6,53.1,medium,False
+STU0517,Akash Sharma,F,10th,Sunrise International,52.4,14.5,37.0,44.0,36.0,critical,False
+STU0518,Nikhil Joshi,F,10th,Delhi Public School,42.6,15.2,30.0,52.0,42.2,critical,False
+STU0519,Meera Rao,F,9th,Delhi Public School,30.0,8.5,19.0,25.8,32.6,critical,False
+STU0520,Tanvi Chauhan,F,10th,Delhi Public School,60.0,22.5,41.6,39.3,55.1,high,False
+STU0521,Deepika Sharma,M,10th,Modern High School,56.7,13.6,31.5,53.9,30.2,critical,False
+STU0522,Kavya Gupta,M,10th,Global Tech Institute,31.2,7.3,22.0,36.2,31.6,critical,False
+STU0523,Nisha Bhat,F,11th,St. Xavier's Academy,60.3,17.9,44.9,38.6,46.2,critical,False
+STU0524,Priya Bhat,M,10th,Delhi Public School,30.0,4.0,25.3,28.5,31.1,critical,False
+STU0525,Arjun Verma,M,12th,St. Xavier's Academy,47.3,19.7,36.6,51.8,43.0,critical,False
+STU0526,Rajesh Bhat,F,11th,Global Tech Institute,42.1,8.5,58.4,33.9,37.8,critical,False
+STU0527,Arjun Reddy,F,10th,Global Tech Institute,30.0,10.3,16.8,28.9,31.8,critical,False
+STU0528,Kavya Chauhan,M,11th,Delhi Public School,36.6,6.5,35.2,20.0,44.3,critical,False
+STU0529,Rahul Joshi,M,11th,St. Xavier's Academy,53.1,12.5,41.1,47.8,46.6,high,False
+STU0530,Karan Bhat,M,9th,Modern High School,34.6,4.9,27.4,21.9,31.4,critical,False
+STU0531,Rajesh Chauhan,M,9th,Sunrise International,31.8,13.2,40.9,46.9,61.5,high,False
+STU0532,Nisha Verma,M,9th,Sunrise International,56.7,25.3,47.0,56.3,53.1,high,False
+STU0533,Rahul Rao,F,10th,Modern High School,65.2,16.8,58.4,48.0,49.8,high,False
+STU0534,Nikhil Kapoor,F,9th,Sunrise International,72.1,32.0,56.1,64.2,59.0,low,False
+STU0535,Varun Kapoor,M,11th,Delhi Public School,48.3,13.1,44.5,43.3,47.8,critical,False
+STU0536,Nisha Chauhan,F,11th,Delhi Public School,30.0,6.0,23.8,28.8,16.5,critical,False
+STU0537,Vikram Reddy,F,12th,St. Xavier's Academy,45.2,12.8,39.4,38.0,39.4,critical,False
+STU0538,Siddharth Rao,F,9th,Sunrise International,64.3,25.1,48.0,42.4,61.7,high,False
+STU0539,Amit Joshi,M,10th,St. Xavier's Academy,30.0,2.0,33.7,20.0,40.8,critical,False
+STU0540,Deepika Mishra,M,11th,Modern High School,38.2,15.2,25.6,48.3,29.1,critical,False
+STU0541,Nikhil Singh,F,9th,St. Xavier's Academy,59.1,22.9,56.0,56.6,72.6,medium,False
+STU0542,Deepika Bhat,F,9th,Sunrise International,40.5,16.5,34.7,39.2,38.6,critical,False
+STU0543,Diya Verma,F,10th,St. Xavier's Academy,75.2,28.2,50.9,69.2,56.8,low,False
+STU0544,Manish Sharma,F,11th,Sunrise International,51.7,19.8,43.2,65.6,46.2,high,False
+STU0545,Rahul Gupta,F,10th,St. Xavier's Academy,39.7,12.5,34.5,39.0,46.5,critical,False
+STU0546,Neha Kumar,F,10th,Delhi Public School,47.3,19.9,49.3,77.3,57.9,high,False
+STU0547,Ananya Kumar,F,9th,Global Tech Institute,65.5,26.3,56.7,47.8,54.9,high,False
+STU0548,Nikhil Rao,F,10th,Modern High School,46.8,24.8,52.5,48.9,54.8,critical,False
+STU0549,Deepika Sharma,F,9th,Delhi Public School,77.0,22.7,44.8,71.1,32.4,high,False
+STU0550,Gaurav Mishra,F,11th,Sunrise International,37.9,18.4,42.0,38.8,36.4,critical,False
+STU0551,Pooja Desai,F,10th,St. Xavier's Academy,74.3,27.3,40.6,63.9,69.6,low,False
+STU0552,Rohan Nair,F,10th,Delhi Public School,43.0,14.0,10.0,22.7,35.3,critical,False
+STU0553,Siddharth Sharma,M,12th,Global Tech Institute,52.1,9.1,41.5,42.7,29.2,critical,False
+STU0554,Vikram Joshi,M,10th,St. Xavier's Academy,65.0,23.1,35.2,51.5,44.9,high,False
+STU0555,Arjun Desai,F,11th,St. Xavier's Academy,30.0,14.1,36.3,48.2,60.4,high,False
+STU0556,Neha Kapoor,M,10th,St. Xavier's Academy,34.4,10.4,16.6,35.6,22.6,critical,False
+STU0557,Amit Singh,M,9th,Delhi Public School,67.2,19.6,61.3,48.4,50.7,high,False
+STU0558,Akash Reddy,F,12th,Modern High School,51.6,15.3,59.1,46.2,64.7,high,False
+STU0559,Manish Gupta,M,12th,Sunrise International,46.5,12.8,29.6,53.6,44.4,critical,False
+STU0560,Riya Desai,M,9th,Delhi Public School,50.3,15.3,62.3,66.0,56.6,medium,False
+STU0561,Karan Patel,F,12th,Global Tech Institute,65.6,25.4,46.5,75.0,51.2,high,False
+STU0562,Neha Desai,M,10th,Modern High School,38.3,17.8,33.9,57.8,27.7,critical,False
+STU0563,Manish Reddy,F,12th,Modern High School,50.6,18.6,27.7,52.4,39.8,critical,False
+STU0564,Meera Singh,F,12th,Delhi Public School,31.6,7.1,25.4,20.0,36.7,critical,False
+STU0565,Pooja Desai,F,9th,Sunrise International,81.8,28.6,54.2,74.0,62.5,low,False
+STU0566,Nikhil Mishra,F,10th,Global Tech Institute,53.3,22.5,37.7,39.2,48.1,critical,False
+STU0567,Pooja Chauhan,M,12th,Modern High School,60.9,17.6,34.6,60.3,50.8,high,False
+STU0568,Rohan Desai,M,11th,Delhi Public School,34.0,4.8,21.2,21.5,15.3,critical,True
+STU0569,Manish Rao,F,11th,Global Tech Institute,66.5,20.5,38.9,72.1,39.0,high,False
+STU0570,Akash Patel,F,11th,Global Tech Institute,69.8,27.3,37.2,75.8,57.3,medium,False
+STU0571,Ananya Joshi,M,10th,Modern High School,60.3,23.4,63.3,47.0,57.2,high,False
+STU0572,Siddharth Kapoor,M,9th,Delhi Public School,57.2,18.2,39.5,45.3,55.7,high,False
+STU0573,Rajesh Patel,M,10th,St. Xavier's Academy,44.0,13.8,27.9,51.1,39.9,critical,False
+STU0574,Pooja Reddy,M,9th,Global Tech Institute,57.1,21.9,46.9,56.5,51.7,high,False
+STU0575,Aarav Bhat,F,10th,Delhi Public School,40.4,14.8,39.0,62.7,58.8,high,False
+STU0576,Amit Sharma,M,9th,Sunrise International,43.3,13.2,43.0,30.4,36.3,critical,False
+STU0577,Manish Bhat,F,9th,Global Tech Institute,80.7,28.4,51.9,70.1,54.2,medium,False
+STU0578,Diya Rao,M,12th,Global Tech Institute,59.3,13.5,30.1,58.2,42.3,high,False
+STU0579,Nisha Patel,M,10th,Sunrise International,46.5,13.6,20.6,45.8,33.6,critical,False
+STU0580,Varun Mishra,M,10th,Delhi Public School,61.3,23.5,52.4,53.4,58.1,high,False
+STU0581,Shreya Nair,M,11th,St. Xavier's Academy,52.3,17.4,48.8,66.2,24.8,high,True
+STU0582,Ananya Kapoor,M,11th,Modern High School,53.0,17.3,46.4,55.5,67.8,medium,False
+STU0583,Diya Patel,F,11th,Global Tech Institute,30.0,12.7,29.4,35.8,20.9,critical,True
+STU0584,Akash Chauhan,F,11th,St. Xavier's Academy,41.8,24.2,35.4,36.5,44.4,critical,False
+STU0585,Diya Desai,M,11th,Global Tech Institute,54.8,19.8,38.7,62.3,49.9,high,False
+STU0586,Nisha Verma,M,9th,Global Tech Institute,79.2,23.1,38.3,80.1,50.5,medium,False
+STU0587,Aarav Bhat,F,10th,Delhi Public School,58.2,19.0,40.5,43.2,30.4,critical,False
+STU0588,Sneha Kapoor,M,9th,Sunrise International,32.4,10.2,28.7,31.7,56.1,critical,False
+STU0589,Rahul Kapoor,F,10th,St. Xavier's Academy,44.4,13.0,31.8,43.6,33.3,critical,False
+STU0590,Pooja Mishra,M,12th,St. Xavier's Academy,68.4,31.7,49.3,58.6,46.3,high,False
+STU0591,Diya Reddy,F,9th,Sunrise International,46.2,17.0,51.2,32.4,70.9,high,False
+STU0592,Meera Joshi,M,12th,Delhi Public School,67.9,22.3,54.5,82.0,67.4,low,False
+STU0593,Karan Reddy,F,9th,Global Tech Institute,66.6,20.4,50.8,50.2,43.0,high,False
+STU0594,Amit Singh,M,9th,Global Tech Institute,50.0,23.9,20.3,40.3,48.3,high,False
+STU0595,Aditya Mishra,F,12th,Modern High School,61.0,19.9,37.0,66.0,44.7,high,False
+STU0596,Simran Singh,M,9th,Global Tech Institute,44.5,24.3,46.1,56.1,66.5,high,False
+STU0597,Priya Rao,M,12th,Modern High School,67.8,23.1,37.2,68.5,55.4,medium,False
+STU0598,Diya Nair,F,9th,Global Tech Institute,57.0,8.6,17.5,45.3,16.2,critical,False
+STU0599,Tanvi Joshi,M,12th,Sunrise International,76.4,33.8,42.1,54.6,57.2,medium,False
+STU0600,Pooja Nair,F,11th,Delhi Public School,56.0,2.3,26.4,49.3,37.3,critical,False
+STU0601,Akash Chauhan,M,9th,St. Xavier's Academy,47.8,13.2,41.6,50.1,46.6,critical,False
+STU0602,Akash Kumar,F,11th,Delhi Public School,76.3,26.8,57.9,62.4,66.6,low,False
+STU0603,Pooja Joshi,F,10th,Modern High School,58.0,18.2,58.6,50.2,65.8,medium,False
+STU0604,Riya Chauhan,F,9th,St. Xavier's Academy,37.2,17.2,39.0,39.2,31.2,critical,False
+STU0605,Pooja Rao,M,9th,Delhi Public School,45.9,12.2,25.5,39.6,35.7,critical,False
+STU0606,Nisha Kumar,F,11th,Delhi Public School,59.9,18.9,45.4,43.8,49.8,high,False
+STU0607,Tanvi Nair,F,12th,St. Xavier's Academy,40.2,18.5,25.6,29.2,20.5,critical,True
+STU0608,Shreya Patel,M,10th,Sunrise International,66.1,21.4,49.6,42.0,49.8,high,False
+STU0609,Priya Gupta,F,10th,Global Tech Institute,41.5,10.6,47.9,42.1,50.1,critical,False
+STU0610,Aditya Kapoor,M,10th,Delhi Public School,46.7,9.6,34.3,20.0,43.5,critical,False
+STU0611,Aditya Gupta,F,9th,Delhi Public School,66.2,26.4,53.5,50.1,59.0,high,False
+STU0612,Amit Joshi,F,11th,Delhi Public School,67.8,21.2,42.8,52.6,38.1,critical,False
+STU0613,Manish Reddy,F,10th,Delhi Public School,62.0,19.9,36.4,47.6,49.9,high,False
+STU0614,Meera Desai,M,10th,Modern High School,44.3,22.6,27.3,53.9,29.9,critical,False
+STU0615,Karan Desai,M,11th,Modern High School,43.7,11.4,16.9,26.2,53.8,critical,False
+STU0616,Ishaan Mishra,F,10th,St. Xavier's Academy,59.7,14.9,47.0,50.6,49.2,high,False
+STU0617,Deepika Rao,F,12th,Modern High School,56.7,21.6,40.4,64.9,59.9,medium,False
+STU0618,Akash Desai,F,11th,Modern High School,49.5,20.7,55.6,43.7,51.8,critical,False
+STU0619,Rohan Chauhan,F,9th,St. Xavier's Academy,50.9,16.8,44.7,55.0,46.3,high,False
+STU0620,Neha Bhat,F,12th,Sunrise International,64.0,30.0,52.6,77.2,35.4,high,False
+STU0621,Simran Joshi,F,9th,St. Xavier's Academy,56.7,19.6,45.9,62.8,44.4,high,False
+STU0622,Gaurav Joshi,M,9th,Global Tech Institute,53.2,28.7,46.8,50.6,59.5,high,False
+STU0623,Siddharth Chauhan,M,11th,St. Xavier's Academy,32.8,2.5,20.8,32.1,23.9,critical,False
+STU0624,Pooja Nair,M,10th,Modern High School,69.5,20.2,41.7,68.1,38.8,high,False
+STU0625,Sneha Verma,F,12th,Delhi Public School,30.0,8.3,31.8,30.7,32.6,critical,False
+STU0626,Varun Patel,M,10th,Global Tech Institute,57.2,7.6,35.2,35.3,40.7,critical,False
+STU0627,Karan Kumar,M,10th,St. Xavier's Academy,66.3,19.1,27.2,35.3,24.9,critical,False
+STU0628,Tanvi Kumar,M,10th,Global Tech Institute,45.8,12.5,30.8,44.1,43.6,critical,False
+STU0629,Rohan Verma,F,11th,Global Tech Institute,72.6,20.7,40.5,20.0,51.1,high,False
+STU0630,Diya Chauhan,M,9th,Global Tech Institute,43.6,16.7,25.2,49.5,45.8,critical,False
+STU0631,Deepika Reddy,F,12th,Delhi Public School,51.4,6.1,18.2,36.7,33.1,critical,False
+STU0632,Vikram Mishra,F,10th,Modern High School,68.3,20.2,51.8,59.0,32.2,critical,False
+STU0633,Rahul Verma,F,10th,Delhi Public School,52.1,19.8,48.5,44.9,43.0,high,False
+STU0634,Meera Reddy,M,10th,St. Xavier's Academy,60.7,22.0,47.2,63.7,35.4,high,False
+STU0635,Sneha Rao,M,11th,Modern High School,76.1,24.0,45.3,77.7,50.5,medium,False
+STU0636,Meera Desai,F,12th,Delhi Public School,35.1,12.6,37.4,50.2,29.1,critical,False
+STU0637,Rohan Bhat,M,10th,Modern High School,57.5,14.5,57.8,46.5,45.0,high,False
+STU0638,Manish Joshi,M,10th,Global Tech Institute,62.3,26.2,46.0,67.5,65.1,low,False
+STU0639,Shreya Kapoor,M,10th,Global Tech Institute,47.3,18.2,38.1,39.5,39.8,critical,False
+STU0640,Manish Verma,F,10th,Sunrise International,45.0,19.8,40.4,44.9,56.0,high,False
+STU0641,Akash Gupta,F,9th,Modern High School,30.0,5.7,25.4,33.3,22.5,critical,False
+STU0642,Pooja Kumar,F,9th,Modern High School,70.1,29.8,42.8,59.1,61.2,medium,False
+STU0643,Rahul Singh,F,10th,Delhi Public School,60.6,21.1,50.4,66.9,54.5,high,False
+STU0644,Aditya Sharma,F,9th,St. Xavier's Academy,50.5,22.8,33.8,41.6,44.2,high,False
+STU0645,Sneha Rao,M,9th,Sunrise International,66.8,15.3,37.6,55.9,59.9,high,False
+STU0646,Rahul Bhat,F,12th,Sunrise International,31.5,17.9,33.9,20.0,43.6,critical,False
+STU0647,Meera Bhat,M,9th,Sunrise International,56.1,25.7,37.2,67.8,39.1,high,False
+STU0648,Neha Nair,M,12th,Global Tech Institute,48.1,31.7,64.7,46.7,77.0,high,False
+STU0649,Sneha Bhat,M,10th,Global Tech Institute,49.3,13.6,23.8,54.4,35.3,critical,False
+STU0650,Gaurav Singh,M,12th,Modern High School,43.0,17.0,29.0,40.2,44.2,critical,False
+STU0651,Kavya Patel,F,9th,Global Tech Institute,47.7,21.6,46.7,41.1,61.6,high,False
+STU0652,Rohan Singh,F,10th,St. Xavier's Academy,40.9,8.1,47.6,25.5,48.0,critical,False
+STU0653,Rohan Gupta,F,11th,Global Tech Institute,36.9,11.8,35.1,20.9,45.7,critical,False
+STU0654,Meera Sharma,F,11th,Modern High School,49.1,17.2,41.1,50.6,39.8,critical,False
+STU0655,Varun Singh,F,10th,Sunrise International,30.0,9.4,33.5,28.6,43.4,critical,False
+STU0656,Diya Nair,F,11th,Delhi Public School,49.0,21.3,46.5,43.6,35.2,critical,False
+STU0657,Ishaan Desai,F,9th,Sunrise International,87.6,28.8,56.0,65.9,64.5,low,False
+STU0658,Priya Singh,F,9th,Delhi Public School,63.2,27.9,49.3,67.8,56.0,medium,False
+STU0659,Pooja Joshi,F,9th,Sunrise International,74.1,18.5,58.5,62.2,63.3,low,False
+STU0660,Shreya Kumar,M,11th,Modern High School,90.6,27.7,58.1,61.4,62.9,low,False
+STU0661,Ananya Reddy,M,10th,Global Tech Institute,50.3,17.5,32.4,50.0,24.6,critical,True
+STU0662,Rahul Kapoor,F,9th,Sunrise International,45.6,18.7,44.3,49.8,61.4,high,False
+STU0663,Manish Singh,F,12th,Sunrise International,76.4,23.4,63.3,62.9,64.8,low,False
+STU0664,Siddharth Gupta,M,10th,Modern High School,40.8,16.8,44.6,32.2,51.6,critical,False
+STU0665,Tanvi Sharma,F,11th,Modern High School,72.7,13.8,54.3,52.1,48.2,high,False
+STU0666,Arjun Singh,F,9th,Delhi Public School,42.7,10.3,31.4,36.0,34.2,critical,False
+STU0667,Rohan Sharma,M,10th,Sunrise International,65.1,23.0,48.5,70.2,59.1,medium,False
+STU0668,Karan Rao,F,10th,Global Tech Institute,50.4,26.8,53.6,81.2,49.8,high,False
+STU0669,Deepika Kumar,F,10th,St. Xavier's Academy,55.2,18.9,36.9,70.7,42.1,high,False
+STU0670,Ananya Joshi,M,9th,Delhi Public School,45.1,10.8,35.2,46.4,35.1,critical,False
+STU0671,Varun Bhat,M,9th,Sunrise International,60.6,25.7,44.9,56.4,41.5,high,False
+STU0672,Simran Sharma,M,11th,Delhi Public School,37.6,16.7,48.1,31.3,34.6,critical,False
+STU0673,Diya Mishra,F,10th,St. Xavier's Academy,61.5,20.7,52.2,68.2,55.0,medium,False
+STU0674,Nikhil Rao,M,9th,Sunrise International,53.1,19.5,60.6,52.9,59.0,high,False
+STU0675,Ishaan Patel,M,12th,Global Tech Institute,71.9,21.7,43.6,62.3,40.1,medium,False
+STU0676,Riya Desai,F,11th,Global Tech Institute,60.5,18.9,35.0,46.7,50.6,high,False
+STU0677,Aditya Chauhan,F,9th,St. Xavier's Academy,42.0,12.4,31.3,42.6,40.1,critical,False
+STU0678,Siddharth Joshi,F,12th,Global Tech Institute,72.4,22.4,21.7,56.6,46.7,high,False
+STU0679,Siddharth Desai,F,9th,Sunrise International,42.2,12.7,49.8,45.4,52.3,critical,False
+STU0680,Varun Joshi,F,11th,Sunrise International,32.3,13.6,36.4,29.4,29.1,critical,False
+STU0681,Shreya Sharma,M,11th,Global Tech Institute,31.3,15.8,21.4,38.5,31.8,critical,False
+STU0682,Arjun Singh,M,11th,Sunrise International,30.0,15.5,37.3,21.1,49.4,critical,False
+STU0683,Amit Patel,F,12th,Sunrise International,49.4,20.0,49.4,56.3,47.1,critical,False
+STU0684,Arjun Bhat,F,11th,Delhi Public School,33.6,12.3,33.2,30.7,39.7,critical,False
+STU0685,Manish Kapoor,F,9th,Sunrise International,37.6,6.9,39.2,39.7,39.0,critical,False
+STU0686,Vikram Joshi,M,10th,St. Xavier's Academy,48.0,9.2,22.4,48.2,32.1,critical,False
+STU0687,Arjun Joshi,F,10th,St. Xavier's Academy,87.1,19.3,53.8,82.9,41.8,medium,False
+STU0688,Gaurav Gupta,F,11th,Global Tech Institute,62.7,19.0,39.5,45.9,56.8,high,False
+STU0689,Aditya Sharma,M,11th,Delhi Public School,58.7,24.6,34.5,46.2,38.8,critical,False
+STU0690,Nisha Chauhan,F,9th,Modern High School,30.1,14.6,24.7,33.5,32.5,critical,False
+STU0691,Riya Singh,M,10th,Global Tech Institute,58.0,9.6,23.0,29.9,35.8,critical,False
+STU0692,Akash Singh,F,11th,Sunrise International,40.9,11.9,33.2,25.9,37.4,critical,False
+STU0693,Ishaan Gupta,M,9th,Global Tech Institute,33.8,22.9,10.3,41.3,13.7,critical,False
+STU0694,Gaurav Singh,M,12th,St. Xavier's Academy,55.7,18.7,33.3,47.1,49.8,high,False
+STU0695,Pooja Gupta,F,10th,Sunrise International,64.9,28.4,48.6,61.6,55.9,medium,False
+STU0696,Tanvi Desai,M,9th,Global Tech Institute,53.5,14.3,22.7,33.6,47.3,critical,False
+STU0697,Nisha Patel,F,10th,Delhi Public School,79.1,24.5,47.2,51.7,63.5,medium,False
+STU0698,Simran Kumar,M,11th,Delhi Public School,53.9,17.5,25.4,43.0,20.0,critical,True
+STU0699,Meera Mishra,M,9th,Modern High School,41.5,25.2,61.1,49.7,37.8,critical,False
+STU0700,Ishaan Nair,F,10th,Delhi Public School,30.0,5.6,22.9,21.9,42.6,critical,False
+STU0701,Tanvi Chauhan,F,10th,Delhi Public School,51.2,11.2,31.8,44.4,43.2,high,False
+STU0702,Amit Mishra,F,12th,Modern High School,30.0,4.1,41.3,37.6,47.2,critical,False
+STU0703,Arjun Sharma,F,11th,Global Tech Institute,83.3,23.4,52.6,75.1,55.0,low,False
+STU0704,Gaurav Mishra,M,11th,St. Xavier's Academy,40.8,16.9,35.5,43.0,43.5,critical,False
+STU0705,Sneha Verma,F,9th,Modern High School,67.9,24.6,57.8,52.7,53.1,high,False
+STU0706,Akash Desai,F,9th,Global Tech Institute,55.8,13.7,44.6,46.2,37.5,critical,False
+STU0707,Deepika Joshi,F,10th,St. Xavier's Academy,64.6,23.9,34.9,79.0,50.9,high,False
+STU0708,Riya Singh,F,12th,Sunrise International,63.8,17.1,49.9,60.3,31.8,high,False
+STU0709,Rahul Verma,M,9th,St. Xavier's Academy,61.2,14.7,32.1,41.9,40.6,high,False
+STU0710,Ananya Patel,M,12th,Delhi Public School,67.7,17.3,38.3,44.7,42.1,high,False
+STU0711,Meera Nair,M,9th,Global Tech Institute,65.3,26.9,49.5,42.4,51.1,high,False
+STU0712,Rajesh Nair,M,12th,Global Tech Institute,50.2,16.2,47.3,47.9,53.5,high,False
+STU0713,Karan Singh,F,9th,Delhi Public School,30.9,19.2,34.9,35.9,41.2,critical,False
+STU0714,Rajesh Rao,M,11th,St. Xavier's Academy,41.5,19.1,40.4,39.2,46.4,critical,False
+STU0715,Meera Joshi,M,9th,Modern High School,60.2,20.6,42.5,45.9,44.7,high,False
+STU0716,Pooja Kumar,F,10th,Modern High School,75.3,25.6,53.2,86.8,51.1,medium,False
+STU0717,Nikhil Reddy,F,10th,Sunrise International,65.7,22.3,54.2,64.4,47.1,high,False
+STU0718,Aarav Singh,M,12th,St. Xavier's Academy,55.3,14.8,42.5,40.2,53.8,high,False
+STU0719,Rajesh Gupta,M,12th,Delhi Public School,82.6,28.9,58.3,56.8,59.6,medium,False
+STU0720,Pooja Verma,M,12th,Modern High School,38.0,14.7,32.2,22.4,31.5,critical,False
+STU0721,Priya Mishra,M,11th,Modern High School,85.0,20.3,53.3,62.7,60.2,low,False
+STU0722,Diya Reddy,F,9th,Modern High School,63.4,22.8,45.7,42.1,53.7,high,False
+STU0723,Pooja Verma,M,11th,Global Tech Institute,30.0,7.9,12.4,20.0,37.2,critical,False
+STU0724,Riya Sharma,M,9th,Delhi Public School,64.3,24.0,24.1,49.7,56.4,high,False
+STU0725,Simran Gupta,M,12th,Modern High School,62.4,14.0,57.9,53.4,63.3,high,False
+STU0726,Karan Kapoor,F,11th,Modern High School,53.6,14.4,31.1,41.2,47.4,high,False
+STU0727,Vikram Rao,M,11th,Sunrise International,30.0,18.5,24.7,24.9,32.6,critical,False
+STU0728,Riya Bhat,M,10th,Global Tech Institute,54.5,13.1,30.5,67.8,36.5,high,False
+STU0729,Vikram Kumar,F,12th,Global Tech Institute,38.9,18.8,39.3,50.7,33.4,critical,False
+STU0730,Aditya Kapoor,F,10th,Sunrise International,50.5,16.3,33.8,39.7,57.3,high,False
+STU0731,Priya Chauhan,F,12th,Delhi Public School,62.1,29.9,37.7,69.5,49.2,high,False
+STU0732,Kavya Bhat,M,10th,Delhi Public School,30.0,15.1,19.0,20.0,28.5,critical,False
+STU0733,Nisha Sharma,F,10th,St. Xavier's Academy,39.8,18.7,44.6,55.8,52.0,critical,False
+STU0734,Nikhil Nair,M,10th,Global Tech Institute,36.0,24.8,45.8,32.2,48.7,critical,False
+STU0735,Simran Singh,F,11th,Delhi Public School,30.0,5.1,15.7,20.0,26.1,critical,False
+STU0736,Aditya Chauhan,M,10th,Delhi Public School,38.2,15.2,36.5,23.1,49.1,critical,False
+STU0737,Simran Chauhan,M,10th,Modern High School,66.1,21.5,46.0,66.7,50.0,high,False
+STU0738,Vikram Kumar,F,10th,St. Xavier's Academy,66.1,24.2,49.3,54.5,42.5,high,False
+STU0739,Aditya Chauhan,M,10th,Global Tech Institute,55.0,22.5,50.7,41.0,58.3,high,False
+STU0740,Gaurav Mishra,M,10th,Global Tech Institute,57.1,11.0,44.8,28.9,42.5,critical,False
+STU0741,Ananya Kapoor,M,9th,Modern High School,46.7,7.2,27.7,25.0,44.1,critical,False
+STU0742,Nikhil Desai,M,12th,Modern High School,30.0,7.8,21.2,32.3,39.3,critical,False
+STU0743,Karan Sharma,F,11th,St. Xavier's Academy,61.4,11.2,25.8,27.3,52.2,critical,False
+STU0744,Tanvi Mishra,M,11th,Global Tech Institute,63.7,21.5,46.1,65.1,51.4,high,False
+STU0745,Siddharth Mishra,M,12th,Modern High School,58.6,8.6,53.0,50.4,49.4,high,False
+STU0746,Riya Nair,F,10th,Sunrise International,55.5,25.6,34.6,50.3,54.8,high,False
+STU0747,Rohan Singh,F,9th,St. Xavier's Academy,60.8,20.5,41.8,60.6,52.5,high,False
+STU0748,Varun Chauhan,F,11th,Delhi Public School,48.0,26.7,19.1,45.0,29.6,critical,False
+STU0749,Ananya Mishra,M,10th,Modern High School,48.9,11.4,21.6,39.7,36.6,critical,False
+STU0750,Tanvi Chauhan,M,11th,Modern High School,58.3,22.5,47.8,55.0,61.4,high,False
+STU0751,Vikram Joshi,F,10th,Sunrise International,40.6,10.2,37.8,29.6,44.4,critical,False
+STU0752,Rohan Nair,M,9th,Sunrise International,58.3,25.9,30.5,38.6,34.0,critical,False
+STU0753,Rajesh Verma,F,11th,St. Xavier's Academy,57.5,13.0,43.1,45.3,53.4,high,False
+STU0754,Akash Mishra,M,11th,Delhi Public School,38.7,11.3,29.6,31.9,39.0,critical,False
+STU0755,Rajesh Bhat,M,11th,Global Tech Institute,41.8,11.3,16.2,29.9,43.9,critical,False
+STU0756,Priya Sharma,M,11th,Sunrise International,60.8,16.7,40.9,71.5,42.4,high,False
+STU0757,Ishaan Kumar,F,11th,St. Xavier's Academy,39.2,12.4,23.4,44.7,34.3,critical,False
+STU0758,Tanvi Reddy,F,9th,Modern High School,30.0,8.8,20.3,27.9,30.7,critical,False
+STU0759,Rajesh Patel,M,11th,Sunrise International,41.9,13.6,23.2,40.4,37.6,critical,False
+STU0760,Deepika Joshi,F,10th,Modern High School,70.5,23.0,39.6,59.0,38.7,high,False
+STU0761,Arjun Rao,M,10th,St. Xavier's Academy,62.2,29.7,36.2,71.8,53.3,high,False
+STU0762,Riya Desai,F,12th,Global Tech Institute,59.2,9.9,46.8,76.7,43.8,high,False
+STU0763,Diya Mishra,M,9th,Global Tech Institute,49.2,16.8,31.6,49.9,37.0,critical,False
+STU0764,Neha Rao,F,9th,Modern High School,75.0,38.0,56.5,42.0,54.9,high,False
+STU0765,Priya Verma,M,10th,St. Xavier's Academy,34.1,11.9,39.9,35.2,52.8,critical,False
+STU0766,Neha Desai,F,12th,Sunrise International,56.8,13.4,51.1,42.7,60.1,high,False
+STU0767,Pooja Reddy,M,11th,Modern High School,61.9,19.8,38.0,60.6,56.0,medium,False
+STU0768,Pooja Singh,F,9th,Delhi Public School,73.9,27.3,48.3,77.7,62.8,low,False
+STU0769,Nisha Mishra,F,12th,Global Tech Institute,52.6,19.6,49.5,70.5,48.5,high,False
+STU0770,Rahul Kumar,M,12th,Global Tech Institute,42.5,4.9,14.6,20.0,29.8,critical,False
+STU0771,Aarav Kapoor,F,12th,Sunrise International,35.4,13.3,13.7,39.5,42.3,critical,False
+STU0772,Rajesh Mishra,M,9th,Delhi Public School,33.9,13.9,25.9,28.8,27.5,critical,False
+STU0773,Karan Rao,F,9th,Delhi Public School,63.6,16.1,32.5,35.9,78.9,high,False
+STU0774,Aarav Kapoor,F,11th,Global Tech Institute,65.6,28.0,44.1,39.0,74.3,high,False
+STU0775,Riya Singh,F,10th,Sunrise International,68.4,16.1,46.6,40.4,52.6,high,False
+STU0776,Rajesh Rao,M,10th,Sunrise International,74.6,26.7,50.3,55.4,68.8,low,False
+STU0777,Simran Desai,M,9th,Delhi Public School,39.7,6.9,37.3,33.6,43.2,critical,False
+STU0778,Aditya Desai,F,9th,Global Tech Institute,35.8,11.2,42.6,51.0,40.8,critical,False
+STU0779,Kavya Joshi,M,11th,Sunrise International,37.3,8.6,21.9,27.7,46.8,critical,False
+STU0780,Karan Desai,M,11th,Modern High School,64.3,20.3,42.7,41.2,43.4,high,False
+STU0781,Siddharth Rao,F,10th,Delhi Public School,51.6,21.0,48.6,35.7,44.0,critical,False
+STU0782,Manish Sharma,F,10th,St. Xavier's Academy,63.1,19.9,42.8,68.7,46.3,high,False
+STU0783,Varun Nair,F,9th,Global Tech Institute,57.0,14.7,37.4,64.4,49.2,high,False
+STU0784,Akash Mishra,F,10th,Delhi Public School,35.2,8.0,22.4,21.3,27.3,critical,False
+STU0785,Meera Reddy,M,10th,St. Xavier's Academy,30.0,15.6,37.4,54.4,46.7,critical,False
+STU0786,Ishaan Verma,M,10th,Delhi Public School,35.9,9.2,32.8,48.3,33.0,critical,False
+STU0787,Arjun Mishra,M,9th,Modern High School,71.5,26.1,55.0,59.8,60.1,medium,False
+STU0788,Diya Chauhan,M,9th,Global Tech Institute,78.7,16.9,49.3,75.2,49.0,medium,False
+STU0789,Rajesh Verma,F,10th,Modern High School,72.8,17.1,44.8,70.1,37.8,high,False
+STU0790,Rajesh Reddy,F,9th,Modern High School,63.2,13.6,42.2,33.9,50.4,critical,False
+STU0791,Varun Desai,M,11th,Delhi Public School,46.0,11.6,32.8,30.5,49.9,critical,False
+STU0792,Simran Kumar,M,9th,Sunrise International,63.6,16.6,48.4,49.8,52.2,high,False
+STU0793,Varun Joshi,M,9th,Modern High School,47.3,15.8,34.5,37.2,49.4,critical,False
+STU0794,Nisha Bhat,M,10th,Delhi Public School,44.8,18.7,40.6,54.9,58.6,high,False
+STU0795,Tanvi Reddy,F,12th,Global Tech Institute,45.9,20.4,26.9,43.4,31.3,critical,False
+STU0796,Varun Gupta,F,9th,Modern High School,78.2,30.5,58.8,73.2,55.0,low,False
+STU0797,Siddharth Kumar,M,10th,Global Tech Institute,62.1,27.6,39.0,63.4,58.8,medium,False
+STU0798,Meera Patel,M,9th,Global Tech Institute,91.8,33.2,63.4,58.2,52.9,high,False
+STU0799,Shreya Sharma,M,9th,Global Tech Institute,48.8,16.4,49.3,52.2,53.7,critical,False
+STU0800,Rahul Mishra,F,10th,Delhi Public School,66.7,22.9,51.6,60.4,52.7,high,False
+STU0801,Aarav Singh,F,9th,St. Xavier's Academy,51.9,7.0,48.8,41.2,52.0,high,False
+STU0802,Ishaan Mishra,M,10th,Modern High School,69.0,19.1,43.4,63.1,57.0,medium,False
+STU0803,Meera Nair,M,12th,Global Tech Institute,65.2,21.2,58.7,66.8,62.5,medium,False
+STU0804,Nisha Chauhan,F,10th,Modern High School,31.6,24.0,42.8,45.7,30.1,critical,False
+STU0805,Akash Sharma,F,9th,Delhi Public School,60.4,25.6,45.8,61.7,57.1,medium,False
+STU0806,Rajesh Bhat,F,10th,Global Tech Institute,54.3,16.7,44.1,74.7,38.4,high,False
+STU0807,Shreya Desai,M,10th,Modern High School,64.0,14.4,44.3,42.8,45.6,high,False
+STU0808,Priya Joshi,M,9th,Delhi Public School,36.4,14.6,23.8,43.0,49.2,critical,False
+STU0809,Rajesh Reddy,M,9th,Modern High School,75.1,15.4,44.2,68.9,53.0,medium,False
+STU0810,Kavya Gupta,F,11th,Sunrise International,32.6,7.8,38.5,38.5,19.7,critical,True
+STU0811,Simran Rao,M,12th,Global Tech Institute,30.0,16.8,27.9,47.9,47.0,critical,False
+STU0812,Diya Chauhan,F,10th,St. Xavier's Academy,38.7,12.2,30.1,27.3,47.0,critical,False
+STU0813,Nikhil Joshi,M,10th,Global Tech Institute,64.0,18.1,32.2,51.4,38.1,critical,False
+STU0814,Ananya Singh,M,9th,Modern High School,73.8,24.7,46.0,61.2,40.9,medium,False
+STU0815,Meera Joshi,M,9th,Global Tech Institute,47.0,25.8,56.0,34.2,58.3,critical,False
+STU0816,Siddharth Joshi,F,10th,Delhi Public School,30.0,2.0,21.6,47.8,43.8,critical,False
+STU0817,Amit Desai,M,12th,Sunrise International,53.7,13.1,39.7,31.1,55.1,high,False
+STU0818,Vikram Singh,M,9th,Modern High School,43.2,27.5,37.9,45.2,38.1,critical,False
+STU0819,Aarav Joshi,M,11th,Modern High School,45.4,5.3,26.0,25.1,17.2,critical,False
+STU0820,Varun Patel,F,11th,St. Xavier's Academy,69.3,18.5,38.1,75.9,37.6,high,False
+STU0821,Tanvi Chauhan,F,12th,Modern High School,68.6,22.4,48.8,50.6,57.0,high,False
+STU0822,Nisha Desai,M,9th,Sunrise International,75.7,24.4,52.3,47.9,44.9,high,False
+STU0823,Arjun Sharma,M,10th,St. Xavier's Academy,32.7,22.8,42.1,46.4,41.3,critical,False
+STU0824,Pooja Chauhan,F,9th,St. Xavier's Academy,68.9,22.5,62.6,58.1,61.9,high,False
+STU0825,Rahul Singh,F,10th,Sunrise International,34.4,8.8,29.3,22.2,32.1,critical,False
+STU0826,Sneha Desai,M,10th,Modern High School,43.3,18.3,29.2,55.9,27.1,critical,False
+STU0827,Nisha Chauhan,F,12th,Sunrise International,78.4,29.7,58.0,66.8,77.1,low,False
+STU0828,Siddharth Nair,M,10th,Global Tech Institute,52.0,9.0,40.3,27.4,62.9,high,False
+STU0829,Deepika Kapoor,F,11th,Delhi Public School,82.4,22.5,47.4,59.4,47.9,high,False
+STU0830,Rahul Rao,F,9th,Sunrise International,71.2,23.6,42.7,72.3,57.7,low,False
+STU0831,Rohan Singh,M,10th,Modern High School,62.0,27.4,54.4,64.6,53.8,high,False
+STU0832,Aditya Rao,M,11th,Modern High School,32.7,14.7,43.3,49.1,54.0,critical,False
+STU0833,Nikhil Joshi,F,10th,St. Xavier's Academy,34.8,2.3,24.4,20.0,29.9,critical,False
+STU0834,Rahul Patel,M,11th,St. Xavier's Academy,51.6,21.2,46.0,39.3,37.6,critical,False
+STU0835,Rahul Verma,M,11th,Modern High School,42.8,15.5,21.1,20.6,31.2,critical,False
+STU0836,Manish Patel,F,9th,Global Tech Institute,51.0,6.8,15.9,21.0,35.5,critical,False
+STU0837,Shreya Gupta,F,12th,Sunrise International,32.8,16.1,35.9,20.0,43.6,critical,False
+STU0838,Diya Bhat,M,10th,Global Tech Institute,34.5,16.3,45.6,39.3,52.1,critical,False
+STU0839,Gaurav Verma,F,10th,St. Xavier's Academy,64.6,17.3,45.0,43.1,46.3,high,False
+STU0840,Varun Kumar,F,10th,Delhi Public School,58.4,24.7,35.6,44.4,51.7,high,False
+STU0841,Rohan Reddy,F,12th,Delhi Public School,48.5,10.5,33.9,52.2,42.4,critical,False
+STU0842,Amit Verma,F,9th,Delhi Public School,70.1,22.8,47.5,70.5,51.0,medium,False
+STU0843,Gaurav Joshi,M,9th,Global Tech Institute,60.4,25.6,44.4,52.4,62.6,high,False
+STU0844,Rahul Kumar,F,11th,Modern High School,55.9,33.0,66.3,67.7,56.0,medium,False
+STU0845,Karan Joshi,M,9th,St. Xavier's Academy,49.3,23.1,30.8,61.3,59.2,high,False
+STU0846,Riya Verma,F,10th,Delhi Public School,56.4,18.9,39.0,36.1,44.6,critical,False
+STU0847,Vikram Rao,M,10th,Delhi Public School,71.7,27.5,46.9,62.3,47.6,medium,False
+STU0848,Aditya Desai,M,12th,Delhi Public School,72.7,31.1,57.6,75.4,58.4,low,False
+STU0849,Nisha Sharma,F,9th,Modern High School,70.7,19.4,52.6,49.6,48.8,high,False
+STU0850,Gaurav Reddy,M,9th,Delhi Public School,53.9,24.7,33.6,53.3,39.8,critical,False
+STU0851,Priya Kapoor,F,12th,St. Xavier's Academy,49.8,15.7,39.3,62.0,45.5,high,False
+STU0852,Amit Desai,F,9th,Global Tech Institute,52.3,13.6,35.9,35.0,45.0,critical,False
+STU0853,Karan Sharma,F,12th,St. Xavier's Academy,69.7,28.1,49.3,46.2,38.3,critical,False
+STU0854,Karan Bhat,F,11th,St. Xavier's Academy,91.8,27.2,62.6,69.3,60.2,low,False
+STU0855,Gaurav Nair,F,9th,Delhi Public School,60.8,18.3,50.3,57.5,50.8,high,False
+STU0856,Rahul Verma,F,9th,Global Tech Institute,44.9,13.1,32.0,41.9,35.9,critical,False
+STU0857,Pooja Sharma,F,11th,Sunrise International,56.8,24.0,41.3,67.9,51.7,high,False
+STU0858,Tanvi Mishra,M,10th,Modern High School,46.7,17.8,27.1,39.0,41.1,critical,False
+STU0859,Rahul Verma,F,10th,Delhi Public School,60.6,21.2,44.2,54.4,59.3,high,False
+STU0860,Arjun Bhat,M,10th,Delhi Public School,37.1,10.2,13.1,35.3,22.8,critical,False
+STU0861,Aditya Nair,M,9th,Global Tech Institute,49.0,19.1,36.1,52.9,37.6,critical,False
+STU0862,Meera Gupta,M,10th,Sunrise International,70.5,28.0,41.8,71.3,53.3,medium,False
+STU0863,Pooja Gupta,M,10th,Delhi Public School,69.2,29.3,47.1,67.2,67.8,low,False
+STU0864,Arjun Sharma,F,9th,Modern High School,63.7,17.4,58.8,39.3,39.2,critical,False
+STU0865,Nikhil Bhat,F,10th,Global Tech Institute,45.7,15.9,34.4,46.6,58.5,high,False
+STU0866,Diya Patel,F,11th,Sunrise International,56.3,22.1,42.2,45.3,41.7,high,False
+STU0867,Diya Sharma,M,9th,Delhi Public School,31.3,10.6,31.5,40.5,28.5,critical,False
+STU0868,Simran Gupta,M,11th,St. Xavier's Academy,44.8,21.2,42.9,35.2,49.5,critical,False
+STU0869,Aditya Kapoor,F,10th,Delhi Public School,68.6,33.1,46.1,62.8,62.5,medium,False
+STU0870,Varun Kumar,M,10th,Sunrise International,53.1,18.2,39.4,45.7,41.7,high,False
+STU0871,Simran Bhat,M,10th,St. Xavier's Academy,40.8,21.1,48.0,38.3,38.8,critical,False
+STU0872,Rohan Mishra,M,9th,St. Xavier's Academy,56.3,17.0,40.6,73.6,48.1,high,False
+STU0873,Tanvi Singh,M,9th,Delhi Public School,53.4,18.3,42.6,57.8,50.2,high,False
+STU0874,Simran Kumar,M,12th,St. Xavier's Academy,64.5,21.3,42.7,51.7,36.5,critical,False
+STU0875,Tanvi Bhat,F,11th,Global Tech Institute,58.3,27.3,45.1,64.8,40.8,high,False
+STU0876,Meera Nair,M,9th,Global Tech Institute,70.5,27.3,53.2,48.7,60.5,medium,False
+STU0877,Rajesh Gupta,M,9th,Sunrise International,45.2,14.5,33.7,47.6,47.3,critical,False
+STU0878,Ananya Verma,F,9th,Global Tech Institute,58.5,25.7,52.2,63.0,54.4,high,False
+STU0879,Meera Rao,M,10th,Sunrise International,53.4,22.6,30.8,59.9,30.6,critical,False
+STU0880,Manish Kapoor,F,10th,Modern High School,48.8,14.3,23.6,45.7,54.3,critical,False
+STU0881,Deepika Kapoor,M,12th,Modern High School,43.4,14.5,47.2,45.6,43.0,critical,False
+STU0882,Meera Gupta,M,9th,Modern High School,71.1,14.3,49.9,72.2,51.7,medium,False
+STU0883,Amit Rao,M,9th,St. Xavier's Academy,85.9,19.4,72.6,71.4,65.4,low,False
+STU0884,Rahul Mishra,F,11th,Delhi Public School,35.0,9.6,41.5,20.0,23.7,critical,False
+STU0885,Siddharth Kumar,F,10th,Modern High School,42.7,11.9,33.5,53.0,37.3,critical,False
+STU0886,Neha Kapoor,F,12th,Delhi Public School,65.2,30.0,25.7,46.5,51.3,high,False
+STU0887,Simran Chauhan,F,10th,Delhi Public School,63.5,22.7,40.7,45.0,49.4,high,False
+STU0888,Manish Nair,M,9th,Delhi Public School,67.9,24.0,65.7,57.1,57.3,high,False
+STU0889,Aditya Gupta,F,9th,Global Tech Institute,62.4,19.7,40.7,64.3,41.9,high,False
+STU0890,Varun Singh,F,9th,Delhi Public School,30.0,10.9,35.4,35.1,37.9,critical,False
+STU0891,Nisha Desai,M,10th,Delhi Public School,36.3,10.6,27.7,30.0,33.7,critical,False
+STU0892,Rahul Mishra,F,9th,Global Tech Institute,48.7,8.6,44.3,20.0,39.6,critical,False
+STU0893,Ananya Desai,M,10th,Sunrise International,76.0,31.3,27.5,71.5,46.0,medium,False
+STU0894,Deepika Verma,M,12th,Sunrise International,59.9,15.4,33.2,38.0,36.3,critical,False
+STU0895,Meera Verma,F,11th,Delhi Public School,30.0,8.3,23.4,51.1,19.2,critical,True
+STU0896,Manish Mishra,M,9th,Modern High School,30.0,10.7,22.6,34.9,15.1,critical,True
+STU0897,Rajesh Reddy,F,9th,Global Tech Institute,64.1,17.1,52.3,54.3,48.7,high,False
+STU0898,Tanvi Patel,M,9th,Global Tech Institute,44.6,19.3,40.9,37.0,48.2,critical,False
+STU0899,Nikhil Patel,M,11th,Global Tech Institute,67.8,13.4,40.5,58.7,42.8,high,False
+STU0900,Meera Gupta,F,9th,St. Xavier's Academy,73.2,21.5,38.7,65.7,54.5,medium,False
+STU0901,Ananya Patel,F,11th,Global Tech Institute,49.6,24.7,22.1,48.9,41.9,critical,False
+STU0902,Rahul Joshi,F,10th,St. Xavier's Academy,68.1,21.9,62.7,82.8,56.0,medium,False
+STU0903,Meera Desai,F,12th,Sunrise International,54.2,15.4,35.0,46.2,31.2,critical,False
+STU0904,Manish Joshi,F,11th,Sunrise International,60.6,15.0,37.9,37.9,41.6,critical,False
+STU0905,Priya Gupta,M,11th,Delhi Public School,47.1,13.1,32.3,37.3,44.6,critical,False
+STU0906,Simran Gupta,M,10th,Delhi Public School,53.9,20.9,36.5,26.9,50.2,critical,False
+STU0907,Simran Patel,M,11th,Delhi Public School,59.7,12.4,41.8,60.2,58.4,medium,False
+STU0908,Rajesh Rao,M,9th,Global Tech Institute,73.3,19.3,46.8,55.7,71.0,low,False
+STU0909,Karan Mishra,F,12th,Sunrise International,50.3,22.6,59.7,44.7,57.7,high,False
+STU0910,Simran Kapoor,F,9th,Delhi Public School,32.7,2.8,10.0,28.3,9.4,critical,True
+STU0911,Riya Gupta,F,10th,Modern High School,53.2,15.8,38.2,54.7,49.3,high,False
+STU0912,Nisha Sharma,M,11th,Sunrise International,54.0,15.3,31.0,43.0,26.5,critical,False
+STU0913,Neha Kumar,F,10th,Modern High School,58.5,17.9,39.2,65.0,47.8,high,False
+STU0914,Meera Gupta,F,9th,Delhi Public School,41.0,14.1,26.3,37.4,33.3,critical,False
+STU0915,Priya Kapoor,F,11th,St. Xavier's Academy,44.6,20.8,51.7,53.1,54.1,critical,False
+STU0916,Aditya Nair,M,10th,Sunrise International,47.0,21.0,37.5,63.5,37.9,critical,False
+STU0917,Vikram Rao,F,9th,Global Tech Institute,35.8,14.6,23.9,39.6,35.2,critical,False
+STU0918,Rahul Joshi,F,11th,Delhi Public School,30.0,10.4,10.0,30.6,27.8,critical,False
+STU0919,Aditya Gupta,M,10th,Sunrise International,54.2,20.0,37.4,53.7,44.5,high,False
+STU0920,Varun Reddy,F,12th,Sunrise International,69.7,19.6,39.6,51.6,55.2,high,False
+STU0921,Shreya Gupta,M,11th,Delhi Public School,40.2,12.5,31.2,24.0,45.3,critical,False
+STU0922,Aarav Rao,F,10th,Modern High School,43.9,7.7,30.1,39.0,35.3,critical,False
+STU0923,Sneha Sharma,M,12th,Modern High School,65.8,29.2,56.8,76.2,33.6,high,False
+STU0924,Kavya Gupta,F,11th,Global Tech Institute,32.1,9.8,33.1,36.7,38.8,critical,False
+STU0925,Kavya Mishra,F,10th,Delhi Public School,43.9,7.1,29.0,25.1,47.0,critical,False
+STU0926,Rahul Patel,M,11th,Sunrise International,45.9,11.7,37.5,43.3,28.2,critical,False
+STU0927,Neha Patel,F,9th,Global Tech Institute,30.0,3.0,23.9,37.1,20.2,critical,False
+STU0928,Pooja Gupta,F,11th,Global Tech Institute,62.3,16.4,51.2,58.9,68.8,medium,False
+STU0929,Siddharth Verma,M,12th,Delhi Public School,49.0,23.6,42.5,57.0,39.2,critical,False
+STU0930,Rajesh Verma,M,9th,St. Xavier's Academy,56.4,25.3,65.6,61.8,57.4,medium,False
+STU0931,Ishaan Verma,F,10th,Modern High School,62.3,14.9,52.9,54.4,49.5,high,False
+STU0932,Kavya Kumar,M,11th,Global Tech Institute,65.3,22.5,63.2,50.1,52.6,high,False
+STU0933,Karan Kumar,M,9th,St. Xavier's Academy,68.2,19.5,30.4,55.3,40.2,high,False
+STU0934,Meera Kumar,F,11th,Sunrise International,47.6,11.2,51.0,47.6,41.4,critical,False
+STU0935,Rajesh Singh,M,12th,Global Tech Institute,40.2,11.3,45.1,32.5,50.4,critical,False
+STU0936,Akash Joshi,F,9th,Modern High School,37.9,14.5,12.6,25.3,30.2,critical,False
+STU0937,Aditya Mishra,F,9th,St. Xavier's Academy,46.2,17.4,42.8,54.4,50.2,critical,False
+STU0938,Amit Desai,F,11th,Modern High School,46.9,17.9,52.6,48.2,40.5,critical,False
+STU0939,Riya Bhat,F,9th,Global Tech Institute,58.6,15.8,57.5,66.0,45.3,high,False
+STU0940,Ananya Reddy,F,10th,Modern High School,60.2,9.2,34.3,51.2,42.0,high,False
+STU0941,Nisha Mishra,F,10th,Delhi Public School,43.5,17.4,33.8,48.1,45.0,critical,False
+STU0942,Vikram Reddy,F,10th,Sunrise International,41.8,15.1,10.0,33.5,21.7,critical,False
+STU0943,Ananya Kapoor,F,9th,Global Tech Institute,44.1,14.6,35.8,53.0,29.4,critical,False
+STU0944,Neha Singh,M,11th,Sunrise International,40.1,10.7,21.6,22.4,36.7,critical,False
+STU0945,Riya Nair,F,10th,Delhi Public School,57.4,20.3,38.2,39.7,64.4,high,False
+STU0946,Aarav Gupta,M,9th,Global Tech Institute,30.0,14.7,32.8,31.9,38.0,critical,False
+STU0947,Kavya Singh,F,11th,Global Tech Institute,89.3,24.1,56.2,55.3,51.6,high,False
+STU0948,Ishaan Bhat,F,10th,Global Tech Institute,31.1,12.8,36.2,20.0,37.5,critical,False
+STU0949,Manish Reddy,M,11th,St. Xavier's Academy,66.2,22.1,54.7,51.2,53.1,high,False
+STU0950,Simran Rao,F,10th,Global Tech Institute,69.0,19.6,70.9,87.1,55.0,medium,False
+STU0951,Manish Reddy,M,10th,Modern High School,31.5,13.1,10.0,20.0,11.6,critical,False
+STU0952,Kavya Joshi,F,9th,St. Xavier's Academy,43.2,16.5,23.9,43.7,37.5,critical,False
+STU0953,Kavya Bhat,F,12th,Sunrise International,40.8,11.2,27.1,45.9,42.4,critical,False
+STU0954,Meera Gupta,M,11th,Sunrise International,31.9,6.1,21.9,37.8,34.4,critical,False
+STU0955,Sneha Verma,M,12th,Delhi Public School,56.1,8.6,31.3,53.2,44.2,high,False
+STU0956,Amit Chauhan,M,12th,Sunrise International,50.8,7.0,48.5,48.2,37.2,critical,False
+STU0957,Shreya Verma,F,9th,Sunrise International,61.6,21.3,35.4,59.7,57.1,high,False
+STU0958,Deepika Patel,M,9th,Delhi Public School,40.4,16.7,27.0,34.7,33.7,critical,False
+STU0959,Simran Mishra,F,9th,Sunrise International,49.5,24.3,34.0,35.7,33.3,critical,False
+STU0960,Sneha Chauhan,M,10th,St. Xavier's Academy,56.0,10.7,51.4,41.0,33.3,critical,False
+STU0961,Deepika Bhat,M,9th,Delhi Public School,60.7,18.4,51.3,39.4,62.7,high,False
+STU0962,Akash Kapoor,M,11th,Sunrise International,57.4,23.4,39.1,58.2,49.1,high,False
+STU0963,Aditya Desai,M,11th,Modern High School,41.0,17.5,32.4,52.1,35.4,critical,False
+STU0964,Shreya Gupta,M,12th,Global Tech Institute,61.8,13.6,31.0,32.0,43.3,critical,False
+STU0965,Neha Sharma,F,9th,Global Tech Institute,41.5,12.0,27.7,28.6,48.4,critical,False
+STU0966,Rajesh Verma,F,11th,Sunrise International,50.0,26.6,50.0,66.5,44.6,high,False
+STU0967,Nikhil Mishra,M,12th,Global Tech Institute,49.2,11.3,42.1,57.9,49.2,critical,False
+STU0968,Akash Patel,M,10th,Delhi Public School,58.2,21.4,48.2,44.4,56.5,high,False
+STU0969,Nikhil Reddy,M,11th,Global Tech Institute,84.1,28.8,44.9,64.4,56.3,low,False
+STU0970,Nikhil Joshi,M,9th,Global Tech Institute,51.7,23.1,43.5,50.1,47.8,high,False
+STU0971,Akash Reddy,M,11th,Delhi Public School,58.4,18.4,39.0,59.3,39.6,critical,False
+STU0972,Varun Kapoor,M,11th,St. Xavier's Academy,78.5,13.3,40.2,42.3,45.6,high,False
+STU0973,Rajesh Verma,M,11th,Sunrise International,68.6,23.1,44.1,85.6,43.5,high,False
+STU0974,Vikram Gupta,F,10th,Global Tech Institute,68.8,30.1,45.3,63.5,62.6,medium,False
+STU0975,Karan Gupta,F,10th,St. Xavier's Academy,62.9,14.7,52.8,30.3,42.4,critical,False
+STU0976,Shreya Joshi,F,11th,Global Tech Institute,53.9,15.7,62.3,34.1,52.6,critical,False
+STU0977,Aarav Singh,M,9th,Modern High School,100.0,23.8,61.0,65.8,63.1,low,False
+STU0978,Deepika Sharma,F,12th,Delhi Public School,50.6,17.9,59.6,47.7,56.8,high,False
+STU0979,Diya Bhat,M,10th,Delhi Public School,50.5,27.1,52.8,44.6,54.0,high,False
+STU0980,Manish Joshi,M,11th,Delhi Public School,72.9,26.5,49.5,73.7,67.7,low,False
+STU0981,Aarav Mishra,M,9th,Modern High School,68.6,20.5,47.1,50.6,57.3,high,False
+STU0982,Arjun Bhat,M,11th,St. Xavier's Academy,30.0,8.8,23.5,38.4,35.2,critical,False
+STU0983,Rahul Sharma,M,12th,St. Xavier's Academy,58.0,14.2,43.8,40.0,46.3,high,False
+STU0984,Arjun Patel,F,10th,Sunrise International,64.1,19.7,47.6,64.3,38.3,high,False
+STU0985,Aditya Joshi,M,12th,Delhi Public School,51.3,17.5,45.9,59.9,48.7,high,False
+STU0986,Pooja Kumar,M,9th,Delhi Public School,60.9,19.9,43.2,61.3,42.0,high,False
+STU0987,Shreya Mishra,M,11th,Sunrise International,32.7,12.7,21.6,23.8,24.6,critical,True
+STU0988,Siddharth Kapoor,M,9th,Global Tech Institute,49.8,19.7,52.8,50.3,70.4,high,False
+STU0989,Ishaan Chauhan,M,9th,St. Xavier's Academy,51.9,12.5,19.9,28.7,24.6,critical,False
+STU0990,Rajesh Reddy,F,9th,St. Xavier's Academy,68.1,24.6,50.3,55.0,61.4,high,False
+STU0991,Aditya Joshi,F,10th,Delhi Public School,43.3,10.5,21.9,43.6,35.2,critical,False
+STU0992,Rajesh Desai,F,10th,Global Tech Institute,63.1,22.9,59.0,65.5,63.9,medium,False
+STU0993,Kavya Verma,M,11th,Sunrise International,36.1,7.8,12.6,23.0,37.5,critical,False
+STU0994,Varun Rao,M,9th,Global Tech Institute,58.2,16.6,32.1,20.7,47.5,critical,False
+STU0995,Shreya Mishra,F,11th,Global Tech Institute,34.0,17.7,42.7,36.2,62.4,critical,False
+STU0996,Diya Bhat,F,9th,St. Xavier's Academy,50.3,18.8,30.8,35.1,54.3,critical,False
+STU0997,Diya Gupta,M,12th,Delhi Public School,51.7,29.8,38.7,41.1,67.2,medium,False
+STU0998,Amit Sharma,F,12th,Modern High School,61.3,16.9,31.4,47.9,45.8,high,False
+STU0999,Kavya Desai,F,12th,Global Tech Institute,40.1,13.5,28.5,45.7,51.8,critical,False
+STU1000,Arjun Bhat,M,10th,Global Tech Institute,78.1,27.8,59.5,74.2,75.8,low,False
+STU1001,Riya Kapoor,F,10th,Global Tech Institute,47.3,27.3,48.0,46.7,55.2,high,False
+STU1002,Sneha Singh,M,10th,Sunrise International,30.0,4.2,17.5,21.7,45.0,critical,False
+STU1003,Nikhil Desai,F,9th,Global Tech Institute,68.1,30.7,49.4,51.8,61.4,high,False
+STU1004,Nisha Rao,M,11th,Delhi Public School,48.7,9.6,35.2,59.1,33.7,critical,False
+STU1005,Rajesh Desai,M,11th,Global Tech Institute,64.9,19.7,40.4,29.5,52.9,critical,False
+STU1006,Ishaan Kumar,M,11th,Modern High School,40.7,18.9,30.1,41.2,39.0,critical,False
+STU1007,Simran Gupta,M,10th,Sunrise International,76.6,18.3,38.5,45.8,45.5,high,False
+STU1008,Deepika Singh,M,12th,St. Xavier's Academy,39.8,14.4,36.9,41.2,38.0,critical,False
+STU1009,Shreya Bhat,F,9th,St. Xavier's Academy,71.4,18.8,44.6,56.8,45.0,high,False
+STU1010,Pooja Verma,F,12th,Modern High School,45.4,19.3,27.5,34.0,36.5,critical,False
+STU1011,Neha Bhat,M,12th,Modern High School,50.4,16.1,44.3,47.6,47.7,high,False
+STU1012,Meera Mishra,M,11th,Modern High School,38.5,10.5,32.5,39.0,29.8,critical,False
+STU1013,Nikhil Kumar,M,9th,Delhi Public School,38.0,14.3,31.3,41.3,52.0,critical,False
+STU1014,Varun Reddy,F,10th,Global Tech Institute,40.3,10.4,19.0,23.0,39.3,critical,False
+STU1015,Meera Joshi,F,11th,St. Xavier's Academy,54.9,20.3,35.7,52.7,52.4,high,False
+STU1016,Amit Singh,M,11th,Delhi Public School,39.0,7.5,33.0,20.1,31.8,critical,False
+STU1017,Deepika Patel,F,9th,Global Tech Institute,30.0,12.8,28.7,20.5,37.5,critical,False
+STU1018,Arjun Patel,M,9th,St. Xavier's Academy,53.6,18.0,39.6,53.2,42.5,high,False
+STU1019,Riya Rao,M,11th,Sunrise International,60.0,18.4,36.1,53.3,51.1,high,False
+STU1020,Diya Reddy,F,9th,St. Xavier's Academy,30.0,9.1,28.2,20.0,21.1,critical,True
+STU1021,Manish Kumar,F,11th,Modern High School,70.9,26.4,53.5,49.0,64.7,medium,False
+STU1022,Aditya Sharma,M,11th,Delhi Public School,50.3,13.7,49.8,72.2,52.8,high,False
+STU1023,Simran Bhat,M,11th,Global Tech Institute,54.4,4.8,14.6,36.1,34.6,critical,False
+STU1024,Rohan Patel,F,11th,Delhi Public School,62.1,18.4,52.4,67.8,44.4,high,False
+STU1025,Neha Reddy,M,11th,Global Tech Institute,35.2,9.5,33.1,53.2,29.8,critical,False
+STU1026,Gaurav Bhat,F,12th,Delhi Public School,39.0,12.4,32.1,36.3,36.1,critical,False
+STU1027,Varun Mishra,M,11th,Global Tech Institute,30.7,7.2,23.9,27.7,38.8,critical,False
+STU1028,Sneha Mishra,M,11th,Sunrise International,35.2,15.1,24.5,43.3,30.0,critical,False
+STU1029,Meera Singh,F,10th,Sunrise International,55.1,19.9,41.5,42.4,52.9,high,False
+STU1030,Priya Gupta,F,11th,Global Tech Institute,56.9,3.1,34.0,31.5,33.4,critical,False
+STU1031,Tanvi Patel,M,12th,Sunrise International,46.3,8.0,37.3,52.7,32.9,critical,False
+STU1032,Aarav Singh,F,10th,Sunrise International,59.9,18.2,50.9,65.0,63.0,medium,False
+STU1033,Ananya Kumar,M,11th,Modern High School,39.2,16.7,39.2,33.4,40.7,critical,False
+STU1034,Tanvi Joshi,M,9th,St. Xavier's Academy,72.8,20.0,37.6,82.0,43.1,medium,False
+STU1035,Akash Singh,F,10th,Modern High School,30.0,15.6,37.2,31.4,34.7,critical,False
+STU1036,Varun Reddy,M,11th,Modern High School,59.9,16.5,42.9,51.5,56.6,high,False
+STU1037,Amit Kumar,M,9th,Sunrise International,63.9,15.4,52.2,67.8,64.0,medium,False
+STU1038,Shreya Joshi,M,10th,Global Tech Institute,87.0,23.0,44.8,59.9,63.6,medium,False
+STU1039,Tanvi Bhat,M,9th,St. Xavier's Academy,30.0,11.7,18.4,20.0,27.3,critical,False
+STU1040,Gaurav Rao,F,9th,Global Tech Institute,48.9,10.3,31.0,43.3,45.2,critical,False
+STU1041,Kavya Kumar,F,11th,Global Tech Institute,44.9,20.2,41.5,48.4,45.8,critical,False
+STU1042,Diya Sharma,F,12th,Global Tech Institute,65.8,24.8,49.0,77.9,47.2,high,False
+STU1043,Vikram Reddy,M,11th,Sunrise International,60.0,24.3,53.3,44.4,47.8,high,False
+STU1044,Nikhil Desai,M,10th,Delhi Public School,50.6,25.3,25.6,40.9,43.1,high,False
+STU1045,Amit Gupta,F,11th,Global Tech Institute,58.7,20.2,51.2,75.3,54.3,high,False
+STU1046,Riya Kapoor,F,10th,Modern High School,38.5,17.0,43.0,48.6,48.5,critical,False
+STU1047,Shreya Gupta,F,9th,Global Tech Institute,73.2,20.7,52.6,51.8,57.0,medium,False
+STU1048,Varun Desai,M,11th,Sunrise International,67.4,15.1,46.4,48.4,53.0,high,False
+STU1049,Siddharth Bhat,M,10th,Delhi Public School,55.9,15.3,17.6,41.5,35.7,critical,False
+STU1050,Karan Joshi,M,10th,Sunrise International,30.0,6.1,17.4,20.0,25.1,critical,False
+STU1051,Siddharth Joshi,F,12th,Global Tech Institute,56.9,22.9,50.1,60.8,66.9,low,False
+STU1052,Arjun Kumar,F,10th,Sunrise International,44.1,20.2,29.9,28.0,43.8,critical,False
+STU1053,Rajesh Singh,F,9th,Global Tech Institute,47.3,15.8,42.3,29.2,38.0,critical,False
+STU1054,Ishaan Mishra,M,11th,Sunrise International,43.3,20.7,18.3,22.7,32.7,critical,False
+STU1055,Gaurav Verma,M,9th,Delhi Public School,62.1,27.6,56.7,47.1,73.4,medium,False
+STU1056,Vikram Patel,M,9th,Sunrise International,53.9,21.3,33.6,41.7,31.6,critical,False
+STU1057,Ishaan Sharma,F,12th,Global Tech Institute,43.3,4.5,38.4,42.8,62.0,high,False
+STU1058,Vikram Patel,F,9th,St. Xavier's Academy,35.1,8.6,21.1,43.6,40.7,critical,False
+STU1059,Priya Reddy,M,10th,St. Xavier's Academy,60.4,21.2,38.4,39.9,26.4,critical,False
+STU1060,Gaurav Reddy,M,11th,Sunrise International,57.1,19.6,52.7,61.6,47.6,high,False
+STU1061,Vikram Gupta,M,9th,Delhi Public School,30.0,10.7,28.8,28.9,49.0,critical,False
+STU1062,Riya Rao,M,9th,St. Xavier's Academy,39.7,19.2,34.6,25.4,47.1,critical,False
+STU1063,Rajesh Reddy,F,9th,St. Xavier's Academy,49.5,14.9,30.1,20.0,38.4,critical,False
+STU1064,Akash Bhat,F,10th,Global Tech Institute,79.6,25.4,47.1,69.0,54.0,medium,False
+STU1065,Manish Kumar,F,12th,Global Tech Institute,30.0,11.6,30.4,32.6,38.6,critical,False
+STU1066,Gaurav Desai,M,12th,Sunrise International,59.3,16.3,30.7,29.1,58.4,high,False
+STU1067,Amit Gupta,M,11th,St. Xavier's Academy,72.0,30.5,37.1,50.5,54.3,high,False
+STU1068,Neha Kapoor,F,9th,St. Xavier's Academy,65.4,31.4,60.7,54.2,59.8,high,False
+STU1069,Meera Mishra,M,9th,Sunrise International,66.1,22.4,60.1,40.6,58.5,high,False
+STU1070,Priya Mishra,F,10th,Sunrise International,32.0,20.6,45.0,26.2,73.7,high,False
+STU1071,Shreya Patel,M,10th,Global Tech Institute,50.8,23.2,43.1,62.3,38.9,high,False
+STU1072,Rahul Kumar,M,11th,Delhi Public School,64.2,20.1,36.2,42.3,53.7,high,False
+STU1073,Sneha Desai,M,9th,Sunrise International,52.8,17.8,45.0,54.9,49.6,high,False
+STU1074,Shreya Nair,M,9th,Sunrise International,30.0,13.5,32.3,20.9,37.4,critical,False
+STU1075,Ishaan Desai,M,9th,Sunrise International,31.5,14.9,33.2,20.0,55.6,critical,False
+STU1076,Aarav Joshi,F,11th,Global Tech Institute,37.8,13.5,42.1,45.7,60.7,high,False
+STU1077,Manish Patel,F,9th,Sunrise International,67.3,16.5,54.4,52.5,48.4,high,False
+STU1078,Shreya Patel,F,11th,Modern High School,50.5,19.4,36.6,46.6,47.3,high,False
+STU1079,Simran Rao,F,11th,Global Tech Institute,62.6,24.0,44.7,53.1,57.4,high,False
+STU1080,Deepika Bhat,F,10th,Modern High School,30.0,10.0,27.9,37.6,30.6,critical,False
+STU1081,Riya Desai,M,9th,Modern High School,60.3,16.5,39.7,54.0,45.7,high,False
+STU1082,Vikram Reddy,M,10th,St. Xavier's Academy,75.6,23.2,47.9,59.1,78.0,low,False
+STU1083,Nisha Bhat,F,10th,Global Tech Institute,69.4,23.8,46.7,31.8,68.1,high,False
+STU1084,Gaurav Mishra,M,10th,Modern High School,36.9,18.1,36.8,22.6,43.3,critical,False
+STU1085,Kavya Patel,F,9th,Delhi Public School,55.7,21.3,35.6,61.3,40.5,high,False
+STU1086,Nisha Patel,M,10th,St. Xavier's Academy,39.6,12.4,28.9,28.4,42.7,critical,False
+STU1087,Siddharth Patel,M,10th,Delhi Public School,48.0,14.5,42.3,31.3,43.1,critical,False
+STU1088,Riya Rao,F,11th,Global Tech Institute,33.1,6.2,41.8,54.6,49.5,critical,False
+STU1089,Amit Verma,M,11th,Global Tech Institute,50.8,16.8,38.7,45.2,48.2,high,False
+STU1090,Meera Kumar,M,11th,Modern High School,43.9,21.9,32.8,58.6,49.0,critical,False
+STU1091,Riya Bhat,M,10th,St. Xavier's Academy,65.4,22.1,41.3,72.6,45.9,high,False
+STU1092,Vikram Singh,M,9th,Sunrise International,69.9,22.2,66.2,44.0,51.8,high,False
+STU1093,Amit Singh,F,11th,Global Tech Institute,84.0,29.9,43.6,61.4,58.0,low,False
+STU1094,Ananya Gupta,M,9th,Delhi Public School,39.9,12.6,42.2,50.4,45.1,critical,False
+STU1095,Aditya Mishra,F,9th,Global Tech Institute,49.5,12.2,35.7,32.6,32.5,critical,False
+STU1096,Akash Bhat,M,9th,Sunrise International,71.4,30.7,49.5,49.0,82.1,low,False
+STU1097,Kavya Sharma,M,10th,Sunrise International,65.5,18.9,45.1,69.4,64.3,medium,False
+STU1098,Ananya Bhat,M,9th,St. Xavier's Academy,51.4,20.7,52.0,50.6,78.8,medium,False
+STU1099,Ishaan Reddy,M,9th,Modern High School,71.0,27.1,44.5,75.4,58.2,low,False
+STU1100,Rajesh Verma,F,10th,Global Tech Institute,49.2,16.8,39.0,42.3,45.4,critical,False
+STU1101,Varun Rao,F,11th,Delhi Public School,38.1,2.0,26.2,20.0,29.0,critical,False
+STU1102,Priya Mishra,F,10th,Sunrise International,65.0,17.4,49.1,72.6,50.9,high,False
+STU1103,Aarav Rao,F,9th,Modern High School,46.6,18.4,51.5,31.6,39.8,critical,False
+STU1104,Rajesh Desai,M,10th,Modern High School,58.1,27.2,53.9,79.7,58.0,medium,False
+STU1105,Rohan Patel,M,12th,Modern High School,63.8,17.0,54.5,68.9,50.0,high,False
+STU1106,Arjun Sharma,F,12th,Delhi Public School,35.4,13.1,35.3,44.6,43.9,critical,False
+STU1107,Aditya Kumar,M,9th,St. Xavier's Academy,30.0,10.4,29.8,23.9,36.9,critical,False
+STU1108,Akash Kumar,F,12th,Global Tech Institute,30.0,8.2,28.0,37.1,16.8,critical,False
+STU1109,Vikram Rao,F,11th,Delhi Public School,54.6,23.3,41.0,38.6,54.3,critical,False
+STU1110,Karan Joshi,F,9th,Sunrise International,33.7,10.9,31.9,31.8,48.2,critical,False
+STU1111,Amit Sharma,M,10th,Delhi Public School,55.7,20.1,33.7,40.8,47.0,high,False
+STU1112,Ananya Joshi,M,10th,St. Xavier's Academy,66.3,22.9,33.8,51.2,29.1,critical,False
+STU1113,Nikhil Desai,M,9th,Modern High School,52.2,14.5,47.0,55.9,35.0,critical,False
+STU1114,Simran Verma,M,11th,Global Tech Institute,52.9,22.1,58.0,37.6,53.6,critical,False
+STU1115,Rohan Bhat,F,9th,Global Tech Institute,41.7,16.7,39.4,40.4,47.0,critical,False
+STU1116,Priya Rao,F,10th,Delhi Public School,38.0,13.6,30.2,32.6,31.9,critical,False
+STU1117,Sneha Sharma,F,9th,Sunrise International,30.0,6.5,21.1,41.1,37.7,critical,False
+STU1118,Sneha Verma,F,10th,Modern High School,31.8,8.2,37.6,39.2,42.8,critical,False
+STU1119,Siddharth Sharma,F,10th,St. Xavier's Academy,66.5,25.2,59.3,58.7,54.5,high,False
+STU1120,Rahul Singh,M,10th,Delhi Public School,30.0,10.8,27.0,39.2,27.4,critical,False
+STU1121,Pooja Kumar,F,9th,Global Tech Institute,48.0,11.7,54.8,57.9,54.8,critical,False
+STU1122,Rahul Kumar,M,10th,Sunrise International,64.9,30.2,62.6,59.8,67.1,medium,False
+STU1123,Rahul Mishra,M,9th,Modern High School,74.7,24.1,48.3,71.4,55.5,low,False
+STU1124,Ishaan Nair,M,9th,Global Tech Institute,62.9,22.4,48.4,54.9,43.4,high,False
+STU1125,Shreya Singh,M,9th,Modern High School,43.3,5.8,20.3,45.2,32.3,critical,False
+STU1126,Karan Patel,M,10th,Global Tech Institute,66.1,15.4,71.7,55.9,64.3,high,False
+STU1127,Ishaan Kapoor,M,11th,Modern High School,30.0,3.5,18.6,36.9,28.1,critical,False
+STU1128,Arjun Mishra,M,12th,Global Tech Institute,45.1,18.7,30.9,49.1,39.0,critical,False
+STU1129,Nikhil Rao,M,9th,Sunrise International,31.4,9.8,26.5,42.6,42.9,critical,False
+STU1130,Amit Kumar,M,11th,St. Xavier's Academy,65.3,17.0,67.2,65.3,62.3,medium,False
+STU1131,Vikram Chauhan,F,12th,Delhi Public School,71.6,27.7,65.6,70.5,65.3,low,False
+STU1132,Aditya Verma,M,11th,Delhi Public School,66.9,26.1,44.3,46.1,39.8,critical,False
+STU1133,Meera Joshi,M,10th,Global Tech Institute,62.8,22.7,47.1,56.5,57.4,high,False
+STU1134,Akash Kapoor,F,10th,Global Tech Institute,37.9,13.4,38.0,26.6,36.8,critical,False
+STU1135,Priya Gupta,F,9th,Delhi Public School,64.3,20.7,45.6,52.7,61.1,high,False
+STU1136,Aarav Sharma,M,9th,Delhi Public School,62.8,21.5,59.0,48.5,61.0,high,False
+STU1137,Simran Joshi,F,11th,Modern High School,38.7,15.8,29.3,36.2,28.1,critical,False
+STU1138,Kavya Gupta,F,9th,Global Tech Institute,47.2,5.6,35.3,39.3,41.3,critical,False
+STU1139,Diya Desai,F,12th,Sunrise International,40.0,14.1,41.6,54.3,46.2,critical,False
+STU1140,Akash Chauhan,F,11th,St. Xavier's Academy,59.8,19.8,46.5,55.8,54.3,high,False
+STU1141,Meera Kapoor,M,12th,Modern High School,58.7,20.5,33.9,67.9,42.8,high,False
+STU1142,Deepika Singh,F,9th,St. Xavier's Academy,30.0,15.3,27.7,39.4,40.3,critical,False
+STU1143,Riya Nair,M,9th,St. Xavier's Academy,53.8,16.1,37.5,57.8,42.8,high,False
+STU1144,Meera Chauhan,M,11th,Delhi Public School,73.3,30.5,48.0,86.8,56.7,low,False
+STU1145,Amit Joshi,M,11th,St. Xavier's Academy,47.3,15.5,35.6,44.6,41.1,critical,False
+STU1146,Neha Verma,F,12th,St. Xavier's Academy,39.0,8.1,34.2,44.1,52.1,critical,False
+STU1147,Diya Kumar,M,10th,Modern High School,59.6,26.8,48.8,68.6,33.1,high,False
+STU1148,Pooja Bhat,M,9th,Global Tech Institute,47.7,19.4,51.8,52.4,52.2,critical,False
+STU1149,Aditya Kapoor,F,11th,Sunrise International,34.9,8.1,36.5,20.6,30.9,critical,False
+STU1150,Simran Bhat,M,10th,St. Xavier's Academy,41.6,12.2,21.1,48.8,39.7,critical,False
+STU1151,Rohan Reddy,M,9th,Modern High School,58.0,24.3,38.8,20.0,45.5,critical,False
+STU1152,Simran Singh,F,9th,Global Tech Institute,52.9,20.6,55.3,45.7,47.1,high,False
+STU1153,Diya Mishra,M,11th,St. Xavier's Academy,56.1,23.1,44.6,47.0,32.8,critical,False
+STU1154,Ananya Joshi,M,10th,St. Xavier's Academy,57.8,25.1,43.1,45.5,37.0,critical,False
+STU1155,Rohan Desai,M,10th,St. Xavier's Academy,30.0,11.5,28.6,41.9,33.9,critical,False
+STU1156,Tanvi Nair,M,11th,St. Xavier's Academy,69.7,25.1,38.4,48.8,38.1,critical,False
+STU1157,Siddharth Desai,M,9th,Global Tech Institute,67.8,22.3,80.5,53.3,58.9,high,False
+STU1158,Deepika Desai,M,11th,Global Tech Institute,70.4,34.7,74.8,61.2,63.4,low,False
+STU1159,Ishaan Nair,F,9th,St. Xavier's Academy,61.2,17.0,33.6,64.9,37.8,high,False
+STU1160,Neha Kumar,M,11th,Modern High School,30.0,4.2,26.4,29.0,25.8,critical,False
+STU1161,Neha Singh,F,11th,St. Xavier's Academy,49.1,14.3,26.5,26.0,32.0,critical,False
+STU1162,Vikram Verma,M,10th,Global Tech Institute,60.2,26.4,38.3,59.2,57.1,high,False
+STU1163,Aarav Sharma,M,12th,Sunrise International,43.0,10.9,38.8,38.4,18.0,critical,False
+STU1164,Amit Singh,M,11th,St. Xavier's Academy,58.9,18.2,34.6,58.2,37.7,critical,False
+STU1165,Varun Verma,M,12th,St. Xavier's Academy,58.2,20.5,56.3,67.5,58.6,medium,False
+STU1166,Shreya Kapoor,M,10th,Modern High School,75.5,23.9,49.5,63.7,59.3,low,False
+STU1167,Aarav Desai,F,9th,Global Tech Institute,49.6,9.0,22.0,51.1,31.4,critical,False
+STU1168,Rohan Desai,F,11th,Global Tech Institute,51.7,12.1,57.2,38.4,59.9,high,False
+STU1169,Diya Kapoor,M,9th,Modern High School,58.8,19.6,44.2,53.6,36.6,critical,False
+STU1170,Rahul Mishra,F,10th,Sunrise International,62.4,24.4,41.0,63.2,43.4,high,False
+STU1171,Amit Rao,F,11th,Delhi Public School,44.7,19.8,42.6,45.4,50.0,critical,False
+STU1172,Kavya Reddy,M,9th,Global Tech Institute,43.5,12.9,23.0,37.3,44.3,critical,False
+STU1173,Karan Desai,M,9th,Sunrise International,44.6,10.4,38.4,34.7,47.3,critical,False
+STU1174,Varun Nair,F,12th,Global Tech Institute,52.8,23.1,45.4,48.9,49.7,high,False
+STU1175,Sneha Mishra,F,12th,St. Xavier's Academy,39.5,19.8,42.2,32.3,32.0,critical,False
+STU1176,Deepika Patel,M,11th,Modern High School,73.2,32.2,64.0,56.7,63.4,medium,False
+STU1177,Sneha Desai,F,10th,St. Xavier's Academy,30.0,11.3,51.7,29.1,44.9,critical,False
+STU1178,Nisha Joshi,F,11th,St. Xavier's Academy,44.3,17.1,57.2,61.5,32.1,critical,False
+STU1179,Siddharth Mishra,M,9th,Sunrise International,58.5,16.0,49.1,63.8,57.8,medium,False
+STU1180,Diya Chauhan,F,9th,Modern High School,37.2,2.0,27.6,20.0,42.4,critical,False
+STU1181,Rohan Kumar,F,10th,Global Tech Institute,61.8,17.9,28.2,66.5,37.8,high,False
+STU1182,Aditya Sharma,M,10th,Delhi Public School,33.2,11.1,20.7,52.2,37.9,critical,False
+STU1183,Rahul Reddy,F,11th,Sunrise International,66.1,17.6,41.0,59.6,54.0,high,False
+STU1184,Rahul Patel,F,11th,Modern High School,60.2,23.3,29.4,70.4,38.5,high,False
+STU1185,Sneha Desai,F,9th,Modern High School,69.1,19.9,49.5,72.5,44.7,high,False
+STU1186,Rohan Verma,F,10th,Delhi Public School,36.7,11.3,16.8,33.3,30.1,critical,False
+STU1187,Diya Mishra,M,9th,Delhi Public School,57.9,15.4,27.1,64.6,39.1,high,False
+STU1188,Ishaan Singh,F,9th,Global Tech Institute,52.0,20.9,53.0,57.9,50.9,high,False
+STU1189,Neha Verma,M,9th,Global Tech Institute,38.3,13.3,34.2,46.3,33.0,critical,False
+STU1190,Pooja Joshi,F,10th,Modern High School,52.8,25.1,41.5,52.6,52.0,high,False
+STU1191,Rohan Sharma,M,11th,Global Tech Institute,59.2,18.5,35.5,32.8,42.5,critical,False
+STU1192,Siddharth Kapoor,F,11th,St. Xavier's Academy,42.8,15.9,17.1,28.6,27.8,critical,False
+STU1193,Nikhil Desai,M,9th,Sunrise International,30.0,13.4,35.4,42.5,41.0,critical,False
+STU1194,Tanvi Kumar,F,11th,Delhi Public School,67.3,20.8,38.6,67.3,35.2,high,False
+STU1195,Nisha Sharma,M,12th,St. Xavier's Academy,36.0,15.9,23.1,40.2,31.7,critical,False
+STU1196,Priya Chauhan,F,10th,Delhi Public School,77.5,23.4,58.1,72.6,60.7,low,False
+STU1197,Varun Joshi,M,9th,Sunrise International,74.0,21.9,56.1,46.3,69.2,low,False
+STU1198,Akash Kumar,M,12th,Sunrise International,63.1,16.5,38.3,65.0,42.5,high,False
+STU1199,Riya Joshi,M,10th,Global Tech Institute,76.5,29.0,54.2,83.4,49.7,medium,False
+STU1200,Siddharth Bhat,F,12th,Delhi Public School,35.5,5.3,36.6,20.8,31.6,critical,False
+STU1201,Aditya Joshi,F,12th,St. Xavier's Academy,39.2,5.4,16.2,32.9,35.4,critical,False
+STU1202,Vikram Joshi,F,10th,Delhi Public School,30.0,11.8,31.5,21.3,42.8,critical,False
+STU1203,Manish Mishra,F,10th,Delhi Public School,46.7,14.2,55.2,44.6,48.9,critical,False
+STU1204,Kavya Joshi,F,11th,Modern High School,51.2,12.4,46.9,52.2,59.1,high,False
+STU1205,Gaurav Mishra,F,11th,St. Xavier's Academy,69.3,27.6,33.5,39.7,42.5,critical,False
+STU1206,Neha Rao,F,12th,Sunrise International,47.4,13.9,11.8,39.1,21.5,critical,True
+STU1207,Simran Verma,M,9th,Modern High School,42.5,18.7,38.5,47.5,57.8,high,False
+STU1208,Rahul Reddy,F,10th,Delhi Public School,85.3,23.6,69.0,79.1,69.2,low,False
+STU1209,Nisha Mishra,M,10th,Modern High School,45.1,10.6,30.9,30.1,52.2,critical,False
+STU1210,Amit Patel,M,10th,Sunrise International,51.5,15.8,33.4,50.3,45.1,high,False
+STU1211,Meera Kumar,M,9th,Delhi Public School,30.0,9.3,39.6,33.9,47.4,critical,False
+STU1212,Gaurav Rao,M,11th,Sunrise International,77.7,26.0,57.9,62.8,58.8,low,False
+STU1213,Pooja Sharma,M,12th,St. Xavier's Academy,49.2,15.2,41.2,63.4,21.0,critical,False
+STU1214,Kavya Rao,F,9th,Delhi Public School,33.6,5.1,32.3,37.4,31.1,critical,False
+STU1215,Arjun Bhat,F,11th,Delhi Public School,64.5,12.9,34.8,38.7,49.6,critical,False
+STU1216,Aarav Bhat,F,12th,Global Tech Institute,65.9,24.8,53.5,51.8,66.4,medium,False
+STU1217,Aditya Kapoor,M,9th,Global Tech Institute,36.4,19.4,44.2,40.1,50.5,critical,False
+STU1218,Akash Sharma,M,12th,Sunrise International,63.8,20.2,45.0,54.4,60.0,high,False
+STU1219,Amit Desai,M,10th,St. Xavier's Academy,46.3,21.1,38.8,44.7,55.8,high,False
+STU1220,Amit Kapoor,M,12th,St. Xavier's Academy,65.8,28.9,37.9,66.7,53.0,high,False
+STU1221,Nisha Rao,F,12th,Sunrise International,61.3,21.6,31.5,48.4,44.4,high,False
+STU1222,Priya Singh,M,9th,St. Xavier's Academy,53.6,10.9,40.0,50.7,51.0,high,False
+STU1223,Meera Gupta,M,10th,St. Xavier's Academy,47.7,28.1,44.1,43.8,55.0,high,False
+STU1224,Shreya Kumar,M,11th,Delhi Public School,80.7,26.0,51.4,66.2,52.2,medium,False
+STU1225,Manish Chauhan,F,10th,Modern High School,49.2,11.1,37.4,27.9,38.8,critical,False
+STU1226,Rohan Sharma,M,11th,St. Xavier's Academy,81.6,24.4,53.5,64.7,58.0,low,False
+STU1227,Vikram Reddy,F,11th,Global Tech Institute,30.0,12.1,37.4,24.7,44.6,critical,False
+STU1228,Ananya Verma,M,9th,Modern High School,77.2,22.1,57.4,83.2,56.8,low,False
+STU1229,Nikhil Kapoor,F,11th,Global Tech Institute,69.4,25.7,53.2,69.7,61.1,medium,False
+STU1230,Akash Desai,F,12th,Global Tech Institute,30.0,5.2,20.0,20.0,34.3,critical,False
+STU1231,Rajesh Gupta,M,10th,Modern High School,67.3,18.7,41.2,44.8,44.2,high,False
+STU1232,Siddharth Patel,F,10th,Delhi Public School,46.8,25.8,43.0,40.4,47.5,critical,False
+STU1233,Ananya Kumar,F,10th,Modern High School,57.2,22.1,47.0,63.0,54.7,high,False
+STU1234,Varun Rao,M,9th,Global Tech Institute,47.3,20.2,35.6,42.3,38.5,critical,False
+STU1235,Tanvi Kapoor,M,10th,Delhi Public School,50.3,16.6,39.9,33.5,36.8,critical,False
+STU1236,Kavya Singh,F,10th,Modern High School,47.4,15.5,28.1,43.7,53.9,critical,False
+STU1237,Ishaan Patel,M,9th,Sunrise International,36.9,11.9,37.3,31.4,34.9,critical,False
+STU1238,Priya Sharma,M,10th,Delhi Public School,30.0,16.0,32.3,31.5,53.4,critical,False
+STU1239,Rajesh Chauhan,M,10th,Delhi Public School,45.5,21.5,37.1,55.5,44.9,critical,False
+STU1240,Tanvi Gupta,F,11th,Delhi Public School,47.5,25.6,41.0,47.7,45.8,critical,False
+STU1241,Rajesh Kumar,M,10th,Global Tech Institute,64.6,18.3,25.7,33.9,44.9,critical,False
+STU1242,Aditya Gupta,M,12th,Global Tech Institute,68.8,24.8,58.8,60.0,54.7,high,False
+STU1243,Meera Singh,F,9th,Sunrise International,39.2,9.5,14.5,28.1,37.5,critical,False
+STU1244,Shreya Chauhan,M,10th,Modern High School,50.2,18.2,42.9,36.9,40.3,critical,False
+STU1245,Karan Sharma,M,9th,Delhi Public School,43.3,12.7,30.5,27.6,37.0,critical,False
+STU1246,Shreya Desai,M,10th,Delhi Public School,68.3,22.2,55.8,66.5,59.2,medium,False
+STU1247,Rajesh Desai,F,10th,St. Xavier's Academy,37.1,17.4,43.7,43.4,39.8,critical,False
+STU1248,Vikram Singh,F,9th,Delhi Public School,65.1,23.5,59.5,71.7,47.2,high,False
+STU1249,Akash Patel,F,10th,Modern High School,51.9,21.1,38.4,45.7,41.0,high,False
+STU1250,Aarav Kumar,M,10th,St. Xavier's Academy,92.1,31.0,61.1,68.2,70.4,low,False
+STU1251,Akash Singh,M,12th,St. Xavier's Academy,41.4,13.7,21.1,32.4,38.4,critical,False
+STU1252,Diya Joshi,M,12th,St. Xavier's Academy,30.0,7.1,45.1,29.4,30.5,critical,False
+STU1253,Simran Reddy,M,11th,Global Tech Institute,33.7,16.4,22.7,35.4,34.0,critical,False
+STU1254,Riya Rao,M,12th,Modern High School,53.8,24.6,39.5,59.2,29.5,critical,False
+STU1255,Priya Singh,M,12th,Delhi Public School,58.7,9.6,32.6,38.9,29.4,critical,False
+STU1256,Meera Nair,M,9th,Global Tech Institute,49.8,18.3,45.7,48.5,35.2,critical,False
+STU1257,Akash Singh,F,12th,Modern High School,59.2,19.0,60.4,49.5,44.1,high,False
+STU1258,Tanvi Sharma,M,9th,Sunrise International,68.1,28.2,63.0,62.0,49.3,high,False
+STU1259,Nikhil Singh,M,11th,St. Xavier's Academy,63.5,17.1,39.1,57.6,64.0,high,False
+STU1260,Akash Gupta,M,9th,St. Xavier's Academy,62.1,19.7,37.4,50.3,41.8,high,False
+STU1261,Priya Singh,F,12th,Sunrise International,58.9,24.2,38.5,52.3,58.0,high,False
+STU1262,Ananya Joshi,F,10th,Global Tech Institute,56.9,29.8,59.5,62.1,65.0,low,False
+STU1263,Nikhil Kumar,F,12th,Delhi Public School,69.1,19.4,36.3,55.1,38.2,critical,False
+STU1264,Shreya Chauhan,F,11th,St. Xavier's Academy,59.0,14.0,29.8,62.5,48.9,high,False
+STU1265,Aarav Joshi,F,11th,St. Xavier's Academy,39.8,7.5,25.9,36.9,34.3,critical,False
+STU1266,Deepika Bhat,F,11th,Sunrise International,69.8,19.0,33.6,46.9,56.5,high,False
+STU1267,Meera Patel,F,9th,Delhi Public School,62.3,30.7,38.4,39.5,49.4,critical,False
+STU1268,Nisha Sharma,M,9th,Sunrise International,31.5,7.0,25.8,24.0,44.8,critical,False
+STU1269,Sneha Verma,F,9th,Global Tech Institute,46.0,11.0,19.8,20.0,42.1,critical,False
+STU1270,Rohan Gupta,F,11th,Modern High School,81.9,21.1,42.5,68.3,39.8,high,False
+STU1271,Arjun Desai,F,10th,Global Tech Institute,42.1,19.3,34.4,64.0,39.0,critical,False
+STU1272,Rahul Verma,F,9th,Modern High School,43.3,13.6,30.2,31.2,28.2,critical,False
+STU1273,Nikhil Singh,M,10th,St. Xavier's Academy,34.1,13.5,35.2,20.0,36.3,critical,False
+STU1274,Simran Singh,M,11th,Delhi Public School,41.7,11.6,31.3,43.6,38.8,critical,False
+STU1275,Ananya Bhat,F,10th,Sunrise International,68.0,15.0,45.2,63.6,47.8,high,False
+STU1276,Deepika Singh,M,9th,St. Xavier's Academy,52.2,18.5,49.7,58.9,50.2,high,False
+STU1277,Shreya Joshi,F,9th,Modern High School,54.1,22.3,38.8,42.6,55.4,high,False
+STU1278,Gaurav Joshi,M,11th,Modern High School,53.6,25.7,36.4,56.4,40.2,high,False
+STU1279,Kavya Rao,M,10th,Delhi Public School,62.1,21.6,54.4,49.7,46.1,high,False
+STU1280,Rohan Kapoor,F,12th,Sunrise International,69.7,22.9,42.3,57.4,51.4,high,False
+STU1281,Priya Nair,M,11th,Delhi Public School,38.3,10.4,28.5,27.1,24.1,critical,True
+STU1282,Varun Kapoor,M,12th,Modern High School,60.5,27.3,41.4,75.1,55.4,medium,False
+STU1283,Nisha Chauhan,M,11th,Modern High School,35.4,9.6,38.1,31.2,41.5,critical,False
+STU1284,Deepika Kumar,F,10th,Sunrise International,50.4,14.7,31.8,46.7,30.0,critical,False
+STU1285,Akash Reddy,M,12th,St. Xavier's Academy,56.1,20.6,39.3,60.0,48.9,high,False
+STU1286,Rohan Desai,F,11th,Delhi Public School,39.9,14.9,32.9,40.2,46.4,critical,False
+STU1287,Aarav Reddy,F,12th,St. Xavier's Academy,57.6,13.8,29.2,51.8,36.3,critical,False
+STU1288,Rohan Patel,M,10th,Sunrise International,39.1,15.9,33.9,52.1,54.0,critical,False
+STU1289,Akash Nair,M,12th,Modern High School,65.0,22.5,46.0,55.1,45.0,high,False
+STU1290,Akash Singh,M,11th,Sunrise International,31.1,5.9,40.1,20.0,36.2,critical,False
+STU1291,Nikhil Reddy,F,10th,Modern High School,71.3,17.2,59.4,54.0,53.3,high,False
+STU1292,Meera Kapoor,F,10th,Delhi Public School,30.0,9.2,38.6,26.6,39.4,critical,False
+STU1293,Sneha Mishra,F,9th,St. Xavier's Academy,46.3,21.2,44.5,44.3,49.4,critical,False
+STU1294,Meera Bhat,F,10th,St. Xavier's Academy,33.8,7.5,24.3,20.0,37.3,critical,False
+STU1295,Aarav Nair,F,10th,Global Tech Institute,31.0,7.4,25.9,20.0,39.0,critical,False
+STU1296,Karan Singh,F,12th,Modern High School,38.7,4.9,31.0,20.0,49.8,critical,False
+STU1297,Vikram Kapoor,F,11th,Global Tech Institute,74.3,19.2,45.1,50.9,37.8,high,False
+STU1298,Manish Sharma,M,10th,Sunrise International,56.8,18.3,40.5,65.9,44.2,high,False
+STU1299,Sneha Patel,F,11th,St. Xavier's Academy,54.2,16.8,45.1,49.4,52.5,high,False
+STU1300,Riya Sharma,M,12th,Modern High School,48.3,18.3,28.6,52.8,53.5,critical,False
+STU1301,Manish Joshi,F,10th,St. Xavier's Academy,51.1,16.1,36.2,42.8,21.6,critical,False
+STU1302,Arjun Verma,F,9th,Sunrise International,48.7,24.0,35.5,47.6,39.9,critical,False
+STU1303,Gaurav Kapoor,F,9th,Modern High School,64.5,22.0,69.6,53.6,49.7,high,False
+STU1304,Deepika Chauhan,M,9th,Global Tech Institute,40.0,9.7,52.8,51.9,33.7,critical,False
+STU1305,Manish Gupta,M,12th,Sunrise International,41.9,2.3,34.2,33.6,40.2,critical,False
+STU1306,Meera Reddy,M,9th,Global Tech Institute,53.2,18.7,33.7,46.9,50.6,high,False
+STU1307,Varun Bhat,F,9th,Modern High School,41.8,13.6,24.4,44.8,34.2,critical,False
+STU1308,Pooja Desai,F,11th,Sunrise International,82.7,30.4,63.0,85.2,56.0,low,False
+STU1309,Rahul Desai,F,10th,Global Tech Institute,53.0,17.0,35.3,64.8,46.5,high,False
+STU1310,Rohan Chauhan,F,9th,St. Xavier's Academy,46.3,22.8,52.8,60.9,54.0,high,False
+STU1311,Deepika Sharma,F,11th,St. Xavier's Academy,53.2,22.7,43.6,55.8,40.3,high,False
+STU1312,Ishaan Verma,M,9th,Modern High School,50.8,19.7,32.8,32.4,26.7,critical,False
+STU1313,Ishaan Patel,M,12th,Global Tech Institute,67.1,22.3,43.2,50.6,66.9,medium,False
+STU1314,Neha Rao,F,10th,St. Xavier's Academy,49.2,8.2,25.9,48.2,54.6,critical,False
+STU1315,Aditya Joshi,M,10th,Global Tech Institute,46.1,12.3,42.8,45.7,46.8,critical,False
+STU1316,Nisha Sharma,M,10th,Global Tech Institute,61.3,27.6,38.2,64.3,54.4,high,False
+STU1317,Aarav Nair,M,12th,Sunrise International,68.7,20.4,50.5,48.3,58.1,high,False
+STU1318,Tanvi Patel,F,9th,St. Xavier's Academy,57.4,19.5,39.5,32.5,43.5,critical,False
+STU1319,Diya Mishra,M,12th,Delhi Public School,76.1,23.8,55.5,63.4,71.4,low,False
+STU1320,Aditya Rao,F,9th,Sunrise International,78.2,27.6,56.8,65.7,55.0,low,False
+STU1321,Aarav Sharma,M,11th,Sunrise International,50.7,21.6,33.9,46.1,50.6,high,False
+STU1322,Sneha Reddy,M,10th,Sunrise International,40.8,12.7,39.1,43.4,33.6,critical,False
+STU1323,Priya Chauhan,M,12th,St. Xavier's Academy,37.9,17.9,33.3,40.7,37.4,critical,False
+STU1324,Sneha Singh,M,12th,Modern High School,56.0,22.0,40.2,41.0,56.8,high,False
+STU1325,Priya Rao,M,11th,Modern High School,30.4,12.6,33.9,29.4,46.3,critical,False
+STU1326,Ananya Verma,F,9th,St. Xavier's Academy,30.0,3.5,10.0,46.8,17.7,critical,False
+STU1327,Nisha Patel,F,11th,Delhi Public School,44.8,13.8,32.4,35.6,38.8,critical,False
+STU1328,Rahul Rao,F,9th,Delhi Public School,30.0,10.8,31.9,55.4,35.6,critical,False
+STU1329,Riya Joshi,M,10th,Delhi Public School,47.9,10.9,37.8,46.8,34.2,critical,False
+STU1330,Siddharth Verma,F,12th,Delhi Public School,30.0,14.1,28.1,46.9,17.8,critical,True
+STU1331,Manish Mishra,F,11th,Delhi Public School,30.0,11.3,33.3,32.2,35.8,critical,False
+STU1332,Priya Kumar,F,9th,St. Xavier's Academy,55.1,21.2,37.6,47.1,64.9,high,False
+STU1333,Pooja Sharma,M,10th,Modern High School,75.8,17.9,42.3,59.9,62.1,medium,False
+STU1334,Ishaan Patel,M,11th,St. Xavier's Academy,30.9,16.8,37.4,32.8,39.3,critical,False
+STU1335,Aditya Joshi,F,10th,Sunrise International,68.2,24.3,55.0,63.5,65.8,low,False
+STU1336,Varun Sharma,F,10th,St. Xavier's Academy,58.4,13.3,22.1,48.7,37.9,critical,False
+STU1337,Varun Gupta,M,9th,St. Xavier's Academy,60.8,19.8,48.3,52.5,45.0,high,False
+STU1338,Manish Chauhan,F,9th,St. Xavier's Academy,36.1,21.4,31.5,44.0,43.5,critical,False
+STU1339,Manish Verma,M,11th,Delhi Public School,69.4,27.5,48.1,45.4,22.2,critical,True
+STU1340,Manish Sharma,F,10th,Delhi Public School,57.7,21.0,36.8,53.4,35.5,critical,False
+STU1341,Varun Gupta,F,10th,Sunrise International,62.3,15.4,51.0,24.4,52.0,critical,False
+STU1342,Simran Sharma,M,12th,Sunrise International,62.7,16.6,41.7,64.1,41.2,high,False
+STU1343,Tanvi Reddy,F,10th,Delhi Public School,48.4,10.1,31.1,48.2,33.8,critical,False
+STU1344,Manish Desai,M,11th,Modern High School,73.2,23.5,62.4,47.7,62.5,medium,False
+STU1345,Diya Reddy,F,10th,Global Tech Institute,37.2,8.9,50.3,37.4,38.7,critical,False
+STU1346,Shreya Nair,F,9th,Modern High School,58.1,23.4,47.1,66.8,53.1,high,False
+STU1347,Arjun Rao,M,9th,Modern High School,38.6,12.3,37.7,20.0,47.5,critical,False
+STU1348,Riya Verma,M,10th,Delhi Public School,49.6,13.3,29.9,32.9,40.9,critical,False
+STU1349,Kavya Mishra,M,9th,Sunrise International,30.0,3.2,29.6,20.0,52.4,critical,False
+STU1350,Ishaan Rao,F,10th,Sunrise International,51.7,10.4,42.5,56.7,66.1,medium,False
+STU1351,Nikhil Gupta,F,9th,Delhi Public School,30.0,3.0,29.5,20.7,26.8,critical,False
+STU1352,Tanvi Nair,M,10th,Delhi Public School,64.6,19.9,20.3,45.1,45.4,high,False
+STU1353,Nisha Kapoor,M,11th,Sunrise International,69.3,28.7,53.9,55.4,66.3,medium,False
+STU1354,Varun Reddy,M,12th,Modern High School,40.6,22.6,36.2,38.0,46.6,critical,False
+STU1355,Deepika Verma,M,11th,St. Xavier's Academy,34.4,12.4,58.0,45.6,31.0,critical,False
+STU1356,Priya Bhat,F,12th,Delhi Public School,74.4,19.0,31.5,44.9,38.4,high,False
+STU1357,Rajesh Gupta,M,10th,Delhi Public School,64.1,14.6,42.3,44.1,45.1,high,False
+STU1358,Karan Chauhan,F,10th,St. Xavier's Academy,71.7,23.6,57.2,51.4,37.9,high,False
+STU1359,Ishaan Desai,M,11th,Delhi Public School,47.6,16.9,29.3,20.0,52.7,critical,False
+STU1360,Siddharth Verma,M,10th,Modern High School,58.2,23.8,59.2,66.8,51.0,high,False
+STU1361,Rohan Gupta,M,11th,Delhi Public School,62.5,13.2,34.5,43.2,50.8,high,False
+STU1362,Simran Kapoor,F,10th,Delhi Public School,37.1,9.2,15.3,25.3,29.8,critical,False
+STU1363,Siddharth Joshi,F,11th,Sunrise International,56.4,25.1,48.0,75.6,64.7,medium,False
+STU1364,Riya Kumar,M,11th,Sunrise International,61.8,23.0,26.3,49.0,40.8,high,False
+STU1365,Ananya Kapoor,F,10th,Global Tech Institute,50.6,13.4,31.6,46.3,54.6,high,False
+STU1366,Rajesh Singh,M,12th,St. Xavier's Academy,48.1,11.0,49.2,33.6,50.2,critical,False
+STU1367,Deepika Chauhan,M,12th,Modern High School,62.3,15.8,33.0,40.5,40.4,high,False
+STU1368,Manish Kumar,M,11th,Sunrise International,30.0,13.7,14.1,24.5,19.2,critical,False
+STU1369,Riya Joshi,M,11th,St. Xavier's Academy,72.1,20.0,46.2,43.6,53.9,high,False
+STU1370,Arjun Chauhan,F,10th,St. Xavier's Academy,33.6,11.4,36.8,44.2,43.9,critical,False
+STU1371,Rahul Kapoor,M,12th,Global Tech Institute,62.2,18.8,64.8,59.0,52.0,high,False
+STU1372,Rahul Rao,M,10th,Modern High School,41.3,13.8,41.4,43.9,33.2,critical,False
+STU1373,Riya Reddy,F,10th,St. Xavier's Academy,55.2,17.7,40.0,48.9,38.3,critical,False
+STU1374,Vikram Reddy,M,11th,Modern High School,30.0,16.1,44.9,22.5,31.4,critical,False
+STU1375,Amit Patel,F,11th,Modern High School,65.7,25.2,43.7,70.6,37.0,high,False
+STU1376,Akash Joshi,M,9th,St. Xavier's Academy,62.8,26.4,46.4,52.2,41.6,high,False
+STU1377,Meera Singh,M,9th,St. Xavier's Academy,35.1,11.3,30.3,20.0,36.4,critical,False
+STU1378,Aarav Sharma,M,9th,Modern High School,63.3,23.2,47.0,40.0,52.2,high,False
+STU1379,Meera Kumar,M,9th,Global Tech Institute,63.1,22.5,45.0,51.8,59.1,high,False
+STU1380,Aditya Desai,M,12th,Modern High School,85.5,23.9,65.0,57.7,71.0,low,False
+STU1381,Manish Rao,F,9th,Global Tech Institute,56.3,20.6,48.1,47.5,53.9,high,False
+STU1382,Deepika Sharma,M,10th,Delhi Public School,31.8,11.7,38.9,53.3,38.7,critical,False
+STU1383,Sneha Reddy,F,11th,Modern High School,48.3,10.8,41.7,48.0,39.9,critical,False
+STU1384,Shreya Sharma,M,9th,Delhi Public School,37.8,13.6,41.5,38.2,45.1,critical,False
+STU1385,Diya Sharma,F,10th,Global Tech Institute,49.5,10.9,19.7,62.5,42.1,high,False
+STU1386,Ananya Sharma,F,10th,Global Tech Institute,35.6,14.7,31.7,61.3,35.0,critical,False
+STU1387,Deepika Singh,M,9th,Delhi Public School,34.3,15.7,31.2,47.9,57.9,high,False
+STU1388,Rohan Kapoor,F,9th,Global Tech Institute,49.9,20.2,48.7,48.6,52.0,critical,False
+STU1389,Akash Patel,F,9th,St. Xavier's Academy,54.8,22.3,51.6,63.1,52.7,high,False
+STU1390,Tanvi Reddy,M,9th,Global Tech Institute,30.0,11.7,56.1,21.3,57.8,critical,False
+STU1391,Kavya Nair,M,9th,Delhi Public School,30.0,10.4,40.0,27.4,59.1,critical,False
+STU1392,Aditya Bhat,F,10th,St. Xavier's Academy,30.0,12.7,25.3,20.0,25.4,critical,False
+STU1393,Pooja Kumar,F,9th,Global Tech Institute,53.3,18.0,34.9,56.8,34.3,critical,False
+STU1394,Meera Singh,F,11th,Global Tech Institute,55.2,16.2,48.5,38.5,52.5,critical,False
+STU1395,Pooja Singh,M,12th,St. Xavier's Academy,47.7,25.3,50.0,49.9,39.1,critical,False
+STU1396,Vikram Patel,F,12th,Global Tech Institute,58.3,12.9,47.5,36.4,54.9,critical,False
+STU1397,Karan Nair,F,10th,Sunrise International,50.1,25.5,38.8,59.8,33.6,critical,False
+STU1398,Siddharth Mishra,F,10th,St. Xavier's Academy,32.5,11.0,34.4,42.1,39.3,critical,False
+STU1399,Diya Chauhan,M,12th,Global Tech Institute,81.9,32.1,54.0,56.7,51.5,high,False
+STU1400,Aarav Chauhan,M,11th,Delhi Public School,57.8,19.9,43.5,62.8,51.4,high,False
+STU1401,Nikhil Joshi,F,11th,Modern High School,39.4,9.7,25.9,39.1,45.3,critical,False
+STU1402,Pooja Desai,M,10th,Global Tech Institute,52.3,19.2,51.8,30.3,43.5,critical,False
+STU1403,Kavya Singh,M,9th,St. Xavier's Academy,30.0,9.8,42.3,26.7,40.0,critical,False
+STU1404,Kavya Mishra,F,9th,Sunrise International,55.8,15.2,49.6,58.6,45.4,high,False
+STU1405,Nisha Rao,M,9th,Global Tech Institute,39.8,18.0,24.7,49.4,28.4,critical,False
+STU1406,Shreya Rao,M,10th,St. Xavier's Academy,62.2,18.7,54.3,50.8,49.4,high,False
+STU1407,Simran Sharma,M,11th,Sunrise International,64.8,25.9,44.3,67.5,54.0,high,False
+STU1408,Ananya Sharma,M,11th,Sunrise International,73.1,26.4,59.5,60.1,62.6,low,False
+STU1409,Karan Singh,M,11th,Delhi Public School,60.0,16.4,40.8,54.8,46.6,high,False
+STU1410,Arjun Kapoor,M,9th,Sunrise International,73.7,25.5,26.2,47.8,43.6,high,False
+STU1411,Manish Bhat,F,11th,Sunrise International,47.3,13.0,24.9,20.3,35.8,critical,False
+STU1412,Amit Verma,F,10th,Global Tech Institute,48.6,24.8,30.1,62.7,46.0,high,False
+STU1413,Meera Kapoor,F,12th,Delhi Public School,61.9,9.1,41.5,63.7,47.8,high,False
+STU1414,Sneha Verma,M,11th,Sunrise International,37.1,16.3,43.0,44.4,37.8,critical,False
+STU1415,Arjun Gupta,M,9th,Sunrise International,46.0,18.4,37.0,38.4,43.2,critical,False
+STU1416,Ananya Rao,M,10th,Sunrise International,64.5,24.9,40.7,79.1,58.2,medium,False
+STU1417,Neha Kumar,M,10th,Modern High School,38.3,14.7,34.9,44.2,30.5,critical,False
+STU1418,Siddharth Sharma,M,11th,St. Xavier's Academy,30.0,11.3,30.0,50.1,31.6,critical,False
+STU1419,Pooja Desai,M,12th,Delhi Public School,67.1,22.9,53.4,66.3,47.7,high,False
+STU1420,Diya Kumar,F,10th,Modern High School,47.7,7.6,25.7,45.0,33.7,critical,False
+STU1421,Nisha Kumar,F,11th,St. Xavier's Academy,58.2,20.5,41.0,53.9,64.5,high,False
+STU1422,Varun Nair,F,9th,Delhi Public School,64.2,18.2,37.1,48.6,51.6,high,False
+STU1423,Karan Rao,M,11th,St. Xavier's Academy,70.4,28.1,41.1,64.6,70.3,low,False
+STU1424,Ishaan Bhat,M,10th,St. Xavier's Academy,75.3,29.3,62.1,64.3,47.0,medium,False
+STU1425,Pooja Desai,M,9th,Global Tech Institute,40.7,10.6,18.1,28.4,24.5,critical,False
+STU1426,Gaurav Bhat,M,12th,Sunrise International,39.4,19.4,46.9,20.0,48.9,critical,False
+STU1427,Riya Reddy,F,11th,Delhi Public School,47.8,11.2,22.6,27.4,32.5,critical,False
+STU1428,Varun Reddy,M,11th,St. Xavier's Academy,49.0,11.3,26.7,37.2,36.0,critical,False
+STU1429,Arjun Mishra,M,10th,Sunrise International,30.0,10.0,28.7,43.7,37.5,critical,False
+STU1430,Varun Kapoor,F,9th,St. Xavier's Academy,69.4,20.5,53.3,55.4,45.8,high,False
+STU1431,Arjun Joshi,F,9th,Global Tech Institute,61.7,17.3,36.1,67.1,49.2,high,False
+STU1432,Aditya Bhat,F,12th,Modern High School,44.2,30.1,43.0,53.4,46.5,critical,False
+STU1433,Deepika Kumar,F,9th,Global Tech Institute,68.6,15.4,36.6,46.3,46.2,high,False
+STU1434,Aditya Kumar,M,11th,Sunrise International,57.3,11.9,38.9,33.6,65.1,high,False
+STU1435,Ishaan Sharma,M,9th,Global Tech Institute,33.9,8.7,25.6,20.5,29.4,critical,False
+STU1436,Priya Kapoor,F,9th,Modern High School,58.5,22.9,41.3,51.5,35.3,critical,False
+STU1437,Ananya Kapoor,M,9th,Modern High School,46.6,12.2,34.0,47.8,41.1,critical,False
+STU1438,Vikram Sharma,F,9th,Delhi Public School,61.9,28.5,41.7,32.9,49.0,critical,False
+STU1439,Tanvi Bhat,M,11th,Sunrise International,70.3,28.2,47.8,71.8,57.6,low,False
+STU1440,Deepika Nair,M,12th,St. Xavier's Academy,47.6,4.1,21.0,29.1,52.2,critical,False
+STU1441,Gaurav Verma,F,11th,Sunrise International,43.1,23.8,44.3,49.8,36.1,critical,False
+STU1442,Meera Reddy,M,9th,Modern High School,43.1,5.0,28.2,55.4,22.2,critical,True
+STU1443,Riya Kapoor,F,11th,Delhi Public School,31.7,17.3,45.5,36.4,52.1,critical,False
+STU1444,Gaurav Gupta,M,12th,Global Tech Institute,30.0,12.0,21.5,34.2,31.2,critical,False
+STU1445,Neha Rao,F,11th,Sunrise International,48.9,10.6,28.5,44.1,48.6,critical,False
+STU1446,Gaurav Nair,M,9th,Sunrise International,30.0,6.9,28.7,49.6,31.5,critical,False
+STU1447,Simran Bhat,M,9th,Modern High School,67.1,28.2,45.3,59.3,67.7,medium,False
+STU1448,Diya Kumar,F,11th,Modern High School,75.0,19.9,52.0,57.4,57.2,medium,False
+STU1449,Aditya Joshi,M,9th,Delhi Public School,54.4,12.8,40.5,55.6,38.3,critical,False
+STU1450,Rajesh Bhat,M,11th,Modern High School,65.7,31.6,44.2,54.5,33.0,critical,False
+STU1451,Karan Gupta,F,9th,Delhi Public School,51.1,15.6,15.1,40.9,28.5,critical,False
+STU1452,Akash Sharma,M,9th,Modern High School,55.8,16.9,30.3,41.5,40.1,high,False
+STU1453,Ananya Chauhan,M,10th,St. Xavier's Academy,60.8,15.2,30.4,45.4,32.9,critical,False
+STU1454,Arjun Singh,F,9th,St. Xavier's Academy,49.4,7.3,28.1,37.2,40.0,critical,False
+STU1455,Arjun Gupta,F,11th,Global Tech Institute,67.4,30.3,51.2,56.4,40.6,high,False
+STU1456,Manish Kumar,M,12th,St. Xavier's Academy,54.7,23.3,48.7,72.8,46.5,high,False
+STU1457,Akash Joshi,F,11th,Sunrise International,58.5,16.5,59.7,42.0,44.7,high,False
+STU1458,Sneha Chauhan,M,10th,Sunrise International,57.2,20.6,46.2,49.5,69.4,medium,False
+STU1459,Gaurav Desai,M,9th,St. Xavier's Academy,58.6,25.3,37.0,66.1,48.1,high,False
+STU1460,Simran Mishra,M,10th,St. Xavier's Academy,68.6,17.4,50.4,67.3,49.5,high,False
+STU1461,Ishaan Desai,F,9th,Sunrise International,75.2,29.9,47.8,60.5,52.7,medium,False
+STU1462,Ishaan Kapoor,M,12th,Global Tech Institute,47.2,10.6,31.4,27.4,24.8,critical,True
+STU1463,Vikram Chauhan,M,9th,Sunrise International,40.8,16.9,31.0,38.0,42.0,critical,False
+STU1464,Arjun Kumar,F,10th,Modern High School,62.7,21.5,44.9,90.9,68.5,low,False
+STU1465,Siddharth Mishra,F,11th,Sunrise International,67.0,17.5,31.6,36.3,42.8,critical,False
+STU1466,Tanvi Rao,M,11th,Sunrise International,63.3,28.6,49.3,63.0,44.0,high,False
+STU1467,Shreya Joshi,M,10th,Global Tech Institute,74.7,23.8,42.2,42.0,52.5,high,False
+STU1468,Siddharth Desai,M,12th,Global Tech Institute,61.5,19.9,45.9,50.4,41.3,high,False
+STU1469,Varun Kapoor,F,11th,Global Tech Institute,57.8,17.9,62.6,65.4,59.1,medium,False
+STU1470,Aditya Sharma,F,10th,Delhi Public School,39.7,5.0,10.0,24.7,30.9,critical,False
+STU1471,Amit Sharma,F,10th,Sunrise International,38.4,2.6,25.3,66.3,42.7,high,False
+STU1472,Amit Chauhan,M,9th,Modern High School,62.2,25.9,26.1,44.9,31.2,critical,False
+STU1473,Manish Joshi,M,9th,Global Tech Institute,52.8,20.2,44.1,43.1,53.3,high,False
+STU1474,Deepika Desai,F,11th,Delhi Public School,41.5,17.3,34.5,73.1,40.9,high,False
+STU1475,Sneha Bhat,F,11th,Modern High School,68.2,21.5,31.8,54.0,43.4,high,False
+STU1476,Tanvi Rao,M,10th,Sunrise International,65.1,22.9,43.6,59.8,64.4,high,False
+STU1477,Rajesh Bhat,M,10th,Delhi Public School,43.7,12.8,35.8,41.2,48.6,critical,False
+STU1478,Varun Gupta,F,9th,Delhi Public School,44.8,12.3,18.7,47.9,39.4,critical,False
+STU1479,Aditya Bhat,M,11th,St. Xavier's Academy,30.0,6.6,31.7,20.0,33.3,critical,False
+STU1480,Shreya Verma,M,11th,Global Tech Institute,38.2,13.9,32.8,52.3,43.0,critical,False
+STU1481,Aditya Singh,F,9th,St. Xavier's Academy,53.7,15.2,49.0,61.6,36.5,high,False
+STU1482,Aarav Singh,F,11th,Delhi Public School,40.1,16.6,41.7,41.3,53.8,critical,False
+STU1483,Varun Joshi,M,11th,Delhi Public School,75.7,30.5,48.4,67.8,69.5,low,False
+STU1484,Diya Verma,F,12th,Modern High School,57.9,26.1,68.1,62.4,62.1,medium,False
+STU1485,Kavya Verma,F,9th,Delhi Public School,69.1,26.4,43.5,56.9,54.2,high,False
+STU1486,Deepika Rao,F,9th,St. Xavier's Academy,41.3,19.7,33.4,44.7,50.4,critical,False
+STU1487,Priya Patel,M,9th,Sunrise International,51.3,16.5,14.2,21.7,30.8,critical,False
+STU1488,Ishaan Patel,M,9th,Delhi Public School,47.7,15.4,32.6,48.6,38.8,critical,False
+STU1489,Simran Chauhan,F,10th,Sunrise International,47.5,20.8,34.4,46.7,30.8,critical,False
+STU1490,Ananya Reddy,M,10th,Modern High School,56.5,20.7,37.4,55.0,40.7,high,False
+STU1491,Diya Kumar,M,10th,Global Tech Institute,44.3,14.9,43.1,46.4,42.7,critical,False
+STU1492,Meera Verma,F,10th,Modern High School,55.2,7.5,10.0,30.3,35.6,critical,False
+STU1493,Priya Desai,F,9th,Delhi Public School,65.6,25.4,40.3,73.3,63.2,medium,False
+STU1494,Aarav Verma,F,11th,Sunrise International,60.6,28.0,46.8,67.6,53.4,high,False
+STU1495,Karan Reddy,M,9th,Global Tech Institute,66.4,20.8,40.4,59.5,45.5,high,False
+STU1496,Vikram Verma,M,11th,Global Tech Institute,61.2,23.5,44.3,63.0,56.5,medium,False
+STU1497,Rohan Nair,M,10th,Modern High School,50.5,18.7,46.7,61.6,46.6,high,False
+STU1498,Karan Sharma,F,10th,Sunrise International,39.5,15.8,42.9,66.9,48.5,high,False
+STU1499,Kavya Sharma,F,12th,Delhi Public School,75.2,24.3,43.8,67.5,53.5,medium,False
+STU1500,Tanvi Gupta,F,9th,Global Tech Institute,42.0,19.7,37.3,33.8,44.2,critical,False
+STU1501,Ananya Joshi,F,12th,Global Tech Institute,37.9,4.9,30.4,27.3,36.2,critical,False
+STU1502,Aarav Nair,M,11th,Modern High School,66.4,16.8,45.1,68.6,48.4,high,False
+STU1503,Karan Kumar,F,11th,Delhi Public School,53.0,18.7,29.1,36.7,42.4,critical,False
+STU1504,Kavya Joshi,M,10th,Delhi Public School,30.0,17.9,47.0,34.5,38.3,critical,False
+STU1505,Varun Nair,M,10th,St. Xavier's Academy,87.6,19.1,55.9,57.7,29.6,high,False
+STU1506,Aditya Singh,F,10th,St. Xavier's Academy,62.7,20.8,43.9,41.9,65.0,medium,False
+STU1507,Meera Chauhan,M,12th,St. Xavier's Academy,72.6,21.0,46.3,64.9,67.7,low,False
+STU1508,Diya Kapoor,M,9th,Delhi Public School,36.5,14.5,40.3,20.0,34.8,critical,False
+STU1509,Rohan Desai,F,10th,Sunrise International,34.5,13.2,18.5,32.8,44.0,critical,False
+STU1510,Karan Kapoor,M,11th,Delhi Public School,45.0,3.2,30.4,34.4,26.9,critical,False
+STU1511,Manish Verma,F,9th,Global Tech Institute,32.3,13.5,31.4,20.0,46.4,critical,False
+STU1512,Sneha Reddy,F,9th,Sunrise International,67.0,20.2,32.4,52.0,61.4,high,False
+STU1513,Arjun Verma,F,11th,Global Tech Institute,62.7,23.0,40.8,63.4,40.6,high,False
+STU1514,Arjun Kumar,M,10th,Modern High School,45.8,14.6,28.2,39.2,38.5,critical,False
+STU1515,Ananya Verma,M,9th,Global Tech Institute,30.0,18.5,30.6,40.5,37.0,critical,False
+STU1516,Aditya Gupta,M,12th,Delhi Public School,62.1,26.9,46.2,66.1,71.3,low,False
+STU1517,Neha Mishra,M,10th,Sunrise International,53.4,26.7,42.0,40.3,56.2,high,False
+STU1518,Simran Joshi,M,10th,Sunrise International,57.4,11.5,42.9,52.8,42.0,high,False
+STU1519,Aarav Joshi,M,10th,Global Tech Institute,56.3,22.1,46.0,68.9,46.5,high,False
+STU1520,Nikhil Chauhan,M,11th,St. Xavier's Academy,68.5,18.0,58.0,58.6,53.1,high,False
+STU1521,Rahul Chauhan,M,11th,Delhi Public School,60.4,19.3,47.0,57.2,41.9,high,False
+STU1522,Ishaan Sharma,F,9th,Global Tech Institute,30.0,8.5,30.0,41.2,40.2,critical,False
+STU1523,Akash Singh,F,10th,St. Xavier's Academy,67.2,21.1,37.5,51.9,41.0,high,False
+STU1524,Siddharth Bhat,M,9th,St. Xavier's Academy,77.4,30.2,56.2,79.8,73.5,low,False
+STU1525,Aarav Verma,F,10th,Sunrise International,30.0,12.3,28.3,24.9,33.3,critical,False
+STU1526,Akash Reddy,M,12th,Modern High School,44.1,14.5,34.5,29.7,37.3,critical,False
+STU1527,Rahul Kapoor,F,11th,Modern High School,53.3,22.8,39.0,48.2,44.1,high,False
+STU1528,Aarav Reddy,M,12th,Modern High School,53.7,22.7,46.4,50.6,33.2,critical,False
+STU1529,Diya Patel,M,11th,Delhi Public School,41.8,11.0,24.2,62.7,25.5,critical,False
+STU1530,Riya Rao,F,12th,Delhi Public School,30.0,7.4,34.6,34.3,24.5,critical,False
+STU1531,Tanvi Verma,F,10th,Delhi Public School,36.7,17.4,28.2,41.3,51.8,critical,False
+STU1532,Siddharth Sharma,M,11th,Modern High School,63.2,25.2,47.1,60.4,48.6,high,False
+STU1533,Pooja Chauhan,F,10th,Modern High School,39.3,8.1,27.9,29.4,43.6,critical,False
+STU1534,Ananya Chauhan,M,9th,St. Xavier's Academy,31.8,18.2,48.5,25.8,45.3,critical,False
+STU1535,Tanvi Gupta,M,12th,Delhi Public School,60.2,14.9,46.1,57.1,41.9,high,False
+STU1536,Nisha Nair,F,10th,Modern High School,69.8,31.3,64.7,65.0,75.4,low,False
+STU1537,Manish Kumar,M,9th,Delhi Public School,32.2,9.6,10.0,20.0,17.2,critical,False
+STU1538,Manish Chauhan,F,9th,Modern High School,78.3,25.1,52.4,73.4,65.5,low,False
+STU1539,Karan Kapoor,M,9th,Delhi Public School,55.4,19.9,44.9,52.2,55.8,high,False
+STU1540,Tanvi Nair,M,10th,St. Xavier's Academy,64.7,27.8,44.3,53.5,41.1,high,False
+STU1541,Simran Reddy,F,12th,Modern High School,41.3,12.1,24.5,45.3,39.0,critical,False
+STU1542,Siddharth Mishra,F,9th,Modern High School,52.7,18.1,65.0,35.7,66.8,high,False
+STU1543,Tanvi Mishra,F,10th,Sunrise International,55.2,25.0,41.2,48.7,61.6,high,False
+STU1544,Ananya Desai,M,10th,Modern High School,68.7,14.2,43.4,57.0,40.7,high,False
+STU1545,Varun Joshi,F,12th,Modern High School,49.1,16.7,17.6,45.6,48.4,critical,False
+STU1546,Shreya Kumar,M,11th,Global Tech Institute,58.4,14.2,34.6,47.7,37.3,critical,False
+STU1547,Ishaan Singh,F,11th,Sunrise International,44.4,12.2,27.3,29.9,48.8,critical,False
+STU1548,Nisha Gupta,F,10th,Modern High School,30.9,12.4,30.6,20.0,47.2,critical,False
+STU1549,Tanvi Verma,M,10th,St. Xavier's Academy,40.5,14.2,32.0,41.6,30.6,critical,False
+STU1550,Tanvi Singh,F,9th,Global Tech Institute,30.5,12.2,24.8,21.7,39.6,critical,False
+STU1551,Meera Patel,M,9th,Delhi Public School,72.0,17.3,61.2,60.3,70.4,low,False
+STU1552,Manish Sharma,M,12th,Global Tech Institute,61.2,22.0,46.2,52.2,33.8,critical,False
+STU1553,Karan Gupta,M,10th,Delhi Public School,45.9,8.3,16.6,52.5,27.4,critical,False
+STU1554,Amit Reddy,F,10th,Global Tech Institute,31.0,4.4,28.2,43.0,30.9,critical,False
+STU1555,Diya Reddy,M,11th,Modern High School,46.3,17.1,45.3,76.1,51.4,high,False
+STU1556,Tanvi Sharma,F,9th,Delhi Public School,64.7,24.1,39.1,45.1,48.3,high,False
+STU1557,Rahul Verma,M,9th,Global Tech Institute,30.0,3.9,23.5,20.0,22.2,critical,False
+STU1558,Nisha Mishra,F,11th,Sunrise International,62.7,20.1,33.7,36.7,43.0,critical,False
+STU1559,Neha Gupta,F,10th,Sunrise International,30.0,11.5,24.4,50.3,36.1,critical,False
+STU1560,Gaurav Verma,F,10th,Modern High School,39.8,5.1,27.7,26.8,35.1,critical,False
+STU1561,Nisha Kumar,M,12th,Delhi Public School,44.8,11.6,33.8,65.5,37.5,critical,False
+STU1562,Deepika Kumar,M,11th,Sunrise International,78.8,20.7,46.6,62.5,36.1,high,False
+STU1563,Ishaan Patel,M,9th,Sunrise International,32.6,12.7,27.0,30.5,31.8,critical,False
+STU1564,Aditya Kapoor,M,11th,Global Tech Institute,76.5,19.8,42.6,52.2,57.9,medium,False
+STU1565,Vikram Mishra,M,11th,St. Xavier's Academy,51.5,31.6,47.3,39.6,46.6,critical,False
+STU1566,Karan Singh,M,11th,Sunrise International,37.0,7.8,50.4,48.3,40.9,critical,False
+STU1567,Manish Joshi,M,12th,Modern High School,49.0,16.2,27.5,51.7,44.5,critical,False
+STU1568,Manish Verma,M,12th,Modern High School,56.4,18.9,37.5,42.3,44.5,high,False
+STU1569,Siddharth Kapoor,F,9th,Modern High School,54.3,18.1,24.5,35.1,43.0,critical,False
+STU1570,Aarav Bhat,F,11th,Global Tech Institute,60.5,28.4,42.1,47.9,46.3,high,False
+STU1571,Sneha Patel,M,9th,Sunrise International,30.0,3.6,14.7,20.0,28.1,critical,False
+STU1572,Varun Patel,M,9th,Delhi Public School,71.7,28.5,53.6,62.6,65.0,low,False
+STU1573,Sneha Desai,F,9th,Global Tech Institute,68.6,24.5,49.1,65.9,55.4,medium,False
+STU1574,Ishaan Singh,M,9th,Sunrise International,31.6,7.2,28.2,20.0,34.5,critical,False
+STU1575,Simran Mishra,F,10th,Modern High School,65.0,15.9,39.4,45.9,53.0,high,False
+STU1576,Nikhil Kumar,F,9th,Modern High School,66.4,26.6,39.8,58.9,52.9,high,False
+STU1577,Kavya Verma,F,11th,Modern High School,52.3,8.9,35.0,46.2,43.8,high,False
+STU1578,Amit Joshi,F,9th,St. Xavier's Academy,53.9,25.5,46.2,43.3,66.9,medium,False
+STU1579,Sneha Mishra,F,9th,Global Tech Institute,35.2,10.8,43.3,44.7,55.8,high,False
+STU1580,Aditya Reddy,F,11th,Sunrise International,55.2,27.3,42.2,46.2,52.2,high,False
+STU1581,Aditya Gupta,M,9th,Delhi Public School,42.9,15.0,21.2,62.4,45.4,high,False
+STU1582,Arjun Reddy,F,9th,Sunrise International,56.3,18.4,46.5,46.8,33.3,critical,False
+STU1583,Vikram Singh,M,11th,St. Xavier's Academy,74.1,32.5,49.0,72.4,51.3,medium,False
+STU1584,Nikhil Patel,F,9th,Global Tech Institute,34.7,11.0,31.5,31.5,34.8,critical,False
+STU1585,Amit Sharma,M,9th,St. Xavier's Academy,30.0,8.0,25.3,48.9,20.7,critical,True
+STU1586,Rahul Mishra,F,9th,Sunrise International,48.0,15.4,25.1,52.5,40.5,critical,False
+STU1587,Siddharth Patel,F,10th,Modern High School,30.0,4.5,27.3,20.0,22.7,critical,False
+STU1588,Rohan Kumar,M,9th,St. Xavier's Academy,60.2,25.5,42.8,57.9,38.1,critical,False
+STU1589,Tanvi Reddy,F,11th,Global Tech Institute,33.2,6.0,34.7,20.0,38.5,critical,False
+STU1590,Arjun Sharma,M,11th,Modern High School,75.9,27.5,55.9,75.2,55.4,low,False
+STU1591,Varun Patel,M,10th,Global Tech Institute,52.6,10.3,35.6,20.0,35.3,critical,False
+STU1592,Karan Kapoor,F,12th,Delhi Public School,67.3,21.2,56.3,81.5,51.7,high,False
+STU1593,Meera Nair,F,11th,Global Tech Institute,31.3,13.3,26.5,49.2,43.5,critical,False
+STU1594,Varun Reddy,F,10th,St. Xavier's Academy,49.3,17.6,47.4,63.3,59.7,high,False
+STU1595,Kavya Kapoor,F,11th,Sunrise International,66.1,23.1,52.1,62.0,53.7,high,False
+STU1596,Deepika Reddy,F,10th,Delhi Public School,57.8,23.3,37.4,36.6,43.9,critical,False
+STU1597,Manish Nair,F,9th,Sunrise International,51.4,12.8,35.3,37.1,40.6,critical,False
+STU1598,Aarav Sharma,F,10th,St. Xavier's Academy,71.8,21.8,56.4,69.9,61.5,low,False
+STU1599,Riya Chauhan,F,10th,Delhi Public School,31.1,9.8,21.6,35.9,31.6,critical,False
+STU1600,Rajesh Desai,M,12th,Sunrise International,69.6,29.2,66.7,54.2,68.3,medium,False
+STU1601,Sneha Singh,F,9th,Modern High School,52.0,21.0,35.5,41.3,52.8,high,False
+STU1602,Shreya Chauhan,M,10th,Modern High School,57.0,27.1,43.7,53.9,45.9,high,False
+STU1603,Simran Nair,M,9th,St. Xavier's Academy,39.7,16.1,39.3,25.9,47.4,critical,False
+STU1604,Ananya Mishra,F,10th,Delhi Public School,38.5,23.0,31.4,55.2,37.0,critical,False
+STU1605,Amit Reddy,F,12th,Delhi Public School,34.5,8.0,30.1,30.9,33.0,critical,False
+STU1606,Akash Rao,M,9th,Modern High School,72.9,17.1,34.0,54.8,50.0,high,False
+STU1607,Rajesh Bhat,M,10th,Delhi Public School,50.9,25.8,39.0,47.4,51.1,high,False
+STU1608,Tanvi Desai,F,12th,Sunrise International,66.6,22.0,42.3,35.5,48.4,critical,False
+STU1609,Pooja Kapoor,M,10th,Modern High School,30.0,9.8,20.7,45.3,41.6,critical,False
+STU1610,Deepika Singh,M,11th,Delhi Public School,56.9,15.3,32.1,39.7,37.3,critical,False
+STU1611,Gaurav Rao,F,9th,Sunrise International,30.0,12.8,40.2,27.6,26.2,critical,False
+STU1612,Rahul Kumar,F,9th,Global Tech Institute,32.2,13.8,42.2,35.2,41.1,critical,False
+STU1613,Rohan Rao,F,10th,Sunrise International,42.8,10.4,19.8,61.0,43.3,high,False
+STU1614,Shreya Sharma,F,12th,Global Tech Institute,58.3,18.6,36.4,61.7,34.2,high,False
+STU1615,Tanvi Patel,M,10th,Sunrise International,55.3,23.3,45.8,42.7,49.6,high,False
+STU1616,Rahul Singh,M,10th,Delhi Public School,43.5,21.6,37.2,40.7,48.0,critical,False
+STU1617,Ananya Chauhan,M,10th,Global Tech Institute,36.5,18.3,30.7,35.8,43.6,critical,False
+STU1618,Nikhil Bhat,F,11th,Sunrise International,52.4,16.4,30.2,51.3,47.6,high,False
+STU1619,Neha Kapoor,M,9th,St. Xavier's Academy,59.3,21.7,51.2,55.0,50.6,high,False
+STU1620,Kavya Kapoor,F,12th,Global Tech Institute,76.6,26.3,44.0,65.7,66.0,low,False
+STU1621,Diya Kumar,F,12th,Global Tech Institute,59.3,24.5,34.9,45.6,44.8,high,False
+STU1622,Rohan Singh,F,11th,St. Xavier's Academy,32.4,13.3,28.8,56.1,37.4,critical,False
+STU1623,Amit Sharma,F,11th,Sunrise International,50.4,19.2,50.6,59.8,55.7,high,False
+STU1624,Riya Gupta,M,9th,St. Xavier's Academy,67.1,33.6,59.3,38.8,51.7,critical,False
+STU1625,Aditya Chauhan,F,9th,St. Xavier's Academy,47.6,15.9,29.8,47.2,52.0,critical,False
+STU1626,Amit Mishra,M,9th,Sunrise International,76.6,29.4,63.5,63.6,78.4,low,False
+STU1627,Simran Sharma,M,9th,St. Xavier's Academy,72.9,29.6,50.5,60.8,67.5,low,False
+STU1628,Ananya Patel,M,11th,St. Xavier's Academy,70.2,28.4,64.6,57.3,54.2,high,False
+STU1629,Priya Gupta,F,11th,St. Xavier's Academy,42.3,22.8,62.7,48.2,57.4,high,False
+STU1630,Nisha Sharma,M,9th,Global Tech Institute,38.2,21.6,29.2,31.9,34.2,critical,False
+STU1631,Karan Mishra,M,12th,Modern High School,61.1,16.5,43.9,56.3,55.5,high,False
+STU1632,Deepika Verma,F,10th,St. Xavier's Academy,30.0,9.0,41.8,20.0,41.0,critical,False
+STU1633,Shreya Verma,F,10th,Delhi Public School,36.7,8.9,27.6,56.3,44.7,critical,False
+STU1634,Karan Desai,F,11th,Sunrise International,81.9,27.5,48.5,63.9,60.2,low,False
+STU1635,Tanvi Gupta,F,10th,St. Xavier's Academy,49.6,10.9,61.4,57.3,51.3,critical,False
+STU1636,Amit Mishra,M,10th,St. Xavier's Academy,62.1,13.3,45.2,47.5,42.3,high,False
+STU1637,Shreya Desai,F,10th,Delhi Public School,49.1,23.8,17.7,43.6,48.7,critical,False
+STU1638,Kavya Mishra,F,9th,Modern High School,54.4,18.0,47.1,49.5,60.1,high,False
+STU1639,Aarav Mishra,M,9th,Global Tech Institute,62.4,27.5,34.6,38.3,44.2,critical,False
+STU1640,Aditya Desai,F,10th,Delhi Public School,54.2,23.1,44.1,52.8,48.8,high,False
+STU1641,Sneha Rao,M,9th,Modern High School,31.4,16.2,24.8,22.1,38.6,critical,False
+STU1642,Pooja Patel,F,9th,Global Tech Institute,70.7,22.1,41.0,41.1,49.2,high,False
+STU1643,Siddharth Desai,M,10th,Global Tech Institute,44.6,16.1,29.5,38.5,54.4,critical,False
+STU1644,Sneha Desai,M,9th,Global Tech Institute,69.3,21.5,35.6,50.2,62.6,high,False
+STU1645,Gaurav Bhat,F,12th,St. Xavier's Academy,62.0,24.0,36.7,55.5,53.2,high,False
+STU1646,Amit Sharma,F,9th,Global Tech Institute,53.7,22.6,43.8,57.0,41.5,high,False
+STU1647,Arjun Verma,M,9th,Sunrise International,63.4,28.9,48.1,46.8,69.7,medium,False
+STU1648,Siddharth Chauhan,M,9th,Modern High School,44.5,10.9,26.1,49.2,40.9,critical,False
+STU1649,Ananya Kumar,F,12th,Global Tech Institute,61.7,28.3,51.1,67.9,48.1,high,False
+STU1650,Nisha Sharma,F,10th,Global Tech Institute,55.6,14.2,43.5,42.8,30.7,critical,False
+STU1651,Rahul Desai,F,12th,Global Tech Institute,46.1,3.7,23.4,54.7,31.0,critical,False
+STU1652,Karan Patel,F,10th,Sunrise International,49.8,19.2,35.3,57.1,40.9,critical,False
+STU1653,Sneha Joshi,M,11th,Sunrise International,40.2,16.4,29.9,31.2,44.3,critical,False
+STU1654,Rajesh Kumar,M,10th,Modern High School,56.4,15.1,44.3,51.5,60.9,high,False
+STU1655,Sneha Singh,F,9th,Sunrise International,40.2,15.7,35.5,43.6,33.5,critical,False
+STU1656,Ishaan Joshi,F,10th,Modern High School,30.0,10.4,38.3,20.0,43.1,critical,False
+STU1657,Aarav Gupta,F,9th,Global Tech Institute,47.9,22.9,37.5,31.5,51.5,critical,False
+STU1658,Akash Mishra,M,11th,Sunrise International,40.1,6.9,43.9,30.8,42.7,critical,False
+STU1659,Akash Singh,F,9th,Modern High School,54.3,18.1,17.4,46.1,23.7,critical,True
+STU1660,Aarav Sharma,F,10th,St. Xavier's Academy,75.5,21.9,54.8,63.9,67.1,low,False
+STU1661,Tanvi Singh,M,11th,Delhi Public School,57.2,11.6,39.5,49.9,50.0,high,False
+STU1662,Amit Desai,M,10th,Modern High School,67.9,27.1,54.4,53.5,49.1,high,False
+STU1663,Arjun Gupta,F,9th,Sunrise International,59.8,17.6,43.0,56.6,23.3,critical,True
+STU1664,Simran Joshi,M,11th,Sunrise International,40.6,21.2,28.4,62.9,26.0,critical,False
+STU1665,Arjun Reddy,F,11th,Modern High School,86.8,24.5,53.2,67.1,52.4,medium,False
+STU1666,Neha Rao,F,12th,Sunrise International,45.3,27.9,26.8,42.5,43.3,critical,False
+STU1667,Neha Verma,M,10th,Sunrise International,41.1,13.7,35.3,45.2,30.8,critical,False
+STU1668,Varun Nair,M,12th,Global Tech Institute,37.6,11.1,43.0,34.9,35.8,critical,False
+STU1669,Deepika Bhat,M,11th,Global Tech Institute,30.0,6.9,10.0,32.6,41.5,critical,False
+STU1670,Amit Desai,M,10th,Global Tech Institute,52.1,16.3,51.7,28.6,45.7,critical,False
+STU1671,Tanvi Rao,F,10th,Global Tech Institute,30.0,10.9,11.0,25.1,44.0,critical,False
+STU1672,Kavya Singh,F,12th,Delhi Public School,30.0,12.0,18.3,42.2,40.5,critical,False
+STU1673,Aditya Gupta,M,10th,Global Tech Institute,63.3,21.1,53.9,56.8,62.0,high,False
+STU1674,Aarav Sharma,M,12th,St. Xavier's Academy,47.1,13.4,35.5,39.7,46.5,critical,False
+STU1675,Priya Patel,F,12th,Delhi Public School,53.4,17.1,30.9,68.7,45.1,high,False
+STU1676,Aarav Verma,F,9th,Delhi Public School,60.4,30.6,52.1,53.9,66.6,medium,False
+STU1677,Karan Kumar,M,10th,St. Xavier's Academy,39.6,16.2,38.7,59.5,61.5,high,False
+STU1678,Shreya Mishra,M,11th,St. Xavier's Academy,61.6,23.5,60.5,39.2,65.6,high,False
+STU1679,Ananya Kapoor,F,9th,St. Xavier's Academy,59.5,22.0,23.0,60.6,55.0,medium,False
+STU1680,Arjun Kapoor,F,10th,Delhi Public School,77.0,31.8,59.2,78.2,77.5,low,False
+STU1681,Deepika Desai,F,9th,Global Tech Institute,30.0,7.3,18.4,28.5,21.0,critical,False
+STU1682,Aditya Joshi,F,9th,Sunrise International,61.3,20.7,43.8,51.0,38.7,critical,False
+STU1683,Rahul Kumar,M,12th,Global Tech Institute,53.1,16.2,38.4,41.9,61.0,high,False
+STU1684,Deepika Rao,F,11th,St. Xavier's Academy,30.6,8.7,25.7,40.8,38.8,critical,False
+STU1685,Riya Bhat,F,11th,Delhi Public School,31.0,15.6,34.9,38.2,34.0,critical,False
+STU1686,Ananya Joshi,F,10th,St. Xavier's Academy,34.5,17.2,25.8,29.8,37.2,critical,False
+STU1687,Karan Nair,M,9th,Modern High School,67.8,22.6,50.8,34.8,54.2,critical,False
+STU1688,Amit Gupta,M,12th,Delhi Public School,49.9,12.1,47.9,46.3,41.5,critical,False
+STU1689,Shreya Reddy,M,11th,Delhi Public School,52.2,14.1,37.2,64.4,48.4,high,False
+STU1690,Aditya Reddy,F,12th,St. Xavier's Academy,56.6,24.1,45.3,30.4,46.9,critical,False
+STU1691,Neha Desai,M,12th,Modern High School,78.7,20.6,42.0,50.9,56.7,medium,False
+STU1692,Ishaan Desai,M,10th,Sunrise International,62.8,17.1,32.0,58.4,39.1,critical,False
+STU1693,Amit Chauhan,F,11th,Delhi Public School,34.0,14.7,48.8,34.5,41.8,critical,False
+STU1694,Manish Kapoor,M,9th,Global Tech Institute,57.7,29.6,43.5,61.2,49.7,high,False
+STU1695,Karan Mishra,F,12th,Modern High School,44.9,18.4,57.1,36.4,40.6,critical,False
+STU1696,Rohan Verma,M,9th,St. Xavier's Academy,50.3,11.8,42.6,45.3,52.7,high,False
+STU1697,Rahul Kapoor,F,12th,St. Xavier's Academy,75.1,14.2,33.4,62.3,37.1,high,False
+STU1698,Pooja Chauhan,F,12th,Modern High School,35.0,10.8,17.7,25.3,25.7,critical,False
+STU1699,Siddharth Mishra,M,10th,Delhi Public School,44.9,17.2,45.9,45.5,49.2,critical,False
+STU1700,Nisha Chauhan,F,9th,Sunrise International,42.2,11.1,41.2,28.1,44.6,critical,False
+STU1701,Meera Joshi,M,11th,Modern High School,64.2,31.3,66.0,37.6,64.8,high,False
+STU1702,Nisha Bhat,F,12th,Delhi Public School,51.1,19.9,38.8,50.2,49.1,high,False
+STU1703,Rohan Chauhan,M,11th,Modern High School,35.9,12.3,24.5,26.7,43.1,critical,False
+STU1704,Deepika Nair,M,11th,Modern High School,33.3,8.6,32.6,34.1,40.1,critical,False
+STU1705,Kavya Nair,F,11th,Delhi Public School,45.2,15.0,35.6,45.2,36.4,critical,False
+STU1706,Riya Desai,M,10th,St. Xavier's Academy,75.8,18.8,49.4,52.9,67.8,low,False
+STU1707,Siddharth Mishra,M,9th,Delhi Public School,66.1,23.1,38.8,54.7,50.5,high,False
+STU1708,Akash Kumar,F,11th,Sunrise International,30.0,3.3,35.5,28.1,32.4,critical,False
+STU1709,Deepika Joshi,M,11th,Delhi Public School,38.8,14.2,54.9,44.1,37.0,critical,False
+STU1710,Karan Kumar,M,11th,St. Xavier's Academy,60.5,28.2,38.5,52.7,39.1,critical,False
+STU1711,Riya Kumar,M,10th,Delhi Public School,61.4,19.1,41.1,42.3,38.5,critical,False
+STU1712,Neha Patel,M,9th,Global Tech Institute,61.6,17.9,32.5,54.2,47.1,high,False
+STU1713,Aarav Mishra,F,11th,Delhi Public School,32.0,7.8,36.9,36.3,39.1,critical,False
+STU1714,Priya Kapoor,M,10th,St. Xavier's Academy,43.0,8.4,13.8,38.4,14.4,critical,True
+STU1715,Nikhil Kumar,M,11th,Sunrise International,35.0,2.0,34.4,52.5,48.7,critical,False
+STU1716,Meera Desai,F,10th,Modern High School,41.5,12.5,25.6,37.5,22.1,critical,False
+STU1717,Shreya Kumar,M,10th,St. Xavier's Academy,44.4,13.8,33.7,44.5,42.6,critical,False
+STU1718,Nisha Patel,F,9th,St. Xavier's Academy,67.2,29.6,49.8,55.2,57.4,high,False
+STU1719,Priya Sharma,M,12th,Global Tech Institute,36.9,13.7,26.1,39.6,37.6,critical,False
+STU1720,Gaurav Patel,M,11th,Global Tech Institute,43.4,10.9,41.4,46.5,50.5,critical,False
+STU1721,Ishaan Mishra,M,12th,Sunrise International,66.2,25.2,43.0,31.9,41.1,critical,False
+STU1722,Sneha Joshi,M,11th,St. Xavier's Academy,72.5,22.7,31.8,61.3,42.6,medium,False
+STU1723,Amit Kapoor,F,9th,Modern High School,57.4,15.7,46.0,50.0,57.4,high,False
+STU1724,Neha Bhat,F,10th,Global Tech Institute,37.5,21.3,34.4,41.2,28.2,critical,False
+STU1725,Nisha Bhat,M,9th,Global Tech Institute,62.6,22.9,41.0,57.4,47.0,high,False
+STU1726,Ananya Kapoor,M,12th,St. Xavier's Academy,37.7,18.7,40.9,40.1,54.4,critical,False
+STU1727,Pooja Nair,F,9th,Global Tech Institute,51.9,13.6,51.1,53.5,50.7,high,False
+STU1728,Arjun Singh,F,11th,Modern High School,37.2,9.2,27.5,42.4,52.0,critical,False
+STU1729,Neha Desai,F,9th,Modern High School,66.4,23.2,55.5,59.7,56.5,high,False
+STU1730,Akash Bhat,M,10th,Delhi Public School,54.9,23.3,40.9,40.5,42.3,high,False
+STU1731,Meera Singh,M,11th,Modern High School,49.0,25.1,49.0,66.0,68.6,medium,False
+STU1732,Akash Reddy,F,10th,Modern High School,58.2,28.9,46.1,59.0,48.8,high,False
+STU1733,Akash Nair,M,10th,Delhi Public School,63.1,15.6,38.9,46.5,46.1,high,False
+STU1734,Shreya Gupta,M,10th,St. Xavier's Academy,58.4,15.6,57.2,50.5,50.8,high,False
+STU1735,Pooja Nair,M,11th,St. Xavier's Academy,30.5,2.0,23.4,31.1,43.7,critical,False
+STU1736,Sneha Bhat,M,11th,St. Xavier's Academy,40.0,14.1,31.7,53.6,41.2,critical,False
+STU1737,Aarav Gupta,M,9th,Sunrise International,64.6,20.9,40.4,57.2,50.2,high,False
+STU1738,Varun Verma,F,10th,Sunrise International,37.7,21.1,31.6,48.3,28.7,critical,False
+STU1739,Priya Joshi,M,9th,St. Xavier's Academy,30.0,16.4,22.7,35.7,23.2,critical,False
+STU1740,Deepika Joshi,F,9th,Modern High School,64.6,18.5,44.9,53.5,54.6,high,False
+STU1741,Diya Nair,F,11th,Sunrise International,42.0,13.7,18.9,25.7,28.7,critical,False
+STU1742,Priya Verma,M,12th,St. Xavier's Academy,30.0,12.7,18.3,20.0,45.0,critical,False
+STU1743,Diya Joshi,F,10th,Modern High School,36.3,17.9,24.4,40.7,40.9,critical,False
+STU1744,Deepika Nair,M,9th,St. Xavier's Academy,38.4,5.2,44.2,65.2,55.3,high,False
+STU1745,Tanvi Verma,F,9th,Modern High School,42.7,11.0,27.7,26.4,37.0,critical,False
+STU1746,Varun Kapoor,M,11th,Modern High School,64.3,25.5,66.8,78.2,61.7,medium,False
+STU1747,Shreya Gupta,M,11th,Sunrise International,79.9,24.8,59.3,79.2,74.4,low,False
+STU1748,Priya Chauhan,M,9th,Global Tech Institute,54.0,21.7,50.1,52.8,46.2,high,False
+STU1749,Manish Gupta,F,11th,Sunrise International,58.2,21.8,34.7,46.8,60.2,high,False
+STU1750,Nisha Kapoor,M,9th,Delhi Public School,50.4,31.6,53.9,54.6,57.8,high,False
+STU1751,Ishaan Singh,M,11th,Sunrise International,60.5,16.1,35.2,52.4,38.8,critical,False
+STU1752,Sneha Patel,F,12th,St. Xavier's Academy,65.6,27.8,53.3,78.6,56.7,medium,False
+STU1753,Neha Joshi,F,11th,Delhi Public School,30.0,5.3,15.7,25.2,31.5,critical,False
+STU1754,Rahul Mishra,F,12th,Global Tech Institute,63.0,19.5,56.3,55.3,40.6,high,False
+STU1755,Aarav Mishra,M,9th,Modern High School,57.9,19.5,47.4,55.4,46.8,high,False
+STU1756,Karan Patel,F,9th,Modern High School,31.3,13.3,22.7,41.9,18.6,critical,True
+STU1757,Shreya Mishra,F,10th,Sunrise International,73.5,17.2,42.7,75.8,55.0,low,False
+STU1758,Karan Desai,M,10th,Modern High School,70.6,32.5,55.3,61.1,67.6,low,False
+STU1759,Rahul Desai,F,9th,Global Tech Institute,56.4,5.0,25.7,43.3,54.0,high,False
+STU1760,Arjun Kapoor,M,10th,Global Tech Institute,55.5,15.7,64.1,63.1,72.7,low,False
+STU1761,Simran Kumar,F,10th,Sunrise International,54.8,19.7,44.9,46.9,45.8,high,False
+STU1762,Kavya Desai,F,11th,Modern High School,71.0,23.5,38.3,53.4,54.8,high,False
+STU1763,Sneha Mishra,M,10th,Delhi Public School,39.2,11.4,25.7,20.0,34.9,critical,False
+STU1764,Priya Desai,F,10th,St. Xavier's Academy,36.9,14.3,54.8,20.0,64.9,critical,False
+STU1765,Nisha Sharma,F,9th,Global Tech Institute,69.1,17.0,38.7,55.7,25.4,critical,False
+STU1766,Aarav Patel,F,11th,St. Xavier's Academy,45.0,12.1,37.4,42.6,53.6,critical,False
+STU1767,Varun Verma,F,12th,Delhi Public School,50.2,16.2,36.4,52.9,48.9,high,False
+STU1768,Deepika Patel,F,11th,St. Xavier's Academy,37.7,10.6,23.5,20.0,31.9,critical,False
+STU1769,Meera Kapoor,M,11th,Sunrise International,30.0,12.9,33.1,44.6,48.0,critical,False
+STU1770,Rohan Bhat,M,10th,Delhi Public School,40.7,10.3,10.5,29.3,28.4,critical,False
+STU1771,Rahul Nair,M,11th,Delhi Public School,30.0,11.6,35.1,43.0,41.6,critical,False
+STU1772,Kavya Kapoor,F,9th,Modern High School,48.8,19.0,23.7,61.8,39.1,critical,False
+STU1773,Shreya Mishra,F,11th,Global Tech Institute,65.1,23.7,43.5,61.4,52.2,high,False
+STU1774,Rajesh Joshi,F,10th,Global Tech Institute,67.8,20.8,43.6,74.6,47.2,high,False
+STU1775,Gaurav Mishra,F,11th,Delhi Public School,30.0,15.1,40.1,39.5,48.0,critical,False
+STU1776,Amit Reddy,F,10th,Modern High School,62.6,27.0,51.8,77.6,53.4,high,False
+STU1777,Simran Kumar,M,12th,Global Tech Institute,59.4,19.1,44.2,58.7,49.1,high,False
+STU1778,Rohan Reddy,F,10th,Modern High School,41.0,16.6,48.5,36.7,41.4,critical,False
+STU1779,Sneha Patel,M,10th,Delhi Public School,71.7,23.8,34.2,57.2,39.5,high,False
+STU1780,Arjun Chauhan,M,9th,Modern High School,30.0,4.0,37.3,31.2,32.4,critical,False
+STU1781,Gaurav Reddy,F,11th,Sunrise International,51.0,27.7,50.5,76.9,44.7,high,False
+STU1782,Gaurav Gupta,M,10th,Global Tech Institute,47.1,10.5,26.9,39.5,47.1,critical,False
+STU1783,Diya Reddy,M,10th,St. Xavier's Academy,98.6,26.7,50.0,62.2,68.4,low,False
+STU1784,Nisha Nair,F,10th,Sunrise International,74.8,25.7,49.5,59.7,62.7,medium,False
+STU1785,Varun Joshi,F,9th,Modern High School,30.0,9.0,26.0,22.7,39.5,critical,False
+STU1786,Shreya Joshi,F,12th,St. Xavier's Academy,37.2,18.9,29.5,35.5,32.7,critical,False
+STU1787,Tanvi Nair,M,10th,Global Tech Institute,39.9,12.0,20.8,46.5,24.6,critical,False
+STU1788,Simran Kapoor,F,10th,Sunrise International,73.2,30.0,53.5,56.1,58.6,medium,False
+STU1789,Manish Sharma,M,10th,Modern High School,39.6,11.5,46.9,31.6,47.2,critical,False
+STU1790,Aarav Verma,F,10th,Global Tech Institute,55.2,14.0,31.4,29.4,30.5,critical,False
+STU1791,Aarav Reddy,M,11th,St. Xavier's Academy,30.0,10.1,25.4,25.4,32.3,critical,False
+STU1792,Siddharth Kumar,M,9th,Global Tech Institute,72.7,19.4,58.6,55.4,50.0,high,False
+STU1793,Akash Reddy,F,9th,Global Tech Institute,52.8,19.4,29.6,44.8,44.8,high,False
+STU1794,Aditya Gupta,M,11th,Modern High School,56.5,15.5,24.8,38.2,42.9,critical,False
+STU1795,Simran Chauhan,F,12th,Sunrise International,50.9,15.6,35.0,55.2,41.1,high,False
+STU1796,Kavya Singh,F,12th,Sunrise International,46.1,10.6,26.9,42.4,26.6,critical,False
+STU1797,Meera Singh,M,11th,Modern High School,45.2,17.6,29.3,44.3,52.4,critical,False
+STU1798,Deepika Mishra,M,10th,Delhi Public School,47.3,17.8,35.8,48.4,34.1,critical,False
+STU1799,Deepika Chauhan,M,12th,St. Xavier's Academy,45.6,14.2,35.3,42.2,37.4,critical,False
+STU1800,Amit Reddy,F,10th,Sunrise International,66.0,24.0,44.7,72.3,49.5,high,False
+STU1801,Tanvi Sharma,M,11th,Global Tech Institute,50.3,16.0,28.8,37.4,44.7,critical,False
+STU1802,Deepika Desai,M,12th,Delhi Public School,43.1,9.7,37.5,32.3,37.8,critical,False
+STU1803,Priya Rao,M,12th,Sunrise International,58.1,11.3,29.8,34.8,44.2,critical,False
+STU1804,Priya Mishra,F,9th,St. Xavier's Academy,76.2,24.1,58.0,61.5,56.2,low,False
+STU1805,Aarav Desai,M,10th,Global Tech Institute,51.9,20.8,43.3,45.7,54.1,high,False
+STU1806,Arjun Singh,F,11th,Global Tech Institute,51.7,16.1,20.9,33.2,35.0,critical,False
+STU1807,Rahul Reddy,M,9th,Global Tech Institute,31.6,6.5,14.2,20.5,10.0,critical,True
+STU1808,Meera Gupta,M,10th,St. Xavier's Academy,65.7,20.4,50.7,39.1,52.8,critical,False
+STU1809,Aarav Kumar,M,10th,Modern High School,60.8,27.3,62.1,54.2,52.1,high,False
+STU1810,Diya Desai,F,9th,Modern High School,48.3,29.5,37.3,65.1,57.9,high,False
+STU1811,Gaurav Kapoor,M,10th,Delhi Public School,78.4,19.0,30.3,44.4,49.1,high,False
+STU1812,Siddharth Sharma,F,11th,Delhi Public School,76.2,22.7,41.0,61.4,43.9,medium,False
+STU1813,Vikram Gupta,F,11th,Modern High School,51.5,13.5,39.7,57.7,52.7,high,False
+STU1814,Aarav Kapoor,M,11th,Global Tech Institute,60.3,21.0,55.7,47.5,53.1,high,False
+STU1815,Gaurav Chauhan,M,10th,St. Xavier's Academy,30.0,6.3,40.4,25.9,31.5,critical,False
+STU1816,Gaurav Joshi,M,12th,Global Tech Institute,62.7,22.5,47.3,66.6,50.7,high,False
+STU1817,Sneha Joshi,M,9th,Sunrise International,53.9,25.0,52.1,45.1,47.8,high,False
+STU1818,Siddharth Bhat,M,9th,Sunrise International,33.7,20.2,22.1,51.7,59.3,high,False
+STU1819,Sneha Gupta,M,12th,Global Tech Institute,77.2,22.3,57.3,48.8,46.6,high,False
+STU1820,Deepika Bhat,M,11th,Global Tech Institute,54.7,19.2,37.6,60.9,31.7,high,False
+STU1821,Aditya Reddy,F,9th,Global Tech Institute,44.5,4.7,27.5,48.7,48.7,critical,False
+STU1822,Shreya Bhat,M,11th,Delhi Public School,58.9,14.0,36.0,35.0,59.1,high,False
+STU1823,Siddharth Singh,F,10th,St. Xavier's Academy,57.7,9.8,31.1,59.8,38.5,critical,False
+STU1824,Manish Mishra,F,9th,St. Xavier's Academy,47.7,10.3,25.7,32.4,38.1,critical,False
+STU1825,Pooja Rao,F,11th,St. Xavier's Academy,78.0,25.3,50.1,65.5,46.8,medium,False
+STU1826,Gaurav Verma,F,11th,Sunrise International,51.2,21.0,47.9,56.2,49.6,high,False
+STU1827,Neha Kapoor,M,10th,Modern High School,47.6,12.6,32.0,36.1,24.3,critical,False
+STU1828,Rahul Kumar,M,11th,Delhi Public School,49.8,12.9,34.8,54.7,31.8,critical,False
+STU1829,Rajesh Sharma,M,10th,Modern High School,49.8,23.8,49.6,67.9,41.1,high,False
+STU1830,Priya Joshi,M,11th,Delhi Public School,66.2,21.1,36.1,55.5,42.3,high,False
+STU1831,Akash Gupta,M,9th,St. Xavier's Academy,53.0,18.5,19.2,52.7,46.9,high,False
+STU1832,Sneha Verma,F,10th,Delhi Public School,40.8,17.2,31.7,40.3,40.5,critical,False
+STU1833,Akash Reddy,F,11th,St. Xavier's Academy,37.5,13.4,26.5,37.7,32.1,critical,False
+STU1834,Kavya Patel,M,9th,Sunrise International,41.5,13.2,34.5,39.6,29.3,critical,False
+STU1835,Rahul Desai,M,11th,Delhi Public School,48.6,3.5,19.0,33.9,24.0,critical,False
+STU1836,Ananya Singh,M,9th,Delhi Public School,72.7,16.6,53.0,36.7,24.1,critical,False
+STU1837,Varun Joshi,F,10th,Global Tech Institute,47.7,11.5,27.3,42.7,42.7,critical,False
+STU1838,Shreya Nair,F,9th,Delhi Public School,56.6,14.3,38.5,43.9,15.9,critical,True
+STU1839,Diya Kumar,M,9th,St. Xavier's Academy,57.1,13.6,39.3,36.5,53.3,critical,False
+STU1840,Nikhil Patel,F,10th,Sunrise International,47.1,12.9,29.3,47.6,24.8,critical,True
+STU1841,Ishaan Kumar,F,12th,Modern High School,79.8,28.6,64.4,58.3,68.5,low,False
+STU1842,Rahul Singh,M,11th,Modern High School,34.0,17.2,28.8,53.7,58.0,high,False
+STU1843,Nisha Verma,F,10th,Sunrise International,30.0,5.0,27.4,20.0,34.5,critical,False
+STU1844,Karan Rao,F,10th,Sunrise International,59.0,22.8,61.0,53.1,48.1,high,False
+STU1845,Siddharth Reddy,M,9th,Global Tech Institute,61.5,15.3,50.4,58.6,43.2,high,False
+STU1846,Aditya Kumar,M,10th,Delhi Public School,51.1,16.7,30.9,41.8,34.4,critical,False
+STU1847,Aarav Nair,M,12th,Modern High School,55.2,16.2,39.9,50.9,44.3,high,False
+STU1848,Simran Mishra,M,12th,Delhi Public School,54.4,24.2,44.0,44.5,66.7,medium,False
+STU1849,Deepika Rao,M,12th,Sunrise International,68.2,29.7,48.6,55.0,58.3,high,False
+STU1850,Neha Mishra,F,11th,Delhi Public School,76.2,19.5,47.1,64.8,43.5,medium,False
+STU1851,Aarav Desai,F,11th,St. Xavier's Academy,35.4,8.1,30.0,29.1,41.5,critical,False
+STU1852,Varun Kumar,F,9th,Delhi Public School,57.6,18.6,35.6,41.9,42.0,high,False
+STU1853,Aarav Kumar,M,11th,Sunrise International,53.6,19.5,48.2,57.2,61.6,high,False
+STU1854,Rohan Mishra,F,10th,Delhi Public School,63.4,18.2,38.3,54.0,35.8,critical,False
+STU1855,Aditya Nair,M,10th,Modern High School,33.5,16.4,28.9,31.5,27.9,critical,False
+STU1856,Aditya Sharma,F,10th,Sunrise International,30.0,2.0,20.1,25.7,39.1,critical,False
+STU1857,Tanvi Singh,F,10th,St. Xavier's Academy,50.5,12.1,34.5,53.1,46.7,high,False
+STU1858,Shreya Reddy,M,12th,Modern High School,46.2,22.7,40.9,57.3,39.1,critical,False
+STU1859,Neha Rao,M,10th,Sunrise International,48.9,19.5,37.1,55.4,44.8,critical,False
+STU1860,Aarav Singh,F,11th,Sunrise International,70.1,22.8,64.5,60.1,81.1,low,False
+STU1861,Akash Joshi,M,10th,Sunrise International,58.6,21.3,41.3,47.8,38.7,critical,False
+STU1862,Priya Reddy,M,10th,Delhi Public School,56.8,22.2,38.2,49.1,47.1,high,False
+STU1863,Akash Bhat,M,11th,Global Tech Institute,52.7,22.4,46.5,64.4,42.6,high,False
+STU1864,Arjun Desai,F,11th,Sunrise International,30.0,6.8,31.7,36.0,42.5,critical,False
+STU1865,Siddharth Bhat,M,9th,Delhi Public School,60.8,25.4,73.6,67.9,57.7,medium,False
+STU1866,Amit Verma,F,10th,St. Xavier's Academy,61.9,20.7,27.7,42.4,30.5,critical,False
+STU1867,Ananya Patel,M,9th,St. Xavier's Academy,67.5,29.9,51.9,42.5,53.8,high,False
+STU1868,Priya Kumar,M,10th,Sunrise International,44.4,20.7,34.6,42.5,35.0,critical,False
+STU1869,Nikhil Gupta,M,9th,Global Tech Institute,52.1,17.8,51.5,36.8,43.8,critical,False
+STU1870,Arjun Chauhan,F,9th,Sunrise International,62.0,23.4,41.1,49.2,41.6,high,False
+STU1871,Aditya Bhat,M,12th,Delhi Public School,49.2,23.4,58.4,42.4,71.9,high,False
+STU1872,Pooja Chauhan,F,10th,Sunrise International,45.8,25.5,38.3,48.6,47.3,critical,False
+STU1873,Sneha Verma,F,10th,Sunrise International,49.3,18.8,46.4,52.5,59.1,high,False
+STU1874,Manish Desai,M,11th,Global Tech Institute,30.0,5.4,23.7,20.8,46.8,critical,False
+STU1875,Siddharth Chauhan,F,12th,St. Xavier's Academy,35.7,14.5,37.5,28.4,63.7,critical,False
+STU1876,Amit Kumar,M,11th,Sunrise International,75.8,29.1,47.4,64.4,49.8,medium,False
+STU1877,Riya Sharma,M,9th,Delhi Public School,54.8,26.5,50.9,99.2,57.9,medium,False
+STU1878,Rajesh Nair,M,11th,Sunrise International,43.6,23.1,39.1,33.7,50.8,critical,False
+STU1879,Amit Patel,M,10th,Sunrise International,33.3,23.0,33.8,48.8,49.5,critical,False
+STU1880,Rohan Joshi,F,11th,St. Xavier's Academy,65.0,19.6,47.9,58.9,57.6,high,False
+STU1881,Kavya Verma,F,10th,Global Tech Institute,58.8,11.2,39.4,62.7,36.3,high,False
+STU1882,Manish Mishra,F,11th,Sunrise International,45.3,16.1,44.8,38.2,39.4,critical,False
+STU1883,Aditya Patel,F,12th,Sunrise International,64.3,9.5,44.6,49.5,37.2,critical,False
+STU1884,Nikhil Chauhan,F,10th,Modern High School,80.6,26.0,53.8,75.5,50.6,medium,False
+STU1885,Neha Mishra,M,12th,Modern High School,90.4,27.5,53.1,52.3,55.4,medium,False
+STU1886,Deepika Joshi,M,10th,St. Xavier's Academy,50.3,16.6,38.8,39.1,38.8,critical,False
+STU1887,Aditya Chauhan,M,12th,St. Xavier's Academy,65.2,18.7,38.5,49.2,65.1,medium,False
+STU1888,Shreya Joshi,F,10th,Global Tech Institute,69.5,26.7,50.3,76.9,59.9,medium,False
+STU1889,Rahul Gupta,F,11th,Delhi Public School,66.5,21.0,33.8,52.9,46.5,high,False
+STU1890,Meera Gupta,F,9th,Modern High School,70.1,23.8,53.2,55.4,56.4,medium,False
+STU1891,Amit Reddy,M,12th,Modern High School,63.5,20.9,66.5,55.8,63.5,high,False
+STU1892,Priya Bhat,M,11th,Global Tech Institute,51.9,12.1,32.9,45.2,50.1,high,False
+STU1893,Pooja Sharma,F,11th,Global Tech Institute,73.7,15.4,60.6,70.2,56.5,low,False
+STU1894,Akash Rao,F,9th,St. Xavier's Academy,30.0,14.1,25.3,44.6,39.1,critical,False
+STU1895,Rahul Joshi,M,10th,Sunrise International,30.0,8.8,15.0,32.3,21.4,critical,False
+STU1896,Arjun Kapoor,M,9th,Modern High School,48.1,21.2,39.1,59.4,37.4,critical,False
+STU1897,Priya Reddy,M,10th,Sunrise International,64.4,16.6,33.8,57.8,44.6,high,False
+STU1898,Ananya Joshi,M,12th,Sunrise International,58.9,21.4,35.6,42.1,30.2,critical,False
+STU1899,Nikhil Bhat,M,10th,Global Tech Institute,38.5,9.7,36.9,62.5,42.4,high,False
+STU1900,Simran Desai,F,12th,Modern High School,36.0,12.1,28.0,24.7,35.2,critical,False
+STU1901,Varun Chauhan,M,11th,Modern High School,44.7,7.7,29.5,42.2,42.4,critical,False
+STU1902,Shreya Singh,F,12th,Modern High School,31.2,11.8,21.4,59.7,28.1,critical,False
+STU1903,Akash Desai,M,9th,Sunrise International,72.2,27.8,54.7,73.9,63.1,low,False
+STU1904,Karan Kumar,M,12th,Global Tech Institute,30.0,12.9,30.7,21.7,32.2,critical,False
+STU1905,Rajesh Joshi,F,11th,St. Xavier's Academy,71.7,23.7,50.2,36.3,41.5,high,False
+STU1906,Amit Bhat,F,11th,Global Tech Institute,71.4,17.0,49.9,53.7,45.2,high,False
+STU1907,Akash Rao,M,9th,St. Xavier's Academy,84.6,26.1,64.4,66.5,67.8,low,False
+STU1908,Rajesh Patel,M,10th,Global Tech Institute,31.6,9.9,44.2,55.0,51.2,critical,False
+STU1909,Rahul Nair,F,11th,St. Xavier's Academy,67.7,23.5,47.1,74.3,53.5,high,False
+STU1910,Sneha Mishra,M,11th,Delhi Public School,71.6,19.1,29.9,45.7,46.9,high,False
+STU1911,Meera Desai,M,9th,Sunrise International,59.9,21.6,31.8,49.9,37.2,critical,False
+STU1912,Rajesh Mishra,F,10th,Delhi Public School,47.5,16.9,35.0,22.2,34.6,critical,False
+STU1913,Karan Reddy,F,10th,Global Tech Institute,36.7,17.2,26.7,39.4,56.3,critical,False
+STU1914,Kavya Nair,M,10th,Global Tech Institute,40.1,17.9,31.9,73.0,26.0,critical,False
+STU1915,Gaurav Singh,F,9th,Modern High School,60.7,18.3,55.6,50.0,63.3,high,False
+STU1916,Meera Patel,F,11th,Modern High School,36.6,6.0,16.3,28.4,25.8,critical,False
+STU1917,Tanvi Nair,F,12th,Modern High School,66.2,30.1,59.1,57.6,60.7,high,False
+STU1918,Sneha Patel,M,12th,Global Tech Institute,44.8,12.7,28.0,35.5,37.4,critical,False
+STU1919,Diya Sharma,M,12th,Modern High School,67.9,15.0,31.2,58.9,57.7,high,False
+STU1920,Vikram Mishra,M,9th,Modern High School,50.9,27.0,44.8,70.3,55.5,medium,False
+STU1921,Varun Chauhan,F,10th,Delhi Public School,45.2,16.4,35.2,28.9,41.8,critical,False
+STU1922,Shreya Reddy,M,9th,Sunrise International,56.3,13.1,64.3,60.7,61.5,medium,False
+STU1923,Aditya Mishra,M,12th,St. Xavier's Academy,60.8,17.6,34.3,37.5,43.9,critical,False
+STU1924,Priya Kumar,M,9th,St. Xavier's Academy,37.8,11.9,36.0,26.4,28.8,critical,False
+STU1925,Tanvi Bhat,F,12th,Delhi Public School,44.8,27.7,41.3,49.1,57.1,high,False
+STU1926,Varun Bhat,M,9th,Delhi Public School,62.4,20.4,47.8,64.8,49.0,high,False
+STU1927,Simran Gupta,M,10th,Sunrise International,30.0,7.0,22.6,25.1,37.2,critical,False
+STU1928,Priya Gupta,M,9th,St. Xavier's Academy,50.0,15.1,31.8,49.5,25.0,critical,True
+STU1929,Akash Singh,F,10th,Sunrise International,74.6,20.0,46.0,58.5,48.7,high,False
+STU1930,Ananya Gupta,M,12th,St. Xavier's Academy,49.0,16.8,21.7,28.8,27.8,critical,False
+STU1931,Tanvi Reddy,F,9th,Global Tech Institute,59.0,24.3,50.8,50.0,47.4,high,False
+STU1932,Manish Mishra,M,11th,Delhi Public School,79.3,28.8,58.3,57.7,63.6,medium,False
+STU1933,Aarav Patel,F,10th,St. Xavier's Academy,30.0,9.2,36.9,30.5,34.1,critical,False
+STU1934,Shreya Gupta,M,12th,St. Xavier's Academy,57.6,24.0,37.9,65.2,41.0,high,False
+STU1935,Nisha Kumar,M,10th,Sunrise International,45.5,14.3,30.6,24.3,42.7,critical,False
+STU1936,Rahul Rao,F,9th,Global Tech Institute,50.5,22.0,49.5,28.0,44.1,critical,False
+STU1937,Vikram Patel,M,9th,St. Xavier's Academy,43.3,16.2,33.7,52.3,50.9,critical,False
+STU1938,Diya Gupta,F,12th,Delhi Public School,35.5,14.1,52.4,44.1,47.3,critical,False
+STU1939,Ishaan Gupta,F,9th,Sunrise International,64.7,14.2,35.2,46.6,38.9,critical,False
+STU1940,Nisha Sharma,M,11th,Modern High School,57.7,21.7,43.7,58.2,41.6,high,False
+STU1941,Pooja Kumar,M,12th,St. Xavier's Academy,30.0,8.6,30.1,41.7,36.5,critical,False
+STU1942,Akash Gupta,F,10th,St. Xavier's Academy,42.2,16.5,39.4,44.4,55.5,high,False
+STU1943,Arjun Verma,M,9th,Modern High School,62.1,24.9,49.5,55.2,44.8,high,False
+STU1944,Vikram Patel,F,9th,Modern High School,45.7,11.6,33.6,47.5,50.7,critical,False
+STU1945,Karan Nair,M,11th,Sunrise International,51.1,15.1,28.9,53.9,38.2,critical,False
+STU1946,Simran Desai,M,11th,Modern High School,83.1,24.6,48.0,58.7,48.0,high,False
+STU1947,Karan Mishra,F,10th,Sunrise International,30.0,13.2,30.5,29.1,41.1,critical,False
+STU1948,Rohan Nair,F,11th,Modern High School,30.0,3.8,12.3,20.0,29.5,critical,False
+STU1949,Gaurav Sharma,F,9th,Delhi Public School,49.2,13.1,46.5,49.0,46.1,critical,False
+STU1950,Rohan Kapoor,F,9th,Global Tech Institute,48.4,11.5,13.7,20.0,34.6,critical,False
+STU1951,Diya Bhat,M,12th,St. Xavier's Academy,52.4,12.1,49.2,34.2,42.7,critical,False
+STU1952,Neha Chauhan,M,10th,Sunrise International,45.0,25.9,43.9,34.2,44.5,critical,False
+STU1953,Rahul Kumar,M,10th,Modern High School,46.1,31.0,54.2,57.0,61.6,high,False
+STU1954,Manish Desai,M,12th,Modern High School,64.7,24.3,44.4,34.2,36.9,critical,False
+STU1955,Akash Mishra,M,9th,Global Tech Institute,32.8,4.8,30.5,27.7,19.9,critical,True
+STU1956,Shreya Joshi,M,10th,Modern High School,72.5,24.0,46.1,49.2,46.5,high,False
+STU1957,Arjun Kapoor,M,10th,St. Xavier's Academy,44.0,4.7,17.7,26.9,41.0,critical,False
+STU1958,Karan Desai,M,10th,Global Tech Institute,47.3,18.0,49.6,55.3,45.2,critical,False
+STU1959,Amit Verma,M,9th,St. Xavier's Academy,55.4,17.3,52.8,40.8,48.6,high,False
+STU1960,Ishaan Kapoor,M,11th,St. Xavier's Academy,78.4,23.5,50.3,87.0,64.9,low,False
+STU1961,Arjun Rao,F,9th,Sunrise International,45.0,13.3,45.8,28.3,40.2,critical,False
+STU1962,Pooja Mishra,M,9th,St. Xavier's Academy,30.0,5.8,19.3,52.0,23.6,critical,True
+STU1963,Priya Sharma,F,11th,Sunrise International,63.6,21.9,38.2,58.2,42.9,high,False
+STU1964,Simran Patel,M,9th,Global Tech Institute,63.3,12.8,24.3,52.5,33.2,critical,False
+STU1965,Neha Joshi,F,9th,Modern High School,54.4,11.3,44.5,49.2,28.7,critical,False
+STU1966,Sneha Kumar,M,11th,St. Xavier's Academy,46.3,16.7,44.7,49.2,43.6,critical,False
+STU1967,Riya Mishra,M,12th,Delhi Public School,48.6,9.7,37.9,31.9,49.0,critical,False
+STU1968,Ishaan Reddy,M,9th,St. Xavier's Academy,42.9,8.0,15.0,46.6,20.0,critical,False
+STU1969,Amit Kapoor,M,10th,St. Xavier's Academy,56.2,21.7,50.5,43.0,53.2,high,False
+STU1970,Simran Kumar,F,9th,Delhi Public School,54.8,13.6,28.6,57.2,33.7,critical,False
+STU1971,Manish Sharma,M,9th,St. Xavier's Academy,63.6,25.2,59.4,70.6,40.4,high,False
+STU1972,Rohan Mishra,M,9th,Sunrise International,30.0,6.6,26.8,40.8,39.4,critical,False
+STU1973,Tanvi Reddy,M,9th,Global Tech Institute,43.6,13.2,28.5,31.6,30.2,critical,False
+STU1974,Akash Mishra,M,10th,Delhi Public School,30.0,15.4,30.7,20.4,49.2,critical,False
+STU1975,Kavya Mishra,F,10th,St. Xavier's Academy,62.4,21.2,62.3,43.2,71.0,medium,False
+STU1976,Rahul Singh,F,9th,Global Tech Institute,46.6,16.2,38.8,25.0,35.8,critical,False
+STU1977,Aarav Sharma,M,11th,Modern High School,30.0,9.3,29.2,21.1,31.2,critical,False
+STU1978,Siddharth Gupta,F,9th,Global Tech Institute,41.3,12.9,13.3,51.8,40.5,critical,False
+STU1979,Vikram Gupta,M,11th,St. Xavier's Academy,60.6,26.8,56.5,46.9,53.4,high,False
+STU1980,Aarav Chauhan,F,9th,Delhi Public School,59.7,25.5,32.5,29.5,33.7,critical,False
+STU1981,Siddharth Bhat,F,10th,St. Xavier's Academy,52.7,13.0,28.1,20.0,33.3,critical,False
+STU1982,Tanvi Rao,F,10th,Sunrise International,50.4,25.3,47.9,47.0,62.3,high,False
+STU1983,Rahul Patel,F,10th,Delhi Public School,42.0,18.1,50.0,37.4,53.8,critical,False
+STU1984,Ananya Kapoor,M,9th,Sunrise International,46.0,5.8,27.6,43.4,33.0,critical,False
+STU1985,Sneha Bhat,M,10th,Modern High School,52.7,22.0,39.9,46.0,60.4,high,False
+STU1986,Karan Joshi,F,10th,Sunrise International,36.8,19.2,54.0,46.4,49.3,critical,False
+STU1987,Varun Sharma,M,10th,Global Tech Institute,31.8,15.6,10.0,20.0,41.6,critical,False
+STU1988,Siddharth Joshi,F,9th,Global Tech Institute,42.0,13.0,35.1,64.9,52.3,high,False
+STU1989,Rajesh Reddy,F,11th,Modern High School,47.6,17.5,33.6,57.1,62.0,high,False
+STU1990,Simran Joshi,M,10th,Sunrise International,42.9,22.2,39.8,53.0,54.5,critical,False
+STU1991,Rohan Desai,F,12th,Sunrise International,60.1,23.5,32.6,63.4,29.9,high,False
+STU1992,Shreya Singh,M,10th,Sunrise International,63.1,16.3,39.1,49.1,54.4,high,False
+STU1993,Kavya Rao,M,12th,St. Xavier's Academy,36.7,14.6,23.8,38.0,28.9,critical,False
+STU1994,Ananya Singh,M,12th,Delhi Public School,68.0,14.2,48.5,45.3,44.1,high,False
+STU1995,Pooja Desai,M,10th,Modern High School,37.7,16.6,41.1,42.0,35.5,critical,False
+STU1996,Vikram Nair,M,11th,Global Tech Institute,65.0,23.1,47.2,73.4,59.9,medium,False
+STU1997,Rahul Joshi,F,9th,Modern High School,75.4,22.9,46.6,56.3,43.5,high,False
+STU1998,Gaurav Patel,M,10th,Global Tech Institute,52.0,19.4,38.4,42.0,54.6,high,False
+STU1999,Gaurav Verma,F,9th,Delhi Public School,57.0,17.6,39.7,55.0,48.4,high,False
+STU2000,Manish Mishra,M,10th,Modern High School,55.8,27.9,50.4,52.6,40.2,high,False
